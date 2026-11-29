@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "source": "CPCB national daily AQI bulletin PDF",
-  "source_url": "https://cpcb.gov.in/upload/Downloads/AQI_Bulletin_20261128.pdf",
+  "source_url": "https://cpcb.gov.in/upload/Downloads/AQI_Bulletin_20261129.pdf",
   "cities": [
     {
       "sno": 1,
       "city": "Agartala",
       "category": "Satisfactory",
-      "aqi": 70,
+      "aqi": 93,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 2
@@ -16,7 +16,7 @@
       "sno": 2,
       "city": "Agra",
       "category": "Moderate",
-      "aqi": 156,
+      "aqi": 173,
       "prominent_pollutant": "PM2.5, PM10",
       "stations_participated": 6,
       "stations_total": 6
@@ -25,59 +25,176 @@
       "sno": 3,
       "city": "Ahmedabad",
       "category": "Moderate",
-      "aqi": 122,
-      "prominent_pollutant": "PM10, PM2.5",
+      "aqi": 108,
+      "prominent_pollutant": "PM10",
       "stations_participated": 8,
       "stations_total": 9
     },
     {
       "sno": 4,
-      "city": "Ahmednagar",
-      "category": "Moderate",
-      "aqi": 101,
+      "city": "Aizawl",
+      "category": "Good",
+      "aqi": 13,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 5,
-      "city": "Aizawl",
-      "category": "Good",
-      "aqi": 24,
-      "prominent_pollutant": "PM10",
+      "city": "Ajmer",
+      "category": "Moderate",
+      "aqi": 103,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 6,
-      "city": "Ajmer",
-      "category": "Satisfactory",
-      "aqi": 92,
-      "prominent_pollutant": "O3",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 7,
       "city": "Akola",
       "category": "Satisfactory",
-      "aqi": 86,
+      "aqi": 91,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 8,
+      "sno": 7,
       "city": "Alwar",
-      "category": "Moderate",
-      "aqi": 130,
+      "category": "Poor",
+      "aqi": 244,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 2,
       "stations_total": 2
     },
     {
-      "sno": 9,
+      "sno": 8,
       "city": "Ambala",
+      "category": "Moderate",
+      "aqi": 154,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 9,
+      "city": "Ambernath",
+      "category": "Moderate",
+      "aqi": 125,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 10,
+      "city": "Amravati",
+      "category": "Moderate",
+      "aqi": 131,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 2,
+      "stations_total": 2
+    },
+    {
+      "sno": 11,
+      "city": "Amritsar",
+      "category": "Moderate",
+      "aqi": 165,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 12,
+      "city": "Anantapur",
+      "category": "Satisfactory",
+      "aqi": 76,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 13,
+      "city": "Angul",
+      "category": "Satisfactory",
+      "aqi": 87,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 14,
+      "city": "Ankleshwar",
+      "category": "Moderate",
+      "aqi": 170,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 15,
+      "city": "Anpara",
+      "category": "Poor",
+      "aqi": 291,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 16,
+      "city": "Araria",
+      "category": "Moderate",
+      "aqi": 132,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 17,
+      "city": "Arrah",
+      "category": "Moderate",
+      "aqi": 198,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 18,
+      "city": "Asansol",
+      "category": "Moderate",
+      "aqi": 107,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 4,
+      "stations_total": 4
+    },
+    {
+      "sno": 19,
+      "city": "Aurangabad (Bihar)",
+      "category": "Moderate",
+      "aqi": 135,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 20,
+      "city": "Aurangabad (Maharashtra)",
+      "category": "Moderate",
+      "aqi": 131,
+      "prominent_pollutant": "PM2.5, O3, PM10",
+      "stations_participated": 3,
+      "stations_total": 3
+    },
+    {
+      "sno": 21,
+      "city": "Baddi",
+      "category": "Poor",
+      "aqi": 227,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 22,
+      "city": "Baghpat",
       "category": "Moderate",
       "aqi": 191,
       "prominent_pollutant": "PM2.5",
@@ -85,205 +202,70 @@
       "stations_total": 1
     },
     {
-      "sno": 10,
-      "city": "Ambernath",
-      "category": "Moderate",
-      "aqi": 181,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 11,
-      "city": "Amravati",
-      "category": "Moderate",
-      "aqi": 111,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 2,
-      "stations_total": 2
-    },
-    {
-      "sno": 12,
-      "city": "Amritsar",
-      "category": "Moderate",
-      "aqi": 167,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 13,
-      "city": "Anantapur",
-      "category": "Satisfactory",
-      "aqi": 71,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 14,
-      "city": "Angul",
-      "category": "Satisfactory",
-      "aqi": 94,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 15,
-      "city": "Ankleshwar",
-      "category": "Moderate",
-      "aqi": 171,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 16,
-      "city": "Anpara",
-      "category": "Very Poor",
-      "aqi": 307,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 17,
-      "city": "Araria",
-      "category": "Moderate",
-      "aqi": 169,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 18,
-      "city": "Arrah",
-      "category": "Moderate",
-      "aqi": 161,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 19,
-      "city": "Asansol",
-      "category": "Moderate",
-      "aqi": 113,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 4,
-      "stations_total": 4
-    },
-    {
-      "sno": 20,
-      "city": "Aurangabad (Bihar)",
-      "category": "Moderate",
-      "aqi": 133,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 21,
-      "city": "Aurangabad (Maharashtra)",
-      "category": "Moderate",
-      "aqi": 115,
-      "prominent_pollutant": "PM2.5, PM10, O3",
-      "stations_participated": 3,
-      "stations_total": 3
-    },
-    {
-      "sno": 22,
-      "city": "Baddi",
-      "category": "Poor",
-      "aqi": 235,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
       "sno": 23,
-      "city": "Badlapur",
-      "category": "Moderate",
-      "aqi": 114,
+      "city": "Bahadurgarh",
+      "category": "Poor",
+      "aqi": 273,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 24,
-      "city": "Baghpat",
-      "category": "Poor",
-      "aqi": 266,
+      "city": "Balasore",
+      "category": "Satisfactory",
+      "aqi": 82,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 25,
-      "city": "Bahadurgarh",
-      "category": "Poor",
-      "aqi": 277,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 26,
-      "city": "Balasore",
-      "category": "Moderate",
-      "aqi": 118,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 27,
       "city": "Ballabgarh",
-      "category": "Very Poor",
-      "aqi": 333,
+      "category": "Poor",
+      "aqi": 253,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 28,
+      "sno": 26,
       "city": "Banswara",
       "category": "Moderate",
-      "aqi": 125,
+      "aqi": 122,
       "prominent_pollutant": "O3",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 27,
+      "city": "Baran",
+      "category": "Moderate",
+      "aqi": 153,
+      "prominent_pollutant": "O3",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 28,
+      "city": "Baraut",
+      "category": "Moderate",
+      "aqi": 181,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 29,
-      "city": "Baran",
-      "category": "Moderate",
-      "aqi": 134,
-      "prominent_pollutant": "O3",
+      "city": "Barbil",
+      "category": "Satisfactory",
+      "aqi": 69,
+      "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 30,
-      "city": "Baraut",
-      "category": "Poor",
-      "aqi": 250,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 31,
-      "city": "Barbil",
-      "category": "Satisfactory",
-      "aqi": 77,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 32,
       "city": "Bareilly",
       "category": "Satisfactory",
       "aqi": 69,
@@ -292,260 +274,98 @@
       "stations_total": 2
     },
     {
-      "sno": 33,
-      "city": "Baripada",
+      "sno": 31,
+      "city": "Barmer",
       "category": "Moderate",
-      "aqi": 140,
+      "aqi": 112,
+      "prominent_pollutant": "O3",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 32,
+      "city": "Barrackpore",
+      "category": "Satisfactory",
+      "aqi": 75,
+      "prominent_pollutant": "CO",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 33,
+      "city": "Bathinda",
+      "category": "Poor",
+      "aqi": 296,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 34,
-      "city": "Barmer",
-      "category": "Moderate",
-      "aqi": 134,
+      "city": "Beed",
+      "category": "Satisfactory",
+      "aqi": 73,
       "prominent_pollutant": "O3",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 35,
-      "city": "Barrackpore",
+      "city": "Begusarai",
       "category": "Satisfactory",
-      "aqi": 80,
-      "prominent_pollutant": "CO",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 36,
-      "city": "Bathinda",
-      "category": "Poor",
-      "aqi": 211,
+      "aqi": 94,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 37,
-      "city": "Beed",
-      "category": "Satisfactory",
-      "aqi": 80,
+      "sno": 36,
+      "city": "Belapur",
+      "category": "Moderate",
+      "aqi": 129,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
+      "sno": 37,
+      "city": "Bengaluru",
+      "category": "Satisfactory",
+      "aqi": 95,
+      "prominent_pollutant": "O3, PM2.5, PM10",
+      "stations_participated": 7,
+      "stations_total": 14
+    },
+    {
       "sno": 38,
-      "city": "Belapur",
+      "city": "Bettiah",
       "category": "Moderate",
-      "aqi": 133,
-      "prominent_pollutant": "PM10",
+      "aqi": 175,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 39,
-      "city": "Bengaluru",
-      "category": "Satisfactory",
-      "aqi": 76,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 6,
-      "stations_total": 14
+      "city": "Bhagalpur",
+      "category": "Moderate",
+      "aqi": 106,
+      "prominent_pollutant": "PM2.5, PM10",
+      "stations_participated": 2,
+      "stations_total": 2
     },
     {
       "sno": 40,
-      "city": "Bettiah",
-      "category": "Moderate",
-      "aqi": 176,
+      "city": "Bharatpur",
+      "category": "Poor",
+      "aqi": 230,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 41,
-      "city": "Bhagalpur",
-      "category": "Moderate",
-      "aqi": 180,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 2,
-      "stations_total": 2
-    },
-    {
-      "sno": 42,
-      "city": "Bharatpur",
-      "category": "Moderate",
-      "aqi": 155,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 43,
       "city": "Bhavnagar",
-      "category": "Moderate",
-      "aqi": 114,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 44,
-      "city": "Bhilai",
-      "category": "Satisfactory",
-      "aqi": 75,
-      "prominent_pollutant": "PM2.5, PM10",
-      "stations_participated": 2,
-      "stations_total": 3
-    },
-    {
-      "sno": 45,
-      "city": "Bhilwara",
-      "category": "Satisfactory",
-      "aqi": 99,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 46,
-      "city": "Bhiwadi",
-      "category": "Poor",
-      "aqi": 296,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 2,
-      "stations_total": 2
-    },
-    {
-      "sno": 47,
-      "city": "Bhiwandi",
-      "category": "Moderate",
-      "aqi": 174,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 48,
-      "city": "Bhiwani",
-      "category": "Poor",
-      "aqi": 255,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 49,
-      "city": "Bhopal",
-      "category": "Moderate",
-      "aqi": 151,
-      "prominent_pollutant": "PM2.5, O3",
-      "stations_participated": 3,
-      "stations_total": 3
-    },
-    {
-      "sno": 50,
-      "city": "Bhubaneswar",
-      "category": "Moderate",
-      "aqi": 149,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 2
-    },
-    {
-      "sno": 51,
-      "city": "Bihar sharif",
-      "category": "Moderate",
-      "aqi": 112,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 52,
-      "city": "Bikaner",
-      "category": "Moderate",
-      "aqi": 198,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 53,
-      "city": "Bilaspur",
-      "category": "Satisfactory",
-      "aqi": 85,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 54,
-      "city": "Bileipada",
-      "category": "Poor",
-      "aqi": 277,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 55,
-      "city": "Boisar",
-      "category": "Satisfactory",
-      "aqi": 74,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 56,
-      "city": "Brajrajnagar",
-      "category": "Satisfactory",
-      "aqi": 52,
-      "prominent_pollutant": "CO",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 57,
-      "city": "Bulandshahr",
-      "category": "Poor",
-      "aqi": 217,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 58,
-      "city": "Bundi",
-      "category": "Moderate",
-      "aqi": 142,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 59,
-      "city": "Byasanagar",
-      "category": "Moderate",
-      "aqi": 135,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 60,
-      "city": "Byrnihat (Assam)",
-      "category": "Moderate",
-      "aqi": 118,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 61,
-      "city": "Byrnihat (Meghalaya)",
       "category": "Moderate",
       "aqi": 105,
       "prominent_pollutant": "PM10",
@@ -553,61 +373,223 @@
       "stations_total": 1
     },
     {
-      "sno": 62,
-      "city": "Chamarajanagar",
-      "category": "Good",
-      "aqi": 46,
+      "sno": 42,
+      "city": "Bhilai",
+      "category": "Satisfactory",
+      "aqi": 84,
+      "prominent_pollutant": "PM2.5, PM10",
+      "stations_participated": 2,
+      "stations_total": 3
+    },
+    {
+      "sno": 43,
+      "city": "Bhilwara",
+      "category": "Moderate",
+      "aqi": 154,
+      "prominent_pollutant": "O3",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 44,
+      "city": "Bhiwadi",
+      "category": "Very Poor",
+      "aqi": 335,
+      "prominent_pollutant": "PM10, PM2.5",
+      "stations_participated": 2,
+      "stations_total": 2
+    },
+    {
+      "sno": 45,
+      "city": "Bhiwandi",
+      "category": "Moderate",
+      "aqi": 125,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 46,
+      "city": "Bhiwani",
+      "category": "Poor",
+      "aqi": 284,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 47,
+      "city": "Bhopal",
+      "category": "Moderate",
+      "aqi": 163,
+      "prominent_pollutant": "PM2.5, O3",
+      "stations_participated": 3,
+      "stations_total": 3
+    },
+    {
+      "sno": 48,
+      "city": "Bhubaneswar",
+      "category": "Satisfactory",
+      "aqi": 100,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 2
+    },
+    {
+      "sno": 49,
+      "city": "Bikaner",
+      "category": "Moderate",
+      "aqi": 173,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 63,
-      "city": "Chandigarh",
+      "sno": 50,
+      "city": "Bilaspur",
       "category": "Moderate",
-      "aqi": 113,
-      "prominent_pollutant": "PM10, PM2.5",
-      "stations_participated": 3,
+      "aqi": 103,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 51,
+      "city": "Bileipada",
+      "category": "Poor",
+      "aqi": 241,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 52,
+      "city": "Boisar",
+      "category": "Satisfactory",
+      "aqi": 97,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 53,
+      "city": "Brajrajnagar",
+      "category": "Satisfactory",
+      "aqi": 53,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 54,
+      "city": "Bulandshahr",
+      "category": "Moderate",
+      "aqi": 140,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 55,
+      "city": "Bundi",
+      "category": "Moderate",
+      "aqi": 156,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 56,
+      "city": "Buxar",
+      "category": "Moderate",
+      "aqi": 183,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 57,
+      "city": "Byasanagar",
+      "category": "Moderate",
+      "aqi": 109,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 58,
+      "city": "Byrnihat (Assam)",
+      "category": "Moderate",
+      "aqi": 117,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 59,
+      "city": "Byrnihat (Meghalaya)",
+      "category": "Moderate",
+      "aqi": 109,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 60,
+      "city": "Chamarajanagar",
+      "category": "Good",
+      "aqi": 45,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 61,
+      "city": "Chandigarh",
+      "category": "Satisfactory",
+      "aqi": 88,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 2,
       "stations_total": 3
     },
     {
-      "sno": 64,
+      "sno": 62,
       "city": "Chandrapur",
       "category": "Moderate",
-      "aqi": 149,
+      "aqi": 151,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 2,
       "stations_total": 2
     },
     {
-      "sno": 65,
+      "sno": 63,
       "city": "Charkhi dadri",
-      "category": "Moderate",
-      "aqi": 175,
+      "category": "Poor",
+      "aqi": 242,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 64,
+      "city": "Chennai",
+      "category": "Satisfactory",
+      "aqi": 100,
+      "prominent_pollutant": "PM10, PM2.5",
+      "stations_participated": 7,
+      "stations_total": 9
+    },
+    {
+      "sno": 65,
+      "city": "Chhal",
+      "category": "Satisfactory",
+      "aqi": 62,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 66,
-      "city": "Chennai",
-      "category": "Satisfactory",
-      "aqi": 72,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 7,
-      "stations_total": 9
-    },
-    {
-      "sno": 67,
-      "city": "Chhal",
-      "category": "Satisfactory",
-      "aqi": 65,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 68,
       "city": "Chhapra",
       "category": "Moderate",
       "aqi": 119,
@@ -616,143 +598,26 @@
       "stations_total": 1
     },
     {
-      "sno": 69,
+      "sno": 67,
       "city": "Chikkaballapur",
-      "category": "Good",
-      "aqi": 37,
-      "prominent_pollutant": "PM10",
+      "category": "Satisfactory",
+      "aqi": 91,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 70,
+      "sno": 68,
       "city": "Chikkamagaluru",
-      "category": "Good",
-      "aqi": 49,
+      "category": "Satisfactory",
+      "aqi": 57,
       "prominent_pollutant": "CO",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 71,
+      "sno": 69,
       "city": "Chittoor",
-      "category": "Satisfactory",
-      "aqi": 83,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 72,
-      "city": "Churu",
-      "category": "Moderate",
-      "aqi": 169,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 73,
-      "city": "Cuttack",
-      "category": "Satisfactory",
-      "aqi": 94,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 74,
-      "city": "Damoh",
-      "category": "Moderate",
-      "aqi": 157,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 75,
-      "city": "Darbhanga",
-      "category": "Poor",
-      "aqi": 267,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 76,
-      "city": "Dausa",
-      "category": "Moderate",
-      "aqi": 121,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 77,
-      "city": "Davanagere",
-      "category": "Satisfactory",
-      "aqi": 62,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 78,
-      "city": "Deeg",
-      "category": "Moderate",
-      "aqi": 106,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 79,
-      "city": "Dehradun",
-      "category": "Satisfactory",
-      "aqi": 65,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 80,
-      "city": "Delhi",
-      "category": "Poor",
-      "aqi": 293,
-      "prominent_pollutant": "PM2.5, PM10",
-      "stations_participated": 59,
-      "stations_total": 59
-    },
-    {
-      "sno": 81,
-      "city": "Dewas",
-      "category": "Moderate",
-      "aqi": 155,
-      "prominent_pollutant": "NO2",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 82,
-      "city": "Dharuhera",
-      "category": "Very Poor",
-      "aqi": 302,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 83,
-      "city": "Dharwad",
-      "category": "Satisfactory",
-      "aqi": 84,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 84,
-      "city": "Dholpur",
       "category": "Moderate",
       "aqi": 110,
       "prominent_pollutant": "PM2.5",
@@ -760,71 +625,17 @@
       "stations_total": 1
     },
     {
-      "sno": 85,
-      "city": "Dhule",
+      "sno": 70,
+      "city": "Chittorgarh",
       "category": "Moderate",
-      "aqi": 135,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 86,
-      "city": "Dombivli",
-      "category": "Satisfactory",
-      "aqi": 99,
+      "aqi": 183,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 87,
-      "city": "Dungarpur",
-      "category": "Moderate",
-      "aqi": 105,
-      "prominent_pollutant": "O3",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 88,
-      "city": "Durgapur",
-      "category": "Satisfactory",
-      "aqi": 78,
-      "prominent_pollutant": "CO, PM10, PM2.5",
-      "stations_participated": 3,
-      "stations_total": 3
-    },
-    {
-      "sno": 89,
-      "city": "Eloor",
-      "category": "Good",
-      "aqi": 30,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 90,
-      "city": "Eluru",
-      "category": "Satisfactory",
-      "aqi": 69,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 91,
-      "city": "Faridabad",
-      "category": "Poor",
-      "aqi": 240,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 3,
-      "stations_total": 3
-    },
-    {
-      "sno": 92,
-      "city": "Fatehabad",
+      "sno": 71,
+      "city": "Churu",
       "category": "Moderate",
       "aqi": 190,
       "prominent_pollutant": "PM10",
@@ -832,80 +643,188 @@
       "stations_total": 1
     },
     {
-      "sno": 93,
-      "city": "Fatehpur sikri",
+      "sno": 72,
+      "city": "Damoh",
+      "category": "Poor",
+      "aqi": 218,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 73,
+      "city": "Darbhanga",
+      "category": "Poor",
+      "aqi": 234,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 74,
+      "city": "Dausa",
+      "category": "Moderate",
+      "aqi": 142,
+      "prominent_pollutant": "O3",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 75,
+      "city": "Deeg",
+      "category": "Moderate",
+      "aqi": 158,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 76,
+      "city": "Dehradun",
       "category": "Satisfactory",
-      "aqi": 87,
+      "aqi": 56,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 94,
+      "sno": 77,
+      "city": "Delhi",
+      "category": "Very Poor",
+      "aqi": 311,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 59,
+      "stations_total": 59
+    },
+    {
+      "sno": 78,
+      "city": "Dewas",
+      "category": "Moderate",
+      "aqi": 160,
+      "prominent_pollutant": "NO2",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 79,
+      "city": "Dharuhera",
+      "category": "Poor",
+      "aqi": 267,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 80,
+      "city": "Dharwad",
+      "category": "Satisfactory",
+      "aqi": 92,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 81,
+      "city": "Dholpur",
+      "category": "Poor",
+      "aqi": 205,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 82,
+      "city": "Dhule",
+      "category": "Moderate",
+      "aqi": 136,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 83,
+      "city": "Dombivli",
+      "category": "Satisfactory",
+      "aqi": 100,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 84,
+      "city": "Dungarpur",
+      "category": "Moderate",
+      "aqi": 108,
+      "prominent_pollutant": "O3",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 85,
+      "city": "Durgapur",
+      "category": "Satisfactory",
+      "aqi": 65,
+      "prominent_pollutant": "NO2, PM10",
+      "stations_participated": 3,
+      "stations_total": 3
+    },
+    {
+      "sno": 86,
+      "city": "Eluru",
+      "category": "Satisfactory",
+      "aqi": 63,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 87,
+      "city": "Faridabad",
+      "category": "Moderate",
+      "aqi": 193,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 3,
+      "stations_total": 4
+    },
+    {
+      "sno": 88,
+      "city": "Fatehabad",
+      "category": "Poor",
+      "aqi": 212,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 89,
+      "city": "Fatehpur sikri",
+      "category": "Moderate",
+      "aqi": 143,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 90,
       "city": "Firozabad",
       "category": "Moderate",
-      "aqi": 124,
-      "prominent_pollutant": "PM2.5, PM10",
-      "stations_participated": 2,
+      "aqi": 156,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
       "stations_total": 2
     },
     {
-      "sno": 95,
+      "sno": 91,
       "city": "Gadag",
       "category": "Satisfactory",
-      "aqi": 66,
-      "prominent_pollutant": "CO",
+      "aqi": 61,
+      "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 96,
+      "sno": 92,
       "city": "Gajraula",
-      "category": "Moderate",
-      "aqi": 180,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 97,
-      "city": "Gandhinagar",
-      "category": "Moderate",
-      "aqi": 124,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 3,
-      "stations_total": 3
-    },
-    {
-      "sno": 98,
-      "city": "Gangtok",
-      "category": "Good",
-      "aqi": 25,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 99,
-      "city": "Gaya",
-      "category": "Moderate",
-      "aqi": 169,
-      "prominent_pollutant": "PM10, PM2.5",
-      "stations_participated": 3,
-      "stations_total": 3
-    },
-    {
-      "sno": 100,
-      "city": "Ghaziabad",
-      "category": "Poor",
-      "aqi": 236,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 7,
-      "stations_total": 9
-    },
-    {
-      "sno": 101,
-      "city": "Gopalganj",
       "category": "Moderate",
       "aqi": 153,
       "prominent_pollutant": "PM2.5",
@@ -913,277 +832,322 @@
       "stations_total": 1
     },
     {
-      "sno": 102,
-      "city": "Gorakhpur",
+      "sno": 93,
+      "city": "Gandhinagar",
+      "category": "Satisfactory",
+      "aqi": 97,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 3,
+      "stations_total": 3
+    },
+    {
+      "sno": 94,
+      "city": "Gangtok",
+      "category": "Good",
+      "aqi": 17,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 95,
+      "city": "Gaya",
       "category": "Moderate",
-      "aqi": 107,
+      "aqi": 182,
+      "prominent_pollutant": "PM10, PM2.5",
+      "stations_participated": 3,
+      "stations_total": 3
+    },
+    {
+      "sno": 96,
+      "city": "Ghaziabad",
+      "category": "Poor",
+      "aqi": 225,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 9,
+      "stations_total": 9
+    },
+    {
+      "sno": 97,
+      "city": "Gopalganj",
+      "category": "Moderate",
+      "aqi": 132,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 103,
+      "sno": 98,
+      "city": "Gorakhpur",
+      "category": "Satisfactory",
+      "aqi": 96,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 99,
       "city": "Greater noida",
       "category": "Poor",
-      "aqi": 267,
+      "aqi": 208,
       "prominent_pollutant": "PM2.5",
-      "stations_participated": 7,
+      "stations_participated": 6,
       "stations_total": 7
     },
     {
-      "sno": 104,
+      "sno": 100,
       "city": "Gummidipoondi",
       "category": "Moderate",
-      "aqi": 138,
+      "aqi": 136,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 101,
+      "city": "Gurugram",
+      "category": "Poor",
+      "aqi": 280,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 4,
+      "stations_total": 4
+    },
+    {
+      "sno": 102,
+      "city": "Guwahati",
+      "category": "Moderate",
+      "aqi": 110,
+      "prominent_pollutant": "PM2.5, SO2",
+      "stations_participated": 3,
+      "stations_total": 4
+    },
+    {
+      "sno": 103,
+      "city": "Gwalior",
+      "category": "Poor",
+      "aqi": 289,
+      "prominent_pollutant": "PM2.5, PM10",
+      "stations_participated": 3,
+      "stations_total": 4
+    },
+    {
+      "sno": 104,
+      "city": "Hajipur",
+      "category": "Moderate",
+      "aqi": 189,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 105,
-      "city": "Gurugram",
-      "category": "Poor",
-      "aqi": 262,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 4,
-      "stations_total": 4
+      "city": "Haldia",
+      "category": "Satisfactory",
+      "aqi": 93,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
     },
     {
       "sno": 106,
-      "city": "Guwahati",
+      "city": "Hanumangarh",
       "category": "Moderate",
-      "aqi": 109,
-      "prominent_pollutant": "PM2.5, SO2",
-      "stations_participated": 3,
-      "stations_total": 4
-    },
-    {
-      "sno": 107,
-      "city": "Gwalior",
-      "category": "Poor",
-      "aqi": 221,
-      "prominent_pollutant": "PM2.5, PM10",
-      "stations_participated": 3,
-      "stations_total": 4
-    },
-    {
-      "sno": 108,
-      "city": "Hajipur",
-      "category": "Poor",
-      "aqi": 223,
+      "aqi": 127,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 109,
-      "city": "Haldia",
+      "sno": 107,
+      "city": "Hapur",
       "category": "Moderate",
-      "aqi": 111,
+      "aqi": 118,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 108,
+      "city": "Hingoli",
+      "category": "Moderate",
+      "aqi": 168,
+      "prominent_pollutant": "O3",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 109,
+      "city": "Hisar",
+      "category": "Poor",
+      "aqi": 209,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 110,
-      "city": "Hanumangarh",
-      "category": "Poor",
-      "aqi": 236,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 111,
-      "city": "Hapur",
-      "category": "Moderate",
-      "aqi": 133,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 112,
-      "city": "Hingoli",
-      "category": "Moderate",
-      "aqi": 170,
-      "prominent_pollutant": "O3",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 113,
-      "city": "Hisar",
-      "category": "Poor",
-      "aqi": 218,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 114,
       "city": "Howrah",
-      "category": "Moderate",
-      "aqi": 107,
-      "prominent_pollutant": "PM2.5, PM10",
+      "category": "Satisfactory",
+      "aqi": 91,
+      "prominent_pollutant": "PM10",
       "stations_participated": 5,
       "stations_total": 5
     },
     {
-      "sno": 115,
+      "sno": 111,
       "city": "Hubballi",
       "category": "Satisfactory",
-      "aqi": 62,
+      "aqi": 67,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 2
     },
     {
-      "sno": 116,
+      "sno": 112,
       "city": "Hyderabad",
       "category": "Satisfactory",
-      "aqi": 76,
+      "aqi": 75,
       "prominent_pollutant": "PM10, PM2.5",
-      "stations_participated": 11,
+      "stations_participated": 13,
       "stations_total": 14
     },
     {
-      "sno": 117,
+      "sno": 113,
       "city": "Indore",
       "category": "Satisfactory",
-      "aqi": 83,
-      "prominent_pollutant": "O3, PM10, PM2.5",
+      "aqi": 96,
+      "prominent_pollutant": "O3, PM2.5",
       "stations_participated": 5,
       "stations_total": 6
     },
     {
-      "sno": 118,
+      "sno": 114,
       "city": "Jabalpur",
-      "category": "Moderate",
-      "aqi": 112,
-      "prominent_pollutant": "PM2.5, O3",
+      "category": "Satisfactory",
+      "aqi": 94,
+      "prominent_pollutant": "PM2.5, PM10",
       "stations_participated": 4,
       "stations_total": 4
     },
     {
-      "sno": 119,
+      "sno": 115,
       "city": "Jaipur",
       "category": "Moderate",
-      "aqi": 151,
-      "prominent_pollutant": "PM10, PM2.5",
+      "aqi": 198,
+      "prominent_pollutant": "PM2.5, PM10",
       "stations_participated": 6,
       "stations_total": 7
     },
     {
-      "sno": 120,
+      "sno": 116,
       "city": "Jaisalmer",
       "category": "Moderate",
-      "aqi": 173,
+      "aqi": 119,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 117,
+      "city": "Jalandhar",
+      "category": "Moderate",
+      "aqi": 142,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 118,
+      "city": "Jalgaon",
+      "category": "Satisfactory",
+      "aqi": 90,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 119,
+      "city": "Jalna",
+      "category": "Moderate",
+      "aqi": 124,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 120,
+      "city": "Jalore",
+      "category": "Moderate",
+      "aqi": 113,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 121,
-      "city": "Jalandhar",
+      "city": "Jamui",
       "category": "Moderate",
-      "aqi": 180,
+      "aqi": 133,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 122,
-      "city": "Jalgaon",
-      "category": "Satisfactory",
-      "aqi": 95,
-      "prominent_pollutant": "PM10",
+      "city": "Jhalawar",
+      "category": "Moderate",
+      "aqi": 174,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 123,
-      "city": "Jalna",
-      "category": "Moderate",
-      "aqi": 130,
+      "city": "Jhansi",
+      "category": "Satisfactory",
+      "aqi": 92,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 124,
-      "city": "Jalore",
-      "category": "Moderate",
-      "aqi": 153,
-      "prominent_pollutant": "PM10",
+      "city": "Jhunjhunu",
+      "category": "Poor",
+      "aqi": 269,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 125,
-      "city": "Jamui",
-      "category": "Moderate",
-      "aqi": 153,
+      "city": "Jind",
+      "category": "Satisfactory",
+      "aqi": 92,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 126,
-      "city": "Jhalawar",
+      "city": "Jodhpur",
       "category": "Moderate",
-      "aqi": 164,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
+      "aqi": 131,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 5,
+      "stations_total": 5
     },
     {
       "sno": 127,
-      "city": "Jhansi",
-      "category": "Satisfactory",
-      "aqi": 74,
+      "city": "Jorapokhar",
+      "category": "Moderate",
+      "aqi": 113,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 128,
-      "city": "Jhunjhunu",
-      "category": "Moderate",
-      "aqi": 162,
-      "prominent_pollutant": "O3",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 129,
-      "city": "Jind",
-      "category": "Moderate",
-      "aqi": 137,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 130,
-      "city": "Jodhpur",
-      "category": "Moderate",
-      "aqi": 138,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 5,
-      "stations_total": 5
-    },
-    {
-      "sno": 131,
-      "city": "Jorapokhar",
-      "category": "Moderate",
-      "aqi": 114,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 132,
       "city": "Kadapa",
       "category": "Satisfactory",
       "aqi": 63,
@@ -1192,161 +1156,269 @@
       "stations_total": 1
     },
     {
-      "sno": 133,
-      "city": "Kakinada",
-      "category": "Satisfactory",
-      "aqi": 88,
+      "sno": 129,
+      "city": "Kaithal",
+      "category": "Moderate",
+      "aqi": 138,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 134,
+      "sno": 130,
+      "city": "Kakinada",
+      "category": "Satisfactory",
+      "aqi": 77,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 131,
       "city": "Kalaburagi",
       "category": "Good",
-      "aqi": 35,
+      "aqi": 37,
       "prominent_pollutant": "CO",
       "stations_participated": 1,
       "stations_total": 2
     },
     {
-      "sno": 135,
+      "sno": 132,
       "city": "Kalyan",
-      "category": "Moderate",
-      "aqi": 117,
+      "category": "Satisfactory",
+      "aqi": 92,
       "prominent_pollutant": "PM2.5",
-      "stations_participated": 2,
+      "stations_participated": 1,
       "stations_total": 3
     },
     {
-      "sno": 136,
+      "sno": 133,
       "city": "Kalyan",
       "category": "Satisfactory",
-      "aqi": 82,
+      "aqi": 91,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 3
     },
     {
+      "sno": 134,
+      "city": "Kanpur",
+      "category": "Moderate",
+      "aqi": 182,
+      "prominent_pollutant": "PM2.5, PM10",
+      "stations_participated": 3,
+      "stations_total": 4
+    },
+    {
+      "sno": 135,
+      "city": "Karauli",
+      "category": "Moderate",
+      "aqi": 138,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 136,
+      "city": "Karnal",
+      "category": "Moderate",
+      "aqi": 132,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
       "sno": 137,
-      "city": "Kannur",
+      "city": "Karwar",
       "category": "Satisfactory",
-      "aqi": 70,
+      "aqi": 53,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 138,
-      "city": "Kanpur",
-      "category": "Moderate",
-      "aqi": 154,
-      "prominent_pollutant": "PM2.5, PM10",
-      "stations_participated": 3,
-      "stations_total": 4
+      "city": "Kashipur",
+      "category": "Satisfactory",
+      "aqi": 98,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
     },
     {
       "sno": 139,
-      "city": "Karauli",
-      "category": "Moderate",
-      "aqi": 102,
-      "prominent_pollutant": "PM10",
+      "city": "Katihar",
+      "category": "Satisfactory",
+      "aqi": 67,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 140,
-      "city": "Karnal",
-      "category": "Moderate",
-      "aqi": 169,
+      "city": "Katni",
+      "category": "Poor",
+      "aqi": 213,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 141,
-      "city": "Karwar",
-      "category": "Good",
-      "aqi": 39,
+      "city": "Keonjhar",
+      "category": "Satisfactory",
+      "aqi": 94,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 142,
-      "city": "Katihar",
-      "category": "Satisfactory",
-      "aqi": 87,
+      "city": "Khairthal",
+      "category": "Very Poor",
+      "aqi": 324,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 143,
-      "city": "Katni",
-      "category": "Poor",
-      "aqi": 208,
+      "city": "Khanna",
+      "category": "Moderate",
+      "aqi": 110,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 144,
-      "city": "Keonjhar",
-      "category": "Moderate",
-      "aqi": 108,
-      "prominent_pollutant": "PM10",
+      "city": "Khora",
+      "category": "Poor",
+      "aqi": 266,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 145,
-      "city": "Khairthal",
-      "category": "Poor",
-      "aqi": 275,
+      "city": "Khurja",
+      "category": "Moderate",
+      "aqi": 149,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 146,
-      "city": "Khanna",
-      "category": "Poor",
-      "aqi": 216,
+      "city": "Kishanganj",
+      "category": "Good",
+      "aqi": 44,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 147,
-      "city": "Khora",
-      "category": "Poor",
-      "aqi": 298,
-      "prominent_pollutant": "PM2.5",
+      "city": "Kiul",
+      "category": "Moderate",
+      "aqi": 124,
+      "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 148,
-      "city": "Khurja",
-      "category": "Poor",
-      "aqi": 234,
-      "prominent_pollutant": "PM2.5",
+      "city": "Kohima",
+      "category": "Satisfactory",
+      "aqi": 64,
+      "prominent_pollutant": "SO2",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 149,
-      "city": "Kishanganj",
+      "city": "Kolar",
       "category": "Satisfactory",
-      "aqi": 65,
-      "prominent_pollutant": "PM2.5",
+      "aqi": 70,
+      "prominent_pollutant": "CO",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 150,
-      "city": "Kiul",
+      "city": "Kolhapur",
+      "category": "Satisfactory",
+      "aqi": 77,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 2,
+      "stations_total": 2
+    },
+    {
+      "sno": 151,
+      "city": "Kolkata",
+      "category": "Satisfactory",
+      "aqi": 72,
+      "prominent_pollutant": "PM2.5, PM10",
+      "stations_participated": 6,
+      "stations_total": 7
+    },
+    {
+      "sno": 152,
+      "city": "Korba",
+      "category": "Satisfactory",
+      "aqi": 60,
+      "prominent_pollutant": "PM10, O3",
+      "stations_participated": 2,
+      "stations_total": 2
+    },
+    {
+      "sno": 153,
+      "city": "Kota",
+      "category": "Moderate",
+      "aqi": 168,
+      "prominent_pollutant": "PM2.5, O3",
+      "stations_participated": 3,
+      "stations_total": 3
+    },
+    {
+      "sno": 154,
+      "city": "Kotputli",
+      "category": "Moderate",
+      "aqi": 125,
+      "prominent_pollutant": "O3",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 155,
+      "city": "Kunjemura",
+      "category": "Satisfactory",
+      "aqi": 88,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 156,
+      "city": "Kurnool",
+      "category": "Satisfactory",
+      "aqi": 81,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 157,
+      "city": "Kurukshetra",
+      "category": "Moderate",
+      "aqi": 167,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 158,
+      "city": "Latur",
       "category": "Moderate",
       "aqi": 142,
       "prominent_pollutant": "PM2.5",
@@ -1354,160 +1426,61 @@
       "stations_total": 1
     },
     {
-      "sno": 151,
-      "city": "Kolar",
+      "sno": 159,
+      "city": "Leh",
       "category": "Satisfactory",
-      "aqi": 65,
-      "prominent_pollutant": "CO",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 152,
-      "city": "Kolhapur",
-      "category": "Satisfactory",
-      "aqi": 64,
-      "prominent_pollutant": "PM2.5, PM10",
-      "stations_participated": 2,
-      "stations_total": 2
-    },
-    {
-      "sno": 153,
-      "city": "Kolkata",
-      "category": "Satisfactory",
-      "aqi": 91,
-      "prominent_pollutant": "PM2.5, PM10",
-      "stations_participated": 6,
-      "stations_total": 7
-    },
-    {
-      "sno": 154,
-      "city": "Koppal",
-      "category": "Satisfactory",
-      "aqi": 61,
-      "prominent_pollutant": "NO2",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 155,
-      "city": "Korba",
-      "category": "Satisfactory",
-      "aqi": 65,
-      "prominent_pollutant": "O3, PM10",
-      "stations_participated": 2,
-      "stations_total": 2
-    },
-    {
-      "sno": 156,
-      "city": "Kota",
-      "category": "Moderate",
-      "aqi": 152,
-      "prominent_pollutant": "PM2.5, PM10",
-      "stations_participated": 3,
-      "stations_total": 3
-    },
-    {
-      "sno": 157,
-      "city": "Kotputli",
-      "category": "Moderate",
-      "aqi": 126,
-      "prominent_pollutant": "O3",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 158,
-      "city": "Kunjemura",
-      "category": "Satisfactory",
-      "aqi": 91,
+      "aqi": 57,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 159,
-      "city": "Kurnool",
-      "category": "Satisfactory",
-      "aqi": 68,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
       "sno": 160,
-      "city": "Kurukshetra",
-      "category": "Poor",
-      "aqi": 228,
+      "city": "Lucknow",
+      "category": "Moderate",
+      "aqi": 199,
       "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
+      "stations_participated": 6,
+      "stations_total": 6
     },
     {
       "sno": 161,
-      "city": "Latur",
-      "category": "Satisfactory",
-      "aqi": 99,
+      "city": "Ludhiana",
+      "category": "Poor",
+      "aqi": 240,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 162,
-      "city": "Lucknow",
-      "category": "Moderate",
-      "aqi": 183,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 6,
-      "stations_total": 6
+      "city": "Machilipatnam",
+      "category": "Satisfactory",
+      "aqi": 65,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
     },
     {
       "sno": 163,
-      "city": "Ludhiana",
-      "category": "Poor",
-      "aqi": 277,
+      "city": "Madikeri",
+      "category": "Satisfactory",
+      "aqi": 55,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 164,
-      "city": "Machilipatnam",
-      "category": "Satisfactory",
-      "aqi": 63,
+      "city": "Mahad",
+      "category": "Moderate",
+      "aqi": 116,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 165,
-      "city": "Madhubani",
-      "category": "Poor",
-      "aqi": 210,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 166,
-      "city": "Madikeri",
-      "category": "Good",
-      "aqi": 22,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 167,
-      "city": "Mahad",
-      "category": "Moderate",
-      "aqi": 107,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 168,
       "city": "Maihar",
       "category": "Satisfactory",
       "aqi": 60,
@@ -1516,107 +1489,35 @@
       "stations_total": 1
     },
     {
-      "sno": 169,
+      "sno": 166,
       "city": "Malegaon",
       "category": "Moderate",
-      "aqi": 164,
+      "aqi": 171,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 170,
+      "sno": 167,
       "city": "Mandideep",
       "category": "Moderate",
-      "aqi": 195,
-      "prominent_pollutant": "PM10",
+      "aqi": 152,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 171,
+      "sno": 168,
       "city": "Mandi gobindgarh",
       "category": "Poor",
-      "aqi": 219,
+      "aqi": 232,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 172,
+      "sno": 169,
       "city": "Mandikhera",
-      "category": "Poor",
-      "aqi": 289,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 173,
-      "city": "Manesar",
-      "category": "Poor",
-      "aqi": 224,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 174,
-      "city": "Mangalore",
-      "category": "Satisfactory",
-      "aqi": 91,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 175,
-      "city": "Manguraha",
-      "category": "Satisfactory",
-      "aqi": 71,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 176,
-      "city": "Mathura",
-      "category": "Satisfactory",
-      "aqi": 100,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 177,
-      "city": "Meerut",
-      "category": "Poor",
-      "aqi": 263,
-      "prominent_pollutant": "PM2.5, PM10",
-      "stations_participated": 5,
-      "stations_total": 5
-    },
-    {
-      "sno": 178,
-      "city": "Mehsana",
-      "category": "Satisfactory",
-      "aqi": 79,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 179,
-      "city": "Milupara",
-      "category": "Moderate",
-      "aqi": 102,
-      "prominent_pollutant": "O3",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 180,
-      "city": "Modinagar",
       "category": "Poor",
       "aqi": 255,
       "prominent_pollutant": "PM2.5",
@@ -1624,107 +1525,71 @@
       "stations_total": 1
     },
     {
-      "sno": 181,
-      "city": "Moradabad",
-      "category": "Moderate",
-      "aqi": 135,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 6,
-      "stations_total": 6
-    },
-    {
-      "sno": 182,
-      "city": "Motihari",
-      "category": "Moderate",
-      "aqi": 179,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 183,
-      "city": "Mumbai",
-      "category": "Moderate",
-      "aqi": 128,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 22,
-      "stations_total": 26
-    },
-    {
-      "sno": 184,
-      "city": "Munger",
-      "category": "Moderate",
-      "aqi": 125,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 185,
-      "city": "Muzaffarnagar",
+      "sno": 170,
+      "city": "Manesar",
       "category": "Poor",
-      "aqi": 229,
+      "aqi": 210,
       "prominent_pollutant": "PM2.5",
-      "stations_participated": 2,
-      "stations_total": 2
+      "stations_participated": 1,
+      "stations_total": 1
     },
     {
-      "sno": 186,
-      "city": "Muzaffarpur",
-      "category": "Moderate",
-      "aqi": 102,
-      "prominent_pollutant": "PM2.5, PM10",
-      "stations_participated": 3,
-      "stations_total": 3
-    },
-    {
-      "sno": 187,
-      "city": "Mysuru",
+      "sno": 171,
+      "city": "Mangalore",
       "category": "Satisfactory",
-      "aqi": 63,
+      "aqi": 83,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 188,
-      "city": "Nagaon",
+      "sno": 172,
+      "city": "Manguraha",
       "category": "Satisfactory",
-      "aqi": 67,
+      "aqi": 54,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 189,
-      "city": "Nagaur",
+      "sno": 173,
+      "city": "Mathura",
       "category": "Moderate",
-      "aqi": 189,
+      "aqi": 127,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 174,
+      "city": "Meerut",
+      "category": "Moderate",
+      "aqi": 193,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 5,
+      "stations_total": 5
+    },
+    {
+      "sno": 175,
+      "city": "Mehsana",
+      "category": "Satisfactory",
+      "aqi": 73,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 190,
-      "city": "Nagpur",
-      "category": "Poor",
-      "aqi": 236,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 4,
-      "stations_total": 4
-    },
-    {
-      "sno": 191,
-      "city": "Nalbari",
-      "category": "Good",
-      "aqi": 47,
-      "prominent_pollutant": "PM2.5",
+      "sno": 176,
+      "city": "Milupara",
+      "category": "Satisfactory",
+      "aqi": 88,
+      "prominent_pollutant": "O3",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 192,
-      "city": "Nanded",
+      "sno": 177,
+      "city": "Mira-bhayandar",
       "category": "Moderate",
       "aqi": 118,
       "prominent_pollutant": "PM10",
@@ -1732,8 +1597,296 @@
       "stations_total": 1
     },
     {
-      "sno": 193,
+      "sno": 178,
+      "city": "Modinagar",
+      "category": "Moderate",
+      "aqi": 131,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 179,
+      "city": "Moradabad",
+      "category": "Moderate",
+      "aqi": 108,
+      "prominent_pollutant": "PM2.5, PM10",
+      "stations_participated": 6,
+      "stations_total": 6
+    },
+    {
+      "sno": 180,
+      "city": "Motihari",
+      "category": "Moderate",
+      "aqi": 140,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 181,
+      "city": "Mumbai",
+      "category": "Moderate",
+      "aqi": 110,
+      "prominent_pollutant": "PM2.5, PM10",
+      "stations_participated": 24,
+      "stations_total": 26
+    },
+    {
+      "sno": 182,
+      "city": "Munger",
+      "category": "Moderate",
+      "aqi": 113,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 183,
+      "city": "Muzaffarnagar",
+      "category": "Poor",
+      "aqi": 218,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 2,
+      "stations_total": 2
+    },
+    {
+      "sno": 184,
+      "city": "Muzaffarpur",
+      "category": "Satisfactory",
+      "aqi": 94,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 3,
+      "stations_total": 3
+    },
+    {
+      "sno": 185,
+      "city": "Mysuru",
+      "category": "Satisfactory",
+      "aqi": 84,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 186,
+      "city": "Nagaon",
+      "category": "Satisfactory",
+      "aqi": 75,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 187,
+      "city": "Nagaur",
+      "category": "Moderate",
+      "aqi": 194,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 188,
+      "city": "Nagpur",
+      "category": "Poor",
+      "aqi": 237,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 4,
+      "stations_total": 4
+    },
+    {
+      "sno": 189,
+      "city": "Nalbari",
+      "category": "Satisfactory",
+      "aqi": 58,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 190,
+      "city": "Nanded",
+      "category": "Moderate",
+      "aqi": 127,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 191,
       "city": "Nandesari",
+      "category": "Satisfactory",
+      "aqi": 54,
+      "prominent_pollutant": "NO2",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 192,
+      "city": "Narnaul",
+      "category": "Poor",
+      "aqi": 258,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 193,
+      "city": "Nashik",
+      "category": "Moderate",
+      "aqi": 114,
+      "prominent_pollutant": "PM10, PM2.5",
+      "stations_participated": 4,
+      "stations_total": 4
+    },
+    {
+      "sno": 194,
+      "city": "Navi mumbai",
+      "category": "Moderate",
+      "aqi": 116,
+      "prominent_pollutant": "PM10, PM2.5",
+      "stations_participated": 6,
+      "stations_total": 8
+    },
+    {
+      "sno": 195,
+      "city": "Nayagarh",
+      "category": "Satisfactory",
+      "aqi": 100,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 196,
+      "city": "Neemrana",
+      "category": "Poor",
+      "aqi": 217,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 197,
+      "city": "Nellore",
+      "category": "Satisfactory",
+      "aqi": 54,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 198,
+      "city": "Noida",
+      "category": "Poor",
+      "aqi": 223,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 6,
+      "stations_total": 8
+    },
+    {
+      "sno": 199,
+      "city": "Ongole",
+      "category": "Satisfactory",
+      "aqi": 96,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 200,
+      "city": "Pali",
+      "category": "Moderate",
+      "aqi": 125,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 201,
+      "city": "Palwal",
+      "category": "Satisfactory",
+      "aqi": 88,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 202,
+      "city": "Pampore",
+      "category": "Moderate",
+      "aqi": 166,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 203,
+      "city": "Panchgaon",
+      "category": "Poor",
+      "aqi": 282,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 204,
+      "city": "Panchkula",
+      "category": "Satisfactory",
+      "aqi": 57,
+      "prominent_pollutant": "O3",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 205,
+      "city": "Panipat",
+      "category": "Moderate",
+      "aqi": 159,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 206,
+      "city": "Paradeep",
+      "category": "Satisfactory",
+      "aqi": 94,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 207,
+      "city": "Parbhani",
+      "category": "Moderate",
+      "aqi": 118,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 208,
+      "city": "Patiala",
+      "category": "Moderate",
+      "aqi": 137,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 209,
+      "city": "Patna",
+      "category": "Moderate",
+      "aqi": 160,
+      "prominent_pollutant": "PM2.5, PM10",
+      "stations_participated": 6,
+      "stations_total": 6
+    },
+    {
+      "sno": 210,
+      "city": "Perundurai",
       "category": "Satisfactory",
       "aqi": 58,
       "prominent_pollutant": "PM10",
@@ -1741,352 +1894,199 @@
       "stations_total": 1
     },
     {
-      "sno": 194,
-      "city": "Narnaul",
-      "category": "Moderate",
-      "aqi": 173,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 195,
-      "city": "Nashik",
-      "category": "Moderate",
-      "aqi": 116,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 3,
-      "stations_total": 4
-    },
-    {
-      "sno": 196,
-      "city": "Navi mumbai",
-      "category": "Moderate",
-      "aqi": 104,
-      "prominent_pollutant": "PM2.5, PM10",
-      "stations_participated": 6,
-      "stations_total": 8
-    },
-    {
-      "sno": 197,
-      "city": "Nayagarh",
-      "category": "Moderate",
-      "aqi": 149,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 198,
-      "city": "Neemrana",
-      "category": "Moderate",
-      "aqi": 129,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 199,
-      "city": "Nellore",
-      "category": "Satisfactory",
-      "aqi": 53,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 200,
-      "city": "Noida",
-      "category": "Poor",
-      "aqi": 295,
-      "prominent_pollutant": "PM2.5, PM10",
-      "stations_participated": 8,
-      "stations_total": 8
-    },
-    {
-      "sno": 201,
-      "city": "Ongole",
-      "category": "Satisfactory",
-      "aqi": 84,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 202,
-      "city": "Pali",
-      "category": "Moderate",
-      "aqi": 113,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 203,
-      "city": "Palwal",
-      "category": "Moderate",
-      "aqi": 124,
-      "prominent_pollutant": "CO",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 204,
-      "city": "Pampore",
-      "category": "Moderate",
-      "aqi": 155,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 205,
-      "city": "Panchgaon",
-      "category": "Poor",
-      "aqi": 300,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 206,
-      "city": "Panchkula",
-      "category": "Satisfactory",
-      "aqi": 92,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 207,
-      "city": "Panipat",
-      "category": "Moderate",
-      "aqi": 185,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 208,
-      "city": "Paradeep",
-      "category": "Poor",
-      "aqi": 202,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 209,
-      "city": "Parbhani",
-      "category": "Moderate",
-      "aqi": 114,
-      "prominent_pollutant": "O3",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 210,
-      "city": "Patiala",
-      "category": "Moderate",
-      "aqi": 157,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
       "sno": 211,
-      "city": "Patna",
-      "category": "Moderate",
-      "aqi": 145,
-      "prominent_pollutant": "PM2.5, PM10",
-      "stations_participated": 5,
-      "stations_total": 6
-    },
-    {
-      "sno": 212,
       "city": "Pimpri-chinchwad",
       "category": "Moderate",
-      "aqi": 130,
-      "prominent_pollutant": "PM10",
+      "aqi": 154,
+      "prominent_pollutant": "PM10, PM2.5",
       "stations_participated": 7,
       "stations_total": 8
     },
     {
-      "sno": 213,
+      "sno": 212,
       "city": "Pithampur",
       "category": "Moderate",
-      "aqi": 185,
+      "aqi": 164,
       "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 213,
+      "city": "Pratapgarh",
+      "category": "Moderate",
+      "aqi": 117,
+      "prominent_pollutant": "O3",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 214,
-      "city": "Pratapgarh",
-      "category": "Moderate",
-      "aqi": 103,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 215,
       "city": "Prayagraj",
       "category": "Moderate",
-      "aqi": 131,
-      "prominent_pollutant": "PM10, PM2.5",
+      "aqi": 139,
+      "prominent_pollutant": "PM2.5, PM10",
       "stations_participated": 3,
       "stations_total": 3
     },
     {
-      "sno": 216,
+      "sno": 215,
       "city": "Puducherry",
       "category": "Satisfactory",
-      "aqi": 56,
+      "aqi": 90,
       "prominent_pollutant": "O3",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 217,
+      "sno": 216,
       "city": "Pune",
       "category": "Moderate",
-      "aqi": 126,
-      "prominent_pollutant": "PM10",
+      "aqi": 140,
+      "prominent_pollutant": "PM2.5, PM10",
       "stations_participated": 7,
       "stations_total": 9
     },
     {
-      "sno": 218,
+      "sno": 217,
       "city": "Purnia",
       "category": "Satisfactory",
-      "aqi": 98,
+      "aqi": 95,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 219,
+      "sno": 218,
       "city": "Raebareli",
-      "category": "Moderate",
-      "aqi": 181,
-      "prominent_pollutant": "PM2.5, PM10",
-      "stations_participated": 2,
+      "category": "Poor",
+      "aqi": 294,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
       "stations_total": 2
     },
     {
-      "sno": 220,
+      "sno": 219,
       "city": "Raipur",
       "category": "Satisfactory",
-      "aqi": 96,
-      "prominent_pollutant": "PM10",
+      "aqi": 79,
+      "prominent_pollutant": "PM10, PM2.5",
       "stations_participated": 4,
       "stations_total": 4
     },
     {
-      "sno": 221,
+      "sno": 220,
       "city": "Rairangpur",
+      "category": "Satisfactory",
+      "aqi": 90,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 221,
+      "city": "Rajamahendravaram",
       "category": "Moderate",
-      "aqi": 101,
+      "aqi": 103,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 222,
-      "city": "Rajamahendravaram",
+      "city": "Rajgir",
       "category": "Moderate",
-      "aqi": 107,
-      "prominent_pollutant": "PM10",
+      "aqi": 133,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 223,
-      "city": "Rajgir",
-      "category": "Satisfactory",
-      "aqi": 95,
+      "city": "Rajkot",
+      "category": "Moderate",
+      "aqi": 160,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 224,
-      "city": "Rajkot",
-      "category": "Moderate",
-      "aqi": 135,
-      "prominent_pollutant": "PM10",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 225,
       "city": "Rajsamand",
-      "category": "Moderate",
-      "aqi": 113,
+      "category": "Satisfactory",
+      "aqi": 86,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 226,
+      "sno": 225,
       "city": "Ramanagara",
-      "category": "Good",
-      "aqi": 41,
+      "category": "Moderate",
+      "aqi": 117,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 227,
+      "sno": 226,
       "city": "Ramgarh",
       "category": "Moderate",
-      "aqi": 113,
+      "aqi": 149,
+      "prominent_pollutant": "PM2.5",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 227,
+      "city": "Rohtak",
+      "category": "Poor",
+      "aqi": 213,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 228,
-      "city": "Rohtak",
-      "category": "Poor",
-      "aqi": 214,
-      "prominent_pollutant": "PM2.5",
-      "stations_participated": 1,
-      "stations_total": 1
-    },
-    {
-      "sno": 229,
       "city": "Rourkela",
       "category": "Satisfactory",
-      "aqi": 88,
+      "aqi": 86,
       "prominent_pollutant": "PM2.5, PM10",
       "stations_participated": 3,
       "stations_total": 3
     },
     {
-      "sno": 230,
+      "sno": 229,
       "city": "Rupnagar",
       "category": "Satisfactory",
-      "aqi": 60,
+      "aqi": 54,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
-      "sno": 231,
+      "sno": 230,
       "city": "Sagar",
       "category": "Moderate",
-      "aqi": 131,
+      "aqi": 187,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 2,
       "stations_total": 2
     },
     {
-      "sno": 232,
+      "sno": 231,
       "city": "Saharsa",
       "category": "Moderate",
-      "aqi": 160,
+      "aqi": 118,
+      "prominent_pollutant": "PM10",
+      "stations_participated": 1,
+      "stations_total": 1
+    },
+    {
+      "sno": 232,
+      "city": "Samastipur",
+      "category": "Satisfactory",
+      "aqi": 71,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
@@ -2095,7 +2095,7 @@
       "sno": 233,
       "city": "Sangli",
       "category": "Satisfactory",
-      "aqi": 71,
+      "aqi": 70,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
@@ -2104,7 +2104,7 @@
       "sno": 234,
       "city": "Sasaram",
       "category": "Satisfactory",
-      "aqi": 67,
+      "aqi": 55,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
@@ -2113,7 +2113,7 @@
       "sno": 235,
       "city": "Satara",
       "category": "Satisfactory",
-      "aqi": 66,
+      "aqi": 92,
       "prominent_pollutant": "O3",
       "stations_participated": 1,
       "stations_total": 1
@@ -2131,7 +2131,7 @@
       "sno": 237,
       "city": "Sawai madhopur",
       "category": "Moderate",
-      "aqi": 195,
+      "aqi": 183,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
@@ -2140,7 +2140,7 @@
       "sno": 238,
       "city": "Shamli",
       "category": "Moderate",
-      "aqi": 153,
+      "aqi": 112,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
@@ -2148,18 +2148,18 @@
     {
       "sno": 239,
       "city": "Shillong",
-      "category": "Satisfactory",
-      "aqi": 57,
+      "category": "Good",
+      "aqi": 39,
       "prominent_pollutant": "O3",
-      "stations_participated": 2,
+      "stations_participated": 1,
       "stations_total": 2
     },
     {
       "sno": 240,
       "city": "Shivamogga",
       "category": "Good",
-      "aqi": 47,
-      "prominent_pollutant": "O3",
+      "aqi": 48,
+      "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
@@ -2167,8 +2167,8 @@
       "sno": 241,
       "city": "Sikar",
       "category": "Poor",
-      "aqi": 231,
-      "prominent_pollutant": "PM10",
+      "aqi": 207,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
@@ -2176,7 +2176,7 @@
       "sno": 242,
       "city": "Silchar",
       "category": "Satisfactory",
-      "aqi": 51,
+      "aqi": 54,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
@@ -2185,8 +2185,8 @@
       "sno": 243,
       "city": "Siliguri",
       "category": "Satisfactory",
-      "aqi": 67,
-      "prominent_pollutant": "PM10",
+      "aqi": 65,
+      "prominent_pollutant": "NO2",
       "stations_participated": 1,
       "stations_total": 1
     },
@@ -2194,8 +2194,8 @@
       "sno": 244,
       "city": "Singrauli",
       "category": "Poor",
-      "aqi": 270,
-      "prominent_pollutant": "PM10",
+      "aqi": 271,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
@@ -2203,7 +2203,7 @@
       "sno": 245,
       "city": "Sirohi",
       "category": "Satisfactory",
-      "aqi": 96,
+      "aqi": 94,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
@@ -2212,8 +2212,8 @@
       "sno": 246,
       "city": "Sirsa",
       "category": "Moderate",
-      "aqi": 119,
-      "prominent_pollutant": "PM10",
+      "aqi": 193,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
@@ -2221,7 +2221,7 @@
       "sno": 247,
       "city": "Sitamarhi",
       "category": "Moderate",
-      "aqi": 144,
+      "aqi": 104,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
@@ -2230,7 +2230,7 @@
       "sno": 248,
       "city": "Sivasagar",
       "category": "Satisfactory",
-      "aqi": 57,
+      "aqi": 60,
       "prominent_pollutant": "O3",
       "stations_participated": 1,
       "stations_total": 1
@@ -2238,9 +2238,9 @@
     {
       "sno": 249,
       "city": "Siwan",
-      "category": "Moderate",
-      "aqi": 113,
-      "prominent_pollutant": "PM2.5",
+      "category": "Satisfactory",
+      "aqi": 98,
+      "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
@@ -2248,8 +2248,8 @@
       "sno": 250,
       "city": "Solapur",
       "category": "Satisfactory",
-      "aqi": 78,
-      "prominent_pollutant": "PM10, O3",
+      "aqi": 99,
+      "prominent_pollutant": "O3, PM2.5, PM10",
       "stations_participated": 3,
       "stations_total": 3
     },
@@ -2257,7 +2257,7 @@
       "sno": 251,
       "city": "Sonipat",
       "category": "Poor",
-      "aqi": 234,
+      "aqi": 214,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
@@ -2266,7 +2266,7 @@
       "sno": 252,
       "city": "Sri ganganagar",
       "category": "Moderate",
-      "aqi": 178,
+      "aqi": 159,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
@@ -2275,8 +2275,8 @@
       "sno": 253,
       "city": "Srikakulam",
       "category": "Satisfactory",
-      "aqi": 88,
-      "prominent_pollutant": "PM2.5",
+      "aqi": 72,
+      "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
@@ -2284,8 +2284,8 @@
       "sno": 254,
       "city": "Srinagar",
       "category": "Moderate",
-      "aqi": 144,
-      "prominent_pollutant": "PM2.5, PM10",
+      "aqi": 176,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 2,
       "stations_total": 2
     },
@@ -2293,7 +2293,7 @@
       "sno": 255,
       "city": "Suakati",
       "category": "Moderate",
-      "aqi": 171,
+      "aqi": 121,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
@@ -2302,7 +2302,7 @@
       "sno": 256,
       "city": "Surat",
       "category": "Moderate",
-      "aqi": 129,
+      "aqi": 135,
       "prominent_pollutant": "O3",
       "stations_participated": 1,
       "stations_total": 2
@@ -2311,7 +2311,7 @@
       "sno": 257,
       "city": "Talcher",
       "category": "Moderate",
-      "aqi": 188,
+      "aqi": 179,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
@@ -2320,7 +2320,7 @@
       "sno": 258,
       "city": "Tensa",
       "category": "Moderate",
-      "aqi": 117,
+      "aqi": 101,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
@@ -2329,7 +2329,7 @@
       "sno": 259,
       "city": "Thane",
       "category": "Moderate",
-      "aqi": 105,
+      "aqi": 117,
       "prominent_pollutant": "PM10",
       "stations_participated": 2,
       "stations_total": 2
@@ -2337,18 +2337,18 @@
     {
       "sno": 260,
       "city": "Thiruvananthapuram",
-      "category": "Good",
-      "aqi": 30,
-      "prominent_pollutant": "PM10, SO2",
+      "category": "Satisfactory",
+      "aqi": 54,
+      "prominent_pollutant": "PM10",
       "stations_participated": 2,
       "stations_total": 2
     },
     {
       "sno": 261,
       "city": "Thoothukudi",
-      "category": "Good",
-      "aqi": 32,
-      "prominent_pollutant": "CO",
+      "category": "Satisfactory",
+      "aqi": 63,
+      "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
@@ -2356,7 +2356,7 @@
       "sno": 262,
       "city": "Thrissur",
       "category": "Satisfactory",
-      "aqi": 52,
+      "aqi": 54,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
@@ -2365,44 +2365,44 @@
       "sno": 263,
       "city": "Tirumala",
       "category": "Satisfactory",
-      "aqi": 63,
+      "aqi": 97,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 264,
-      "city": "Tonk",
-      "category": "Poor",
-      "aqi": 234,
+      "city": "Tirupati",
+      "category": "Satisfactory",
+      "aqi": 98,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 265,
-      "city": "Tumakuru",
-      "category": "Good",
-      "aqi": 47,
-      "prominent_pollutant": "PM10",
+      "city": "Tonk",
+      "category": "Poor",
+      "aqi": 291,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 266,
       "city": "Tumidih",
-      "category": "Satisfactory",
-      "aqi": 88,
+      "category": "Moderate",
+      "aqi": 109,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
     },
     {
       "sno": 267,
-      "city": "Udupi",
-      "category": "Satisfactory",
-      "aqi": 73,
-      "prominent_pollutant": "PM10",
+      "city": "Udaipur",
+      "category": "Poor",
+      "aqi": 208,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
@@ -2410,8 +2410,8 @@
       "sno": 268,
       "city": "Ujjain",
       "category": "Moderate",
-      "aqi": 160,
-      "prominent_pollutant": "O3",
+      "aqi": 146,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 2
     },
@@ -2419,7 +2419,7 @@
       "sno": 269,
       "city": "Ulhasnagar",
       "category": "Moderate",
-      "aqi": 111,
+      "aqi": 119,
       "prominent_pollutant": "PM10",
       "stations_participated": 2,
       "stations_total": 2
@@ -2428,7 +2428,7 @@
       "sno": 270,
       "city": "Vadodara",
       "category": "Satisfactory",
-      "aqi": 96,
+      "aqi": 95,
       "prominent_pollutant": "CO",
       "stations_participated": 1,
       "stations_total": 1
@@ -2437,7 +2437,7 @@
       "sno": 271,
       "city": "Vapi",
       "category": "Satisfactory",
-      "aqi": 80,
+      "aqi": 74,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
@@ -2446,17 +2446,17 @@
       "sno": 272,
       "city": "Varanasi",
       "category": "Poor",
-      "aqi": 228,
-      "prominent_pollutant": "PM10, PM2.5",
-      "stations_participated": 4,
+      "aqi": 216,
+      "prominent_pollutant": "PM2.5, PM10",
+      "stations_participated": 3,
       "stations_total": 4
     },
     {
       "sno": 273,
       "city": "Vasai",
       "category": "Moderate",
-      "aqi": 112,
-      "prominent_pollutant": "PM10, O3",
+      "aqi": 107,
+      "prominent_pollutant": "PM10, PM2.5",
       "stations_participated": 2,
       "stations_total": 2
     },
@@ -2464,8 +2464,8 @@
       "sno": 274,
       "city": "Vatva",
       "category": "Moderate",
-      "aqi": 127,
-      "prominent_pollutant": "PM10",
+      "aqi": 111,
+      "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
     },
@@ -2473,7 +2473,7 @@
       "sno": 275,
       "city": "Vijayawada",
       "category": "Satisfactory",
-      "aqi": 83,
+      "aqi": 74,
       "prominent_pollutant": "PM2.5, PM10",
       "stations_participated": 3,
       "stations_total": 4
@@ -2482,7 +2482,7 @@
       "sno": 276,
       "city": "Virar",
       "category": "Satisfactory",
-      "aqi": 71,
+      "aqi": 92,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
@@ -2490,9 +2490,9 @@
     {
       "sno": 277,
       "city": "Visakhapatnam",
-      "category": "Moderate",
-      "aqi": 128,
-      "prominent_pollutant": "PM2.5",
+      "category": "Satisfactory",
+      "aqi": 91,
+      "prominent_pollutant": "PM10",
       "stations_participated": 2,
       "stations_total": 4
     },
@@ -2509,7 +2509,7 @@
       "sno": 279,
       "city": "Yadgir",
       "category": "Satisfactory",
-      "aqi": 74,
+      "aqi": 97,
       "prominent_pollutant": "PM10",
       "stations_participated": 1,
       "stations_total": 1
@@ -2518,7 +2518,7 @@
       "sno": 280,
       "city": "Yamuna nagar",
       "category": "Moderate",
-      "aqi": 145,
+      "aqi": 175,
       "prominent_pollutant": "PM2.5",
       "stations_participated": 1,
       "stations_total": 1
