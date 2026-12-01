@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T23:26:29Z",
+  "generated_at": "2026-12-01T16:09:46Z",
   "source": "Open-Meteo Air Quality API (CAMS) and Open-Meteo weather, bias-corrected with the stored calibration when enabled.",
   "label": "Estimated (model)",
   "open_meteo_errors": [],
@@ -12,26 +12,26 @@
       "lat": 17.42,
       "lon": 78.45,
       "label": "Estimated (model)",
-      "aqi": 70,
-      "aqi_unrounded": 70.0,
+      "aqi": 68,
+      "aqi_unrounded": 68.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 70.62,
-          "sub_index": 70.0
+          "concentration": 68.42,
+          "sub_index": 68.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 42.47,
-          "sub_index": 69.6
+          "concentration": 40.86,
+          "sub_index": 66.2
         },
         {
           "pollutant": "o3",
-          "concentration": 40.64,
-          "sub_index": 40.0
+          "concentration": 38.16,
+          "sub_index": 38.0
         },
         {
           "pollutant": "co",
@@ -40,29 +40,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 18.77,
+          "concentration": 18.9,
           "sub_index": 22.5
         },
         {
           "pollutant": "so2",
-          "concentration": 8.15,
+          "concentration": 8.1,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 32.44,
-        "pm10": 33.22,
-        "no2": 13.46,
-        "so2": 13.61,
-        "o3": 136.5,
+        "pm25": 30.43,
+        "pm10": 31.21,
+        "no2": 13.73,
+        "so2": 12.77,
+        "o3": 122.88,
         "co": 0.63
       },
       "weather": {
-        "rh_24h_mean_pct": 58.1,
-        "wind_24h_mean_ms": 1.77,
+        "rh_24h_mean_pct": 60.9,
+        "wind_24h_mean_ms": 1.75,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 708.0,
-        "ventilation_m2s": 1254.0
+        "blh_24h_mean_m": 644.0,
+        "ventilation_m2s": 1129.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -71,14 +71,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Hyderabad",
-      "nearest_bulletin_aqi": 80,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 80,
+      "nearest_bulletin_aqi": 73,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 73,
       "measured_category": "Satisfactory",
       "measured_pollutant": "PM10, PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Hyderabad on 2026-11-30 (12/14 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Hyderabad on 2026-12-01 (12/14 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -90,26 +90,26 @@
       "lat": 16.5151,
       "lon": 80.5182,
       "label": "Estimated (model)",
-      "aqi": 54,
-      "aqi_unrounded": 54.0,
+      "aqi": 55,
+      "aqi_unrounded": 55.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 54.56,
-          "sub_index": 54.0
+          "concentration": 55.86,
+          "sub_index": 55.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 30.41,
+          "concentration": 30.75,
           "sub_index": 50.0
         },
         {
           "pollutant": "o3",
-          "concentration": 37.19,
-          "sub_index": 37.0
+          "concentration": 36.28,
+          "sub_index": 36.0
         },
         {
           "pollutant": "co",
@@ -118,29 +118,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 15.1,
+          "concentration": 15.5,
           "sub_index": 18.8
         },
         {
           "pollutant": "so2",
-          "concentration": 8.12,
+          "concentration": 8.09,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 17.39,
-        "pm10": 18.6,
-        "no2": 6.02,
-        "so2": 13.18,
-        "o3": 117.5,
+        "pm25": 17.81,
+        "pm10": 19.78,
+        "no2": 6.84,
+        "so2": 12.67,
+        "o3": 112.5,
         "co": 0.42
       },
       "weather": {
-        "rh_24h_mean_pct": 78.0,
+        "rh_24h_mean_pct": 73.6,
         "wind_24h_mean_ms": 3.15,
-        "rain_24h_mm": 1.8,
-        "blh_24h_mean_m": 674.0,
-        "ventilation_m2s": 2123.0
+        "rain_24h_mm": 0.8,
+        "blh_24h_mean_m": 725.0,
+        "ventilation_m2s": 2287.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -149,8 +149,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Amaravati",
-      "nearest_bulletin_aqi": null,
-      "nearest_bulletin_date": "2026-11-25",
+      "nearest_bulletin_aqi": 122,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 122,
+      "measured_category": "Moderate",
+      "measured_pollutant": "PM10",
+      "measured_date": "2026-12-01",
+      "measured_label": "Measured (monitor)",
+      "measured_detail": "CPCB city bulletin for Amaravati on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -162,26 +168,26 @@
       "lat": 14.6759,
       "lon": 77.593,
       "label": "Estimated (model)",
-      "aqi": 47,
-      "aqi_unrounded": 47.0,
+      "aqi": 45,
+      "aqi_unrounded": 45.0,
       "category": "Good",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 47.68,
-          "sub_index": 47.0
+          "concentration": 45.84,
+          "sub_index": 45.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 25.03,
-          "sub_index": 41.7
+          "concentration": 23.82,
+          "sub_index": 38.3
         },
         {
           "pollutant": "o3",
-          "concentration": 35.71,
-          "sub_index": 35.0
+          "concentration": 34.75,
+          "sub_index": 34.0
         },
         {
           "pollutant": "co",
@@ -190,29 +196,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 14.01,
+          "concentration": 14.07,
           "sub_index": 17.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.81,
+          "concentration": 7.78,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 10.67,
-        "pm10": 12.33,
-        "no2": 3.82,
-        "so2": 8.42,
-        "o3": 109.38,
+        "pm25": 9.17,
+        "pm10": 10.65,
+        "no2": 3.95,
+        "so2": 7.96,
+        "o3": 104.12,
         "co": 0.33
       },
       "weather": {
-        "rh_24h_mean_pct": 74.3,
-        "wind_24h_mean_ms": 3.17,
-        "rain_24h_mm": 4.6,
-        "blh_24h_mean_m": 737.0,
-        "ventilation_m2s": 2338.0
+        "rh_24h_mean_pct": 72.8,
+        "wind_24h_mean_ms": 3.4,
+        "rain_24h_mm": 0.3,
+        "blh_24h_mean_m": 759.0,
+        "ventilation_m2s": 2584.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -222,13 +228,13 @@
       "hours_pm25": 24,
       "nearest_city": "Anantapur",
       "nearest_bulletin_aqi": 72,
-      "nearest_bulletin_date": "2026-11-30",
+      "nearest_bulletin_date": "2026-12-01",
       "measured_aqi": 72,
       "measured_category": "Satisfactory",
       "measured_pollutant": "PM10",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Anantapur on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Anantapur on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -248,17 +254,17 @@
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 44.39,
+          "concentration": 44.56,
           "sub_index": 44.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 22.35,
+          "concentration": 22.53,
           "sub_index": 36.7
         },
         {
           "pollutant": "o3",
-          "concentration": 30.5,
+          "concentration": 30.59,
           "sub_index": 30.0
         },
         {
@@ -268,29 +274,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 14.38,
+          "concentration": 14.62,
           "sub_index": 17.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.44,
+          "concentration": 7.46,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 7.33,
-        "pm10": 9.33,
-        "no2": 4.56,
-        "so2": 2.77,
-        "o3": 80.75,
+        "pm25": 7.56,
+        "pm10": 9.49,
+        "no2": 5.05,
+        "so2": 3.11,
+        "o3": 81.25,
         "co": 0.36
       },
       "weather": {
-        "rh_24h_mean_pct": 87.7,
-        "wind_24h_mean_ms": 2.7,
-        "rain_24h_mm": 2.9,
-        "blh_24h_mean_m": 417.0,
-        "ventilation_m2s": 1125.0
+        "rh_24h_mean_pct": 85.3,
+        "wind_24h_mean_ms": 2.96,
+        "rain_24h_mm": 4.5,
+        "blh_24h_mean_m": 481.0,
+        "ventilation_m2s": 1422.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -299,14 +305,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Chittoor",
-      "nearest_bulletin_aqi": 73,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 73,
+      "nearest_bulletin_aqi": 71,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 71,
       "measured_category": "Satisfactory",
-      "measured_pollutant": "PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_pollutant": "PM10",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Chittoor on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Chittoor on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -318,20 +324,20 @@
       "lat": 16.7104,
       "lon": 81.1154,
       "label": "Estimated (model)",
-      "aqi": 55,
-      "aqi_unrounded": 55.0,
+      "aqi": 56,
+      "aqi_unrounded": 56.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 55.69,
-          "sub_index": 55.0
+          "concentration": 56.26,
+          "sub_index": 56.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 31.13,
+          "concentration": 31.19,
           "sub_index": 51.0
         },
         {
@@ -346,29 +352,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 15.38,
+          "concentration": 15.51,
           "sub_index": 18.8
         },
         {
           "pollutant": "so2",
-          "concentration": 8.23,
+          "concentration": 8.22,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 18.29,
-        "pm10": 19.62,
-        "no2": 6.6,
-        "so2": 14.79,
+        "pm25": 18.37,
+        "pm10": 20.14,
+        "no2": 6.86,
+        "so2": 14.58,
         "o3": 122.38,
         "co": 0.44
       },
       "weather": {
-        "rh_24h_mean_pct": 81.0,
-        "wind_24h_mean_ms": 2.92,
-        "rain_24h_mm": 5.1,
-        "blh_24h_mean_m": 527.0,
-        "ventilation_m2s": 1538.0
+        "rh_24h_mean_pct": 73.8,
+        "wind_24h_mean_ms": 3.31,
+        "rain_24h_mm": 1.1,
+        "blh_24h_mean_m": 718.0,
+        "ventilation_m2s": 2374.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -377,14 +383,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Vijayawada",
-      "nearest_bulletin_aqi": 64,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 56,
+      "nearest_bulletin_aqi": 61,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 69,
       "measured_category": "Satisfactory",
       "measured_pollutant": "PM10",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Eluru on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Eluru on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -396,26 +402,26 @@
       "lat": 16.2915,
       "lon": 80.4542,
       "label": "Estimated (model)",
-      "aqi": 54,
-      "aqi_unrounded": 54.0,
+      "aqi": 55,
+      "aqi_unrounded": 55.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 54.56,
-          "sub_index": 54.0
+          "concentration": 55.86,
+          "sub_index": 55.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 30.41,
+          "concentration": 30.75,
           "sub_index": 50.0
         },
         {
           "pollutant": "o3",
-          "concentration": 37.19,
-          "sub_index": 37.0
+          "concentration": 36.28,
+          "sub_index": 36.0
         },
         {
           "pollutant": "co",
@@ -424,29 +430,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 15.1,
+          "concentration": 15.5,
           "sub_index": 18.8
         },
         {
           "pollutant": "so2",
-          "concentration": 8.12,
+          "concentration": 8.09,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 17.39,
-        "pm10": 18.6,
-        "no2": 6.02,
-        "so2": 13.18,
-        "o3": 117.5,
+        "pm25": 17.81,
+        "pm10": 19.78,
+        "no2": 6.84,
+        "so2": 12.67,
+        "o3": 112.5,
         "co": 0.42
       },
       "weather": {
-        "rh_24h_mean_pct": 82.5,
-        "wind_24h_mean_ms": 2.57,
-        "rain_24h_mm": 2.6,
-        "blh_24h_mean_m": 531.0,
-        "ventilation_m2s": 1362.0
+        "rh_24h_mean_pct": 79.3,
+        "wind_24h_mean_ms": 2.81,
+        "rain_24h_mm": 4.3,
+        "blh_24h_mean_m": 601.0,
+        "ventilation_m2s": 1691.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -455,8 +461,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Amaravati",
-      "nearest_bulletin_aqi": null,
-      "nearest_bulletin_date": "2026-11-25",
+      "nearest_bulletin_aqi": 122,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 72,
+      "measured_category": "Satisfactory",
+      "measured_pollutant": "PM10",
+      "measured_date": "2026-12-01",
+      "measured_label": "Measured (monitor)",
+      "measured_detail": "CPCB city bulletin for Guntur on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -468,26 +480,26 @@
       "lat": 14.4654,
       "lon": 78.8245,
       "label": "Estimated (model)",
-      "aqi": 44,
-      "aqi_unrounded": 44.0,
+      "aqi": 43,
+      "aqi_unrounded": 43.0,
       "category": "Good",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 44.6,
-          "sub_index": 44.0
+          "concentration": 43.4,
+          "sub_index": 43.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 22.52,
-          "sub_index": 36.7
+          "concentration": 21.76,
+          "sub_index": 35.0
         },
         {
           "pollutant": "o3",
-          "concentration": 33.59,
-          "sub_index": 33.0
+          "concentration": 32.64,
+          "sub_index": 32.0
         },
         {
           "pollutant": "co",
@@ -496,7 +508,7 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 14.08,
+          "concentration": 14.21,
           "sub_index": 17.5
         },
         {
@@ -506,19 +518,19 @@
         }
       ],
       "raw_concentrations": {
-        "pm25": 7.55,
-        "pm10": 9.53,
-        "no2": 3.96,
+        "pm25": 6.6,
+        "pm10": 8.43,
+        "no2": 4.23,
         "so2": 6.26,
-        "o3": 97.75,
+        "o3": 92.5,
         "co": 0.36
       },
       "weather": {
-        "rh_24h_mean_pct": 78.7,
-        "wind_24h_mean_ms": 2.74,
-        "rain_24h_mm": 2.1,
-        "blh_24h_mean_m": 611.0,
-        "ventilation_m2s": 1675.0
+        "rh_24h_mean_pct": 79.5,
+        "wind_24h_mean_ms": 2.68,
+        "rain_24h_mm": 2.2,
+        "blh_24h_mean_m": 596.0,
+        "ventilation_m2s": 1600.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -527,14 +539,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Kadapa",
-      "nearest_bulletin_aqi": 110,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 110,
-      "measured_category": "Moderate",
-      "measured_pollutant": "CO",
-      "measured_date": "2026-11-30",
+      "nearest_bulletin_aqi": 65,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 65,
+      "measured_category": "Satisfactory",
+      "measured_pollutant": "PM10",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Kadapa on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Kadapa on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -546,25 +558,25 @@
       "lat": 16.9437,
       "lon": 82.2351,
       "label": "Estimated (model)",
-      "aqi": 61,
-      "aqi_unrounded": 61.0,
+      "aqi": 62,
+      "aqi_unrounded": 62.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 61.66,
-          "sub_index": 61.0
+          "concentration": 62.29,
+          "sub_index": 62.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 32.47,
-          "sub_index": 52.7
+          "concentration": 33.07,
+          "sub_index": 54.4
         },
         {
           "pollutant": "o3",
-          "concentration": 43.46,
+          "concentration": 43.49,
           "sub_index": 43.0
         },
         {
@@ -574,7 +586,7 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 14.21,
+          "concentration": 14.26,
           "sub_index": 17.5
         },
         {
@@ -584,19 +596,19 @@
         }
       ],
       "raw_concentrations": {
-        "pm25": 19.96,
-        "pm10": 25.06,
-        "no2": 4.22,
-        "so2": 11.0,
-        "o3": 152.0,
+        "pm25": 20.71,
+        "pm10": 25.63,
+        "no2": 4.32,
+        "so2": 11.05,
+        "o3": 152.12,
         "co": 0.46
       },
       "weather": {
-        "rh_24h_mean_pct": 74.0,
-        "wind_24h_mean_ms": 5.34,
+        "rh_24h_mean_pct": 73.7,
+        "wind_24h_mean_ms": 5.43,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 761.0,
-        "ventilation_m2s": 4060.0
+        "blh_24h_mean_m": 759.0,
+        "ventilation_m2s": 4124.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -605,14 +617,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Rajamahendravaram",
-      "nearest_bulletin_aqi": 101,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 74,
+      "nearest_bulletin_aqi": 81,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 65,
       "measured_category": "Satisfactory",
       "measured_pollutant": "PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Kakinada on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Kakinada on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -624,26 +636,26 @@
       "lat": 15.8309,
       "lon": 78.0425,
       "label": "Estimated (model)",
-      "aqi": 56,
-      "aqi_unrounded": 56.0,
+      "aqi": 54,
+      "aqi_unrounded": 54.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 56.66,
-          "sub_index": 56.0
+          "concentration": 54.36,
+          "sub_index": 54.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 32.15,
-          "sub_index": 52.7
+          "concentration": 30.3,
+          "sub_index": 50.0
         },
         {
           "pollutant": "o3",
-          "concentration": 36.28,
-          "sub_index": 36.0
+          "concentration": 35.16,
+          "sub_index": 35.0
         },
         {
           "pollutant": "co",
@@ -652,29 +664,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 13.64,
+          "concentration": 13.49,
           "sub_index": 16.2
         },
         {
           "pollutant": "so2",
-          "concentration": 7.74,
+          "concentration": 7.71,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 19.56,
-        "pm10": 20.5,
-        "no2": 3.06,
-        "so2": 7.34,
-        "o3": 112.5,
+        "pm25": 17.25,
+        "pm10": 18.41,
+        "no2": 2.77,
+        "so2": 6.84,
+        "o3": 106.38,
         "co": 0.33
       },
       "weather": {
-        "rh_24h_mean_pct": 62.4,
-        "wind_24h_mean_ms": 2.77,
+        "rh_24h_mean_pct": 63.2,
+        "wind_24h_mean_ms": 2.75,
         "rain_24h_mm": 0.2,
-        "blh_24h_mean_m": 788.0,
-        "ventilation_m2s": 2185.0
+        "blh_24h_mean_m": 818.0,
+        "ventilation_m2s": 2251.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -685,12 +697,12 @@
       "nearest_city": "Raichur",
       "nearest_bulletin_aqi": null,
       "nearest_bulletin_date": null,
-      "measured_aqi": 79,
+      "measured_aqi": 78,
       "measured_category": "Satisfactory",
       "measured_pollutant": "PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Kurnool on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Kurnool on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -702,25 +714,25 @@
       "lat": 16.1817,
       "lon": 81.1348,
       "label": "Estimated (model)",
-      "aqi": 53,
-      "aqi_unrounded": 53.0,
+      "aqi": 52,
+      "aqi_unrounded": 52.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 53.66,
-          "sub_index": 53.0
+          "concentration": 52.88,
+          "sub_index": 52.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 27.72,
+          "concentration": 27.31,
           "sub_index": 45.0
         },
         {
           "pollutant": "o3",
-          "concentration": 39.26,
+          "concentration": 39.53,
           "sub_index": 39.0
         },
         {
@@ -730,29 +742,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 13.58,
+          "concentration": 13.56,
           "sub_index": 16.2
         },
         {
           "pollutant": "so2",
-          "concentration": 7.7,
+          "concentration": 7.69,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 14.03,
-        "pm10": 17.77,
-        "no2": 2.94,
-        "so2": 6.77,
-        "o3": 128.88,
+        "pm25": 13.52,
+        "pm10": 17.06,
+        "no2": 2.91,
+        "so2": 6.58,
+        "o3": 130.38,
         "co": 0.44
       },
       "weather": {
-        "rh_24h_mean_pct": 82.2,
-        "wind_24h_mean_ms": 3.7,
-        "rain_24h_mm": 5.1,
-        "blh_24h_mean_m": 613.0,
-        "ventilation_m2s": 2267.0
+        "rh_24h_mean_pct": 78.3,
+        "wind_24h_mean_ms": 3.86,
+        "rain_24h_mm": 1.3,
+        "blh_24h_mean_m": 682.0,
+        "ventilation_m2s": 2637.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -761,14 +773,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Vijayawada",
-      "nearest_bulletin_aqi": 64,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 65,
+      "nearest_bulletin_aqi": 61,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 73,
       "measured_category": "Satisfactory",
       "measured_pollutant": "PM10",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Machilipatnam on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Machilipatnam on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -780,25 +792,25 @@
       "lat": 14.4494,
       "lon": 79.9874,
       "label": "Estimated (model)",
-      "aqi": 47,
-      "aqi_unrounded": 47.0,
+      "aqi": 45,
+      "aqi_unrounded": 45.0,
       "category": "Good",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 47.07,
-          "sub_index": 47.0
+          "concentration": 45.55,
+          "sub_index": 45.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 22.81,
-          "sub_index": 36.7
+          "concentration": 21.97,
+          "sub_index": 35.0
         },
         {
           "pollutant": "o3",
-          "concentration": 30.52,
+          "concentration": 30.22,
           "sub_index": 30.0
         },
         {
@@ -808,29 +820,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 13.0,
+          "concentration": 12.96,
           "sub_index": 15.0
         },
         {
           "pollutant": "so2",
-          "concentration": 7.36,
+          "concentration": 7.35,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 7.9,
-        "pm10": 11.77,
-        "no2": 1.77,
-        "so2": 1.52,
-        "o3": 80.88,
+        "pm25": 6.85,
+        "pm10": 10.39,
+        "no2": 1.68,
+        "so2": 1.38,
+        "o3": 79.25,
         "co": 0.21
       },
       "weather": {
-        "rh_24h_mean_pct": 85.6,
-        "wind_24h_mean_ms": 2.88,
-        "rain_24h_mm": 3.9,
-        "blh_24h_mean_m": 454.0,
-        "ventilation_m2s": 1305.0
+        "rh_24h_mean_pct": 87.1,
+        "wind_24h_mean_ms": 2.69,
+        "rain_24h_mm": 13.1,
+        "blh_24h_mean_m": 434.0,
+        "ventilation_m2s": 1167.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -839,14 +851,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Tirumala",
-      "nearest_bulletin_aqi": 75,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 53,
+      "nearest_bulletin_aqi": 57,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 54,
       "measured_category": "Satisfactory",
       "measured_pollutant": "PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Nellore on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Nellore on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -866,18 +878,18 @@
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 49.89,
+          "concentration": 49.19,
           "sub_index": 49.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 26.57,
-          "sub_index": 43.3
+          "concentration": 25.92,
+          "sub_index": 41.7
         },
         {
           "pollutant": "o3",
-          "concentration": 37.87,
-          "sub_index": 37.0
+          "concentration": 36.59,
+          "sub_index": 36.0
         },
         {
           "pollutant": "co",
@@ -886,29 +898,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 14.56,
+          "concentration": 14.67,
           "sub_index": 17.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.92,
+          "concentration": 7.87,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 12.6,
-        "pm10": 14.34,
-        "no2": 4.93,
-        "so2": 10.07,
-        "o3": 121.25,
+        "pm25": 11.78,
+        "pm10": 13.7,
+        "no2": 5.15,
+        "so2": 9.25,
+        "o3": 114.25,
         "co": 0.37
       },
       "weather": {
-        "rh_24h_mean_pct": 87.1,
-        "wind_24h_mean_ms": 3.06,
-        "rain_24h_mm": 8.1,
-        "blh_24h_mean_m": 462.0,
-        "ventilation_m2s": 1412.0
+        "rh_24h_mean_pct": 83.4,
+        "wind_24h_mean_ms": 3.31,
+        "rain_24h_mm": 10.5,
+        "blh_24h_mean_m": 520.0,
+        "ventilation_m2s": 1720.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -917,14 +929,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Amaravati",
-      "nearest_bulletin_aqi": null,
-      "nearest_bulletin_date": "2026-11-25",
-      "measured_aqi": 93,
+      "nearest_bulletin_aqi": 122,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 77,
       "measured_category": "Satisfactory",
       "measured_pollutant": "PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Ongole on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Ongole on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -936,25 +948,25 @@
       "lat": 17.0084,
       "lon": 81.7714,
       "label": "Estimated (model)",
-      "aqi": 55,
-      "aqi_unrounded": 55.0,
+      "aqi": 54,
+      "aqi_unrounded": 54.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 55.32,
-          "sub_index": 55.0
+          "concentration": 54.95,
+          "sub_index": 54.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 31.05,
-          "sub_index": 51.0
+          "concentration": 30.69,
+          "sub_index": 50.0
         },
         {
           "pollutant": "o3",
-          "concentration": 37.21,
+          "concentration": 37.82,
           "sub_index": 37.0
         },
         {
@@ -964,29 +976,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 15.34,
+          "concentration": 15.38,
           "sub_index": 18.8
         },
         {
           "pollutant": "so2",
-          "concentration": 8.18,
+          "concentration": 8.22,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 18.18,
-        "pm10": 19.29,
-        "no2": 6.52,
-        "so2": 14.05,
-        "o3": 117.62,
+        "pm25": 17.74,
+        "pm10": 18.95,
+        "no2": 6.58,
+        "so2": 14.63,
+        "o3": 121.0,
         "co": 0.41
       },
       "weather": {
-        "rh_24h_mean_pct": 75.0,
-        "wind_24h_mean_ms": 4.15,
-        "rain_24h_mm": 0.4,
-        "blh_24h_mean_m": 740.0,
-        "ventilation_m2s": 3075.0
+        "rh_24h_mean_pct": 73.4,
+        "wind_24h_mean_ms": 4.19,
+        "rain_24h_mm": 0.2,
+        "blh_24h_mean_m": 738.0,
+        "ventilation_m2s": 3095.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -995,14 +1007,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Rajamahendravaram",
-      "nearest_bulletin_aqi": 101,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 101,
-      "measured_category": "Moderate",
-      "measured_pollutant": "O3",
-      "measured_date": "2026-11-30",
+      "nearest_bulletin_aqi": 81,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 81,
+      "measured_category": "Satisfactory",
+      "measured_pollutant": "PM10",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Rajamahendravaram on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Rajamahendravaram on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -1014,25 +1026,25 @@
       "lat": 18.2949,
       "lon": 83.8939,
       "label": "Estimated (model)",
-      "aqi": 67,
-      "aqi_unrounded": 67.0,
+      "aqi": 70,
+      "aqi_unrounded": 70.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 67.41,
-          "sub_index": 67.0
+          "concentration": 70.39,
+          "sub_index": 70.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 38.51,
-          "sub_index": 62.8
+          "concentration": 40.72,
+          "sub_index": 66.2
         },
         {
           "pollutant": "o3",
-          "concentration": 41.64,
+          "concentration": 41.37,
           "sub_index": 41.0
         },
         {
@@ -1047,24 +1059,24 @@
         },
         {
           "pollutant": "so2",
-          "concentration": 7.66,
+          "concentration": 7.67,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 27.5,
-        "pm10": 30.29,
+        "pm25": 30.25,
+        "pm10": 33.01,
         "no2": 3.96,
-        "so2": 6.05,
-        "o3": 142.0,
+        "so2": 6.18,
+        "o3": 140.5,
         "co": 0.46
       },
       "weather": {
-        "rh_24h_mean_pct": 78.2,
-        "wind_24h_mean_ms": 3.41,
+        "rh_24h_mean_pct": 77.2,
+        "wind_24h_mean_ms": 3.61,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 527.0,
-        "ventilation_m2s": 1797.0
+        "blh_24h_mean_m": 572.0,
+        "ventilation_m2s": 2066.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1073,14 +1085,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Visakhapatnam",
-      "nearest_bulletin_aqi": 68,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 61,
+      "nearest_bulletin_aqi": 46,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 66,
       "measured_category": "Satisfactory",
       "measured_pollutant": "PM10",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Srikakulam on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Srikakulam on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -1100,17 +1112,17 @@
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 43.4,
+          "concentration": 43.41,
           "sub_index": 43.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 21.75,
+          "concentration": 21.81,
           "sub_index": 35.0
         },
         {
           "pollutant": "o3",
-          "concentration": 30.61,
+          "concentration": 30.18,
           "sub_index": 30.0
         },
         {
@@ -1120,29 +1132,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 14.39,
+          "concentration": 14.65,
           "sub_index": 17.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.4,
+          "concentration": 7.41,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 6.59,
-        "pm10": 8.43,
-        "no2": 4.59,
-        "so2": 2.19,
-        "o3": 81.38,
+        "pm25": 6.66,
+        "pm10": 8.44,
+        "no2": 5.12,
+        "so2": 2.31,
+        "o3": 79.0,
         "co": 0.27
       },
       "weather": {
-        "rh_24h_mean_pct": 92.1,
-        "wind_24h_mean_ms": 1.88,
-        "rain_24h_mm": 3.6,
-        "blh_24h_mean_m": 342.0,
-        "ventilation_m2s": 641.0
+        "rh_24h_mean_pct": 91.3,
+        "wind_24h_mean_ms": 1.95,
+        "rain_24h_mm": 4.0,
+        "blh_24h_mean_m": 398.0,
+        "ventilation_m2s": 777.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1151,14 +1163,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Tirumala",
-      "nearest_bulletin_aqi": 75,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 75,
+      "nearest_bulletin_aqi": 57,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 57,
       "measured_category": "Satisfactory",
-      "measured_pollutant": "PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_pollutant": "NO2",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Tirumala on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Tirumala on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -1178,13 +1190,13 @@
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 45.85,
+          "concentration": 45.22,
           "sub_index": 45.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 23.14,
-          "sub_index": 38.3
+          "concentration": 22.83,
+          "sub_index": 36.7
         },
         {
           "pollutant": "co",
@@ -1193,34 +1205,34 @@
         },
         {
           "pollutant": "o3",
-          "concentration": 29.63,
+          "concentration": 29.68,
           "sub_index": 29.0
         },
         {
           "pollutant": "no2",
-          "concentration": 14.87,
-          "sub_index": 17.5
+          "concentration": 15.15,
+          "sub_index": 18.8
         },
         {
           "pollutant": "so2",
-          "concentration": 7.4,
+          "concentration": 7.41,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 8.33,
-        "pm10": 10.66,
-        "no2": 5.56,
-        "so2": 2.11,
-        "o3": 76.0,
+        "pm25": 7.93,
+        "pm10": 10.09,
+        "no2": 6.13,
+        "so2": 2.29,
+        "o3": 76.25,
         "co": 0.32
       },
       "weather": {
-        "rh_24h_mean_pct": 88.1,
-        "wind_24h_mean_ms": 2.52,
-        "rain_24h_mm": 3.1,
-        "blh_24h_mean_m": 410.0,
-        "ventilation_m2s": 1031.0
+        "rh_24h_mean_pct": 86.8,
+        "wind_24h_mean_ms": 2.74,
+        "rain_24h_mm": 3.2,
+        "blh_24h_mean_m": 504.0,
+        "ventilation_m2s": 1383.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1229,14 +1241,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Tirupati",
-      "nearest_bulletin_aqi": 101,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 101,
+      "nearest_bulletin_aqi": 115,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 115,
       "measured_category": "Moderate",
       "measured_pollutant": "PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Tirupati on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Tirupati on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -1248,26 +1260,26 @@
       "lat": 16.5215,
       "lon": 80.6376,
       "label": "Estimated (model)",
-      "aqi": 55,
-      "aqi_unrounded": 55.0,
+      "aqi": 56,
+      "aqi_unrounded": 56.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 55.3,
-          "sub_index": 55.0
+          "concentration": 56.31,
+          "sub_index": 56.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 30.74,
-          "sub_index": 50.0
+          "concentration": 31.05,
+          "sub_index": 51.0
         },
         {
           "pollutant": "o3",
-          "concentration": 37.69,
-          "sub_index": 37.0
+          "concentration": 36.64,
+          "sub_index": 36.0
         },
         {
           "pollutant": "co",
@@ -1276,29 +1288,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 15.46,
+          "concentration": 15.72,
           "sub_index": 18.8
         },
         {
           "pollutant": "so2",
-          "concentration": 8.17,
+          "concentration": 8.14,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 17.8,
-        "pm10": 19.27,
-        "no2": 6.76,
-        "so2": 13.92,
-        "o3": 120.25,
+        "pm25": 18.19,
+        "pm10": 20.18,
+        "no2": 7.28,
+        "so2": 13.38,
+        "o3": 114.5,
         "co": 0.43
       },
       "weather": {
-        "rh_24h_mean_pct": 74.7,
-        "wind_24h_mean_ms": 3.2,
-        "rain_24h_mm": 1.5,
-        "blh_24h_mean_m": 700.0,
-        "ventilation_m2s": 2242.0
+        "rh_24h_mean_pct": 69.3,
+        "wind_24h_mean_ms": 3.4,
+        "rain_24h_mm": 0.0,
+        "blh_24h_mean_m": 798.0,
+        "ventilation_m2s": 2713.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1307,14 +1319,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Vijayawada",
-      "nearest_bulletin_aqi": 64,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 64,
+      "nearest_bulletin_aqi": 61,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 61,
       "measured_category": "Satisfactory",
       "measured_pollutant": "PM2.5, PM10",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Vijayawada on 2026-11-30 (3/4 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Vijayawada on 2026-12-01 (3/4 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -1326,26 +1338,26 @@
       "lat": 17.7224,
       "lon": 83.3082,
       "label": "Estimated (model)",
-      "aqi": 66,
-      "aqi_unrounded": 66.0,
+      "aqi": 68,
+      "aqi_unrounded": 68.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 66.89,
-          "sub_index": 66.0
+          "concentration": 68.36,
+          "sub_index": 68.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 37.84,
-          "sub_index": 61.1
+          "concentration": 38.93,
+          "sub_index": 62.8
         },
         {
           "pollutant": "o3",
-          "concentration": 40.46,
-          "sub_index": 40.0
+          "concentration": 39.87,
+          "sub_index": 39.0
         },
         {
           "pollutant": "co",
@@ -1354,29 +1366,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 22.08,
-          "sub_index": 27.5
+          "concentration": 21.67,
+          "sub_index": 26.2
         },
         {
           "pollutant": "so2",
-          "concentration": 9.88,
+          "concentration": 9.82,
           "sub_index": 11.2
         }
       ],
       "raw_concentrations": {
-        "pm25": 26.66,
-        "pm10": 29.82,
-        "no2": 20.16,
-        "so2": 40.02,
-        "o3": 135.5,
+        "pm25": 28.02,
+        "pm10": 31.16,
+        "no2": 19.33,
+        "so2": 39.02,
+        "o3": 132.25,
         "co": 0.77
       },
       "weather": {
-        "rh_24h_mean_pct": 77.3,
-        "wind_24h_mean_ms": 4.11,
-        "rain_24h_mm": 0.3,
-        "blh_24h_mean_m": 642.0,
-        "ventilation_m2s": 2642.0
+        "rh_24h_mean_pct": 76.8,
+        "wind_24h_mean_ms": 4.34,
+        "rain_24h_mm": 0.0,
+        "blh_24h_mean_m": 657.0,
+        "ventilation_m2s": 2852.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1385,14 +1397,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Visakhapatnam",
-      "nearest_bulletin_aqi": 68,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 68,
-      "measured_category": "Satisfactory",
-      "measured_pollutant": "PM10",
-      "measured_date": "2026-11-30",
+      "nearest_bulletin_aqi": 46,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 46,
+      "measured_category": "Good",
+      "measured_pollutant": "PM10, SO2, NO2",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Visakhapatnam on 2026-11-30 (2/4 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Visakhapatnam on 2026-12-01 (3/4 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -1404,26 +1416,26 @@
       "lat": 28.6385,
       "lon": 77.1817,
       "label": "Estimated (model)",
-      "aqi": 337,
-      "aqi_unrounded": 337.1,
+      "aqi": 343,
+      "aqi_unrounded": 343.2,
       "category": "Very Poor",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 168.83,
-          "sub_index": 337.1
+          "concentration": 176.46,
+          "sub_index": 343.2
         },
         {
           "pollutant": "pm10",
-          "concentration": 245.5,
-          "sub_index": 196.7
+          "concentration": 255.63,
+          "sub_index": 205.0
         },
         {
           "pollutant": "no2",
-          "concentration": 50.55,
-          "sub_index": 62.3
+          "concentration": 51.21,
+          "sub_index": 63.6
         },
         {
           "pollutant": "co",
@@ -1432,29 +1444,29 @@
         },
         {
           "pollutant": "o3",
-          "concentration": 41.78,
-          "sub_index": 41.0
+          "concentration": 42.55,
+          "sub_index": 42.0
         },
         {
           "pollutant": "so2",
-          "concentration": 12.24,
+          "concentration": 12.29,
           "sub_index": 15.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 190.07,
-        "pm10": 192.46,
-        "no2": 77.83,
-        "so2": 75.98,
-        "o3": 142.75,
+        "pm25": 199.58,
+        "pm10": 201.68,
+        "no2": 79.16,
+        "so2": 76.73,
+        "o3": 147.0,
         "co": 4.33
       },
       "weather": {
-        "rh_24h_mean_pct": 76.6,
-        "wind_24h_mean_ms": 0.53,
+        "rh_24h_mean_pct": 76.0,
+        "wind_24h_mean_ms": 0.44,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 165.0,
-        "ventilation_m2s": 87.0
+        "blh_24h_mean_m": 186.0,
+        "ventilation_m2s": 82.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1463,14 +1475,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Delhi",
-      "nearest_bulletin_aqi": 285,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 285,
+      "nearest_bulletin_aqi": 284,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 284,
       "measured_category": "Poor",
       "measured_pollutant": "PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Delhi on 2026-11-30 (58/59 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Delhi on 2026-12-01 (59/59 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -1482,31 +1494,31 @@
       "lat": 19.0926,
       "lon": 72.8634,
       "label": "Estimated (model)",
-      "aqi": 115,
-      "aqi_unrounded": 114.7,
+      "aqi": 104,
+      "aqi_unrounded": 104.4,
       "category": "Moderate",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 65.67,
-          "sub_index": 114.7
+          "concentration": 62.84,
+          "sub_index": 104.4
         },
         {
           "pollutant": "pm10",
-          "concentration": 102.7,
-          "sub_index": 101.7
+          "concentration": 98.81,
+          "sub_index": 98.0
         },
         {
           "pollutant": "o3",
-          "concentration": 60.07,
-          "sub_index": 60.0
+          "concentration": 58.5,
+          "sub_index": 58.0
         },
         {
           "pollutant": "no2",
-          "concentration": 31.65,
-          "sub_index": 38.8
+          "concentration": 29.9,
+          "sub_index": 36.2
         },
         {
           "pollutant": "co",
@@ -1515,24 +1527,24 @@
         },
         {
           "pollutant": "so2",
-          "concentration": 9.42,
+          "concentration": 9.4,
           "sub_index": 11.2
         }
       ],
       "raw_concentrations": {
-        "pm25": 61.37,
-        "pm10": 62.43,
-        "no2": 39.55,
-        "so2": 33.0,
-        "o3": 243.25,
+        "pm25": 57.85,
+        "pm10": 58.89,
+        "no2": 36.0,
+        "so2": 32.6,
+        "o3": 234.62,
         "co": 0.75
       },
       "weather": {
-        "rh_24h_mean_pct": 51.8,
-        "wind_24h_mean_ms": 1.87,
+        "rh_24h_mean_pct": 50.3,
+        "wind_24h_mean_ms": 1.85,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 415.0,
-        "ventilation_m2s": 774.0
+        "blh_24h_mean_m": 402.0,
+        "ventilation_m2s": 742.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1541,14 +1553,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Mumbai",
-      "nearest_bulletin_aqi": 150,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 150,
+      "nearest_bulletin_aqi": 151,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 151,
       "measured_category": "Moderate",
       "measured_pollutant": "PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Mumbai on 2026-11-30 (23/26 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Mumbai on 2026-12-01 (24/26 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -1560,26 +1572,26 @@
       "lat": 22.5526,
       "lon": 88.3652,
       "label": "Estimated (model)",
-      "aqi": 193,
-      "aqi_unrounded": 193.2,
+      "aqi": 190,
+      "aqi_unrounded": 189.8,
       "category": "Moderate",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 88.98,
-          "sub_index": 193.2
+          "concentration": 87.32,
+          "sub_index": 189.8
         },
         {
           "pollutant": "pm10",
-          "concentration": 134.37,
-          "sub_index": 122.9
+          "concentration": 132.09,
+          "sub_index": 121.6
         },
         {
           "pollutant": "o3",
-          "concentration": 47.29,
-          "sub_index": 47.0
+          "concentration": 46.69,
+          "sub_index": 46.0
         },
         {
           "pollutant": "co",
@@ -1588,29 +1600,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 23.37,
+          "concentration": 23.29,
           "sub_index": 28.8
         },
         {
           "pollutant": "so2",
-          "concentration": 9.29,
+          "concentration": 9.31,
           "sub_index": 11.2
         }
       ],
       "raw_concentrations": {
-        "pm25": 90.46,
-        "pm10": 91.26,
-        "no2": 22.78,
-        "so2": 31.0,
-        "o3": 173.0,
+        "pm25": 88.38,
+        "pm10": 89.19,
+        "no2": 22.6,
+        "so2": 31.25,
+        "o3": 169.75,
         "co": 1.04
       },
       "weather": {
-        "rh_24h_mean_pct": 68.4,
-        "wind_24h_mean_ms": 1.77,
+        "rh_24h_mean_pct": 69.1,
+        "wind_24h_mean_ms": 1.78,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 421.0,
-        "ventilation_m2s": 744.0
+        "blh_24h_mean_m": 415.0,
+        "ventilation_m2s": 736.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1620,13 +1632,13 @@
       "hours_pm25": 24,
       "nearest_city": "Kolkata",
       "nearest_bulletin_aqi": 77,
-      "nearest_bulletin_date": "2026-11-30",
+      "nearest_bulletin_date": "2026-12-01",
       "measured_aqi": 77,
       "measured_category": "Satisfactory",
       "measured_pollutant": "PM10, PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Kolkata on 2026-11-30 (6/7 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Kolkata on 2026-12-01 (6/7 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -1638,20 +1650,20 @@
       "lat": 13.065,
       "lon": 80.2388,
       "label": "Estimated (model)",
-      "aqi": 49,
-      "aqi_unrounded": 49.0,
+      "aqi": 48,
+      "aqi_unrounded": 48.0,
       "category": "Good",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 49.53,
-          "sub_index": 49.0
+          "concentration": 48.79,
+          "sub_index": 48.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 23.88,
+          "concentration": 23.43,
           "sub_index": 38.3
         },
         {
@@ -1661,34 +1673,34 @@
         },
         {
           "pollutant": "o3",
-          "concentration": 29.79,
+          "concentration": 29.88,
           "sub_index": 29.0
         },
         {
           "pollutant": "no2",
-          "concentration": 13.94,
-          "sub_index": 16.2
+          "concentration": 14.0,
+          "sub_index": 17.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.46,
+          "concentration": 7.47,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 9.24,
-        "pm10": 14.01,
-        "no2": 3.68,
-        "so2": 3.0,
-        "o3": 76.88,
+        "pm25": 8.69,
+        "pm10": 13.34,
+        "no2": 3.8,
+        "so2": 3.15,
+        "o3": 77.38,
         "co": 0.29
       },
       "weather": {
-        "rh_24h_mean_pct": 77.6,
-        "wind_24h_mean_ms": 4.12,
-        "rain_24h_mm": 2.7,
-        "blh_24h_mean_m": 715.0,
-        "ventilation_m2s": 2944.0
+        "rh_24h_mean_pct": 78.8,
+        "wind_24h_mean_ms": 4.04,
+        "rain_24h_mm": 2.9,
+        "blh_24h_mean_m": 712.0,
+        "ventilation_m2s": 2879.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1697,14 +1709,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Chennai",
-      "nearest_bulletin_aqi": 105,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 105,
-      "measured_category": "Moderate",
-      "measured_pollutant": "PM10, PM2.5",
-      "measured_date": "2026-11-30",
+      "nearest_bulletin_aqi": 86,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 86,
+      "measured_category": "Satisfactory",
+      "measured_pollutant": "PM10",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Chennai on 2026-11-30 (7/9 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Chennai on 2026-12-01 (7/9 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -1724,12 +1736,12 @@
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 43.6,
+          "concentration": 43.77,
           "sub_index": 43.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 22.65,
+          "concentration": 22.83,
           "sub_index": 36.7
         },
         {
@@ -1739,34 +1751,34 @@
         },
         {
           "pollutant": "o3",
-          "concentration": 29.77,
+          "concentration": 29.25,
           "sub_index": 29.0
         },
         {
           "pollutant": "no2",
-          "concentration": 18.71,
+          "concentration": 18.41,
           "sub_index": 22.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.62,
+          "concentration": 7.66,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 7.71,
-        "pm10": 8.61,
-        "no2": 13.34,
-        "so2": 5.55,
-        "o3": 76.75,
+        "pm25": 7.94,
+        "pm10": 8.77,
+        "no2": 12.73,
+        "so2": 6.06,
+        "o3": 73.88,
         "co": 0.49
       },
       "weather": {
-        "rh_24h_mean_pct": 76.0,
-        "wind_24h_mean_ms": 3.35,
-        "rain_24h_mm": 1.7,
-        "blh_24h_mean_m": 654.0,
-        "ventilation_m2s": 2191.0
+        "rh_24h_mean_pct": 77.2,
+        "wind_24h_mean_ms": 3.62,
+        "rain_24h_mm": 0.7,
+        "blh_24h_mean_m": 649.0,
+        "ventilation_m2s": 2349.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1775,14 +1787,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Bengaluru",
-      "nearest_bulletin_aqi": 109,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 109,
-      "measured_category": "Moderate",
-      "measured_pollutant": "PM2.5, O3",
-      "measured_date": "2026-11-30",
+      "nearest_bulletin_aqi": 92,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 92,
+      "measured_category": "Satisfactory",
+      "measured_pollutant": "PM10",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Bengaluru on 2026-11-30 (8/14 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Bengaluru on 2026-12-01 (7/14 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -1802,17 +1814,17 @@
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 56.96,
+          "concentration": 56.75,
           "sub_index": 93.2
         },
         {
           "pollutant": "pm10",
-          "concentration": 90.48,
+          "concentration": 90.16,
           "sub_index": 90.0
         },
         {
           "pollutant": "o3",
-          "concentration": 41.03,
+          "concentration": 41.28,
           "sub_index": 41.0
         },
         {
@@ -1822,29 +1834,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 21.4,
+          "concentration": 21.48,
           "sub_index": 26.2
         },
         {
           "pollutant": "so2",
-          "concentration": 8.2,
+          "concentration": 8.23,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 50.51,
-        "pm10": 51.3,
-        "no2": 18.79,
-        "so2": 14.29,
-        "o3": 138.62,
+        "pm25": 50.25,
+        "pm10": 51.01,
+        "no2": 18.94,
+        "so2": 14.72,
+        "o3": 140.0,
         "co": 0.48
       },
       "weather": {
-        "rh_24h_mean_pct": 37.5,
-        "wind_24h_mean_ms": 2.19,
+        "rh_24h_mean_pct": 37.4,
+        "wind_24h_mean_ms": 2.29,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 423.0,
-        "ventilation_m2s": 927.0
+        "blh_24h_mean_m": 424.0,
+        "ventilation_m2s": 970.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1853,14 +1865,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Ahmedabad",
-      "nearest_bulletin_aqi": 114,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 114,
+      "nearest_bulletin_aqi": 135,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 135,
       "measured_category": "Moderate",
-      "measured_pollutant": "PM10, PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_pollutant": "PM10",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Ahmedabad on 2026-11-30 (8/9 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Ahmedabad on 2026-12-01 (8/9 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -1872,25 +1884,25 @@
       "lat": 18.555,
       "lon": 73.8425,
       "label": "Estimated (model)",
-      "aqi": 68,
-      "aqi_unrounded": 68.0,
+      "aqi": 66,
+      "aqi_unrounded": 66.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 68.48,
-          "sub_index": 68.0
+          "concentration": 66.01,
+          "sub_index": 66.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 40.93,
-          "sub_index": 66.2
+          "concentration": 39.12,
+          "sub_index": 64.5
         },
         {
           "pollutant": "o3",
-          "concentration": 41.89,
+          "concentration": 41.71,
           "sub_index": 41.0
         },
         {
@@ -1900,29 +1912,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 18.58,
+          "concentration": 18.26,
           "sub_index": 22.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.97,
+          "concentration": 7.95,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 30.51,
-        "pm10": 31.27,
-        "no2": 13.06,
-        "so2": 10.83,
-        "o3": 143.38,
+        "pm25": 28.26,
+        "pm10": 29.02,
+        "no2": 12.42,
+        "so2": 10.45,
+        "o3": 142.38,
         "co": 0.46
       },
       "weather": {
         "rh_24h_mean_pct": 40.9,
-        "wind_24h_mean_ms": 1.86,
+        "wind_24h_mean_ms": 2.09,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 513.0,
-        "ventilation_m2s": 955.0
+        "blh_24h_mean_m": 510.0,
+        "ventilation_m2s": 1068.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1931,14 +1943,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Pune",
-      "nearest_bulletin_aqi": 159,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 159,
+      "nearest_bulletin_aqi": 185,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 185,
       "measured_category": "Moderate",
       "measured_pollutant": "PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Pune on 2026-11-30 (7/9 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Pune on 2026-12-01 (6/9 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -1958,12 +1970,12 @@
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 94.41,
+          "concentration": 94.73,
           "sub_index": 211.2
         },
         {
           "pollutant": "pm10",
-          "concentration": 144.33,
+          "concentration": 144.56,
           "sub_index": 129.6
         },
         {
@@ -1978,29 +1990,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 23.72,
+          "concentration": 23.46,
           "sub_index": 28.8
         },
         {
           "pollutant": "so2",
-          "concentration": 8.79,
+          "concentration": 8.75,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 97.23,
-        "pm10": 100.34,
-        "no2": 23.49,
-        "so2": 23.28,
+        "pm25": 97.63,
+        "pm10": 100.55,
+        "no2": 22.95,
+        "so2": 22.79,
         "o3": 154.12,
         "co": 0.65
       },
       "weather": {
-        "rh_24h_mean_pct": 64.9,
-        "wind_24h_mean_ms": 1.45,
+        "rh_24h_mean_pct": 65.0,
+        "wind_24h_mean_ms": 1.55,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 332.0,
-        "ventilation_m2s": 482.0
+        "blh_24h_mean_m": 334.0,
+        "ventilation_m2s": 518.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2009,14 +2021,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Jaipur",
-      "nearest_bulletin_aqi": 217,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 217,
-      "measured_category": "Poor",
-      "measured_pollutant": "PM2.5, PM10",
-      "measured_date": "2026-11-30",
+      "nearest_bulletin_aqi": 190,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 190,
+      "measured_category": "Moderate",
+      "measured_pollutant": "PM2.5",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Jaipur on 2026-11-30 (7/7 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Jaipur on 2026-12-01 (7/7 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -2028,31 +2040,31 @@
       "lat": 26.8506,
       "lon": 80.9461,
       "label": "Estimated (model)",
-      "aqi": 324,
-      "aqi_unrounded": 324.0,
+      "aqi": 322,
+      "aqi_unrounded": 321.7,
       "category": "Very Poor",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 151.91,
-          "sub_index": 324.0
+          "concentration": 148.29,
+          "sub_index": 321.7
         },
         {
           "pollutant": "pm10",
-          "concentration": 223.92,
-          "sub_index": 182.1
+          "concentration": 219.23,
+          "sub_index": 179.4
         },
         {
           "pollutant": "o3",
-          "concentration": 45.65,
+          "concentration": 45.03,
           "sub_index": 45.0
         },
         {
           "pollutant": "no2",
-          "concentration": 33.02,
-          "sub_index": 41.2
+          "concentration": 31.39,
+          "sub_index": 38.8
         },
         {
           "pollutant": "co",
@@ -2061,24 +2073,24 @@
         },
         {
           "pollutant": "so2",
-          "concentration": 9.65,
+          "concentration": 9.39,
           "sub_index": 11.2
         }
       ],
       "raw_concentrations": {
-        "pm25": 168.96,
-        "pm10": 172.81,
-        "no2": 42.32,
-        "so2": 36.48,
-        "o3": 164.0,
+        "pm25": 164.45,
+        "pm10": 168.54,
+        "no2": 39.02,
+        "so2": 32.42,
+        "o3": 160.62,
         "co": 0.92
       },
       "weather": {
-        "rh_24h_mean_pct": 70.4,
-        "wind_24h_mean_ms": 0.67,
+        "rh_24h_mean_pct": 71.2,
+        "wind_24h_mean_ms": 0.51,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 255.0,
-        "ventilation_m2s": 170.0
+        "blh_24h_mean_m": 285.0,
+        "ventilation_m2s": 144.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2087,14 +2099,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Lucknow",
-      "nearest_bulletin_aqi": 226,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 226,
+      "nearest_bulletin_aqi": 201,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 201,
       "measured_category": "Poor",
       "measured_pollutant": "PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Lucknow on 2026-11-30 (6/6 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Lucknow on 2026-12-01 (6/6 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -2106,31 +2118,31 @@
       "lat": 25.5982,
       "lon": 85.1258,
       "label": "Estimated (model)",
-      "aqi": 304,
-      "aqi_unrounded": 304.1,
+      "aqi": 302,
+      "aqi_unrounded": 301.8,
       "category": "Very Poor",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 125.05,
-          "sub_index": 304.1
+          "concentration": 122.73,
+          "sub_index": 301.8
         },
         {
           "pollutant": "pm10",
-          "concentration": 186.5,
-          "sub_index": 157.5
+          "concentration": 182.98,
+          "sub_index": 154.8
         },
         {
           "pollutant": "o3",
-          "concentration": 45.24,
-          "sub_index": 45.0
+          "concentration": 44.19,
+          "sub_index": 44.0
         },
         {
           "pollutant": "no2",
-          "concentration": 25.97,
-          "sub_index": 31.2
+          "concentration": 26.78,
+          "sub_index": 32.5
         },
         {
           "pollutant": "co",
@@ -2139,24 +2151,24 @@
         },
         {
           "pollutant": "so2",
-          "concentration": 8.74,
+          "concentration": 8.75,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 135.45,
-        "pm10": 138.74,
-        "no2": 28.05,
-        "so2": 22.6,
-        "o3": 161.75,
+        "pm25": 132.56,
+        "pm10": 135.53,
+        "no2": 29.69,
+        "so2": 22.73,
+        "o3": 156.0,
         "co": 0.78
       },
       "weather": {
-        "rh_24h_mean_pct": 72.4,
-        "wind_24h_mean_ms": 1.25,
+        "rh_24h_mean_pct": 73.0,
+        "wind_24h_mean_ms": 1.09,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 204.0,
-        "ventilation_m2s": 256.0
+        "blh_24h_mean_m": 192.0,
+        "ventilation_m2s": 210.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2165,14 +2177,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Patna",
-      "nearest_bulletin_aqi": 128,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 128,
-      "measured_category": "Moderate",
+      "nearest_bulletin_aqi": 97,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 97,
+      "measured_category": "Satisfactory",
       "measured_pollutant": "PM10, PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Patna on 2026-11-30 (6/6 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Patna on 2026-12-01 (4/6 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -2184,25 +2196,25 @@
       "lat": 23.2363,
       "lon": 77.4025,
       "label": "Estimated (model)",
-      "aqi": 88,
-      "aqi_unrounded": 88.2,
+      "aqi": 86,
+      "aqi_unrounded": 86.5,
       "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 53.27,
-          "sub_index": 88.2
+          "concentration": 52.2,
+          "sub_index": 86.5
         },
         {
           "pollutant": "pm10",
-          "concentration": 85.36,
-          "sub_index": 85.0
+          "concentration": 83.85,
+          "sub_index": 83.0
         },
         {
           "pollutant": "o3",
-          "concentration": 39.39,
+          "concentration": 39.05,
           "sub_index": 39.0
         },
         {
@@ -2212,28 +2224,28 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 18.03,
-          "sub_index": 22.5
+          "concentration": 17.66,
+          "sub_index": 21.2
         },
         {
           "pollutant": "so2",
-          "concentration": 8.11,
+          "concentration": 8.08,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 45.91,
-        "pm10": 46.64,
-        "no2": 11.95,
-        "so2": 12.96,
-        "o3": 129.62,
+        "pm25": 44.57,
+        "pm10": 45.26,
+        "no2": 11.21,
+        "so2": 12.46,
+        "o3": 127.75,
         "co": 0.62
       },
       "weather": {
-        "rh_24h_mean_pct": 59.8,
-        "wind_24h_mean_ms": 1.67,
+        "rh_24h_mean_pct": 60.8,
+        "wind_24h_mean_ms": 1.68,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 393.0,
+        "blh_24h_mean_m": 390.0,
         "ventilation_m2s": 658.0
       },
       "idw_correction": 0,
@@ -2243,14 +2255,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Bhopal",
-      "nearest_bulletin_aqi": 230,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 230,
+      "nearest_bulletin_aqi": 282,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 282,
       "measured_category": "Poor",
       "measured_pollutant": "PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Bhopal on 2026-11-30 (3/3 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Bhopal on 2026-12-01 (3/3 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -2262,21 +2274,21 @@
       "lat": 30.7357,
       "lon": 76.7591,
       "label": "Estimated (model)",
-      "aqi": 232,
-      "aqi_unrounded": 231.7,
+      "aqi": 252,
+      "aqi_unrounded": 252.2,
       "category": "Poor",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 100.49,
-          "sub_index": 231.7
+          "concentration": 106.27,
+          "sub_index": 252.2
         },
         {
           "pollutant": "pm10",
-          "concentration": 150.76,
-          "sub_index": 133.6
+          "concentration": 158.56,
+          "sub_index": 138.9
         },
         {
           "pollutant": "co",
@@ -2285,34 +2297,34 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 33.33,
+          "concentration": 33.45,
           "sub_index": 41.2
         },
         {
           "pollutant": "o3",
-          "concentration": 41.28,
+          "concentration": 41.58,
           "sub_index": 41.0
         },
         {
           "pollutant": "so2",
-          "concentration": 9.32,
+          "concentration": 9.35,
           "sub_index": 11.2
         }
       ],
       "raw_concentrations": {
-        "pm25": 104.81,
-        "pm10": 106.19,
-        "no2": 42.96,
-        "so2": 31.36,
-        "o3": 140.0,
+        "pm25": 112.03,
+        "pm10": 113.3,
+        "no2": 43.18,
+        "so2": 31.84,
+        "o3": 141.62,
         "co": 2.08
       },
       "weather": {
-        "rh_24h_mean_pct": 71.7,
-        "wind_24h_mean_ms": 0.98,
+        "rh_24h_mean_pct": 72.8,
+        "wind_24h_mean_ms": 1.05,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 128.0,
-        "ventilation_m2s": 125.0
+        "blh_24h_mean_m": 140.0,
+        "ventilation_m2s": 147.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2321,14 +2333,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Chandigarh",
-      "nearest_bulletin_aqi": 91,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 91,
-      "measured_category": "Satisfactory",
+      "nearest_bulletin_aqi": 104,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 104,
+      "measured_category": "Moderate",
       "measured_pollutant": "PM10",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Chandigarh on 2026-11-30 (3/3 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Chandigarh on 2026-12-01 (2/3 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -2348,17 +2360,17 @@
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 51.96,
+          "concentration": 51.98,
           "sub_index": 84.8
         },
         {
           "pollutant": "pm10",
-          "concentration": 83.11,
+          "concentration": 83.15,
           "sub_index": 83.0
         },
         {
           "pollutant": "o3",
-          "concentration": 38.98,
+          "concentration": 38.69,
           "sub_index": 38.0
         },
         {
@@ -2368,29 +2380,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 19.77,
+          "concentration": 19.06,
           "sub_index": 23.8
         },
         {
           "pollutant": "so2",
-          "concentration": 7.61,
+          "concentration": 7.58,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 44.27,
-        "pm10": 44.59,
-        "no2": 15.48,
-        "so2": 5.36,
-        "o3": 127.38,
+        "pm25": 44.29,
+        "pm10": 44.63,
+        "no2": 14.05,
+        "so2": 4.9,
+        "o3": 125.75,
         "co": 0.86
       },
       "weather": {
-        "rh_24h_mean_pct": 82.4,
-        "wind_24h_mean_ms": 1.18,
+        "rh_24h_mean_pct": 83.5,
+        "wind_24h_mean_ms": 1.43,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 170.0,
-        "ventilation_m2s": 201.0
+        "blh_24h_mean_m": 161.0,
+        "ventilation_m2s": 231.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2399,14 +2411,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Guwahati",
-      "nearest_bulletin_aqi": 126,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 126,
+      "nearest_bulletin_aqi": 122,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 122,
       "measured_category": "Moderate",
-      "measured_pollutant": "PM2.5, SO2",
-      "measured_date": "2026-11-30",
+      "measured_pollutant": "PM2.5",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Guwahati on 2026-11-30 (3/4 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Guwahati on 2026-12-01 (3/4 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -2418,25 +2430,25 @@
       "lat": 9.9694,
       "lon": 76.3212,
       "label": "Estimated (model)",
-      "aqi": 75,
-      "aqi_unrounded": 74.7,
+      "aqi": 76,
+      "aqi_unrounded": 76.3,
       "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 45.59,
-          "sub_index": 74.7
+          "concentration": 46.7,
+          "sub_index": 76.3
         },
         {
           "pollutant": "pm10",
-          "concentration": 74.85,
-          "sub_index": 74.0
+          "concentration": 76.42,
+          "sub_index": 76.0
         },
         {
           "pollutant": "o3",
-          "concentration": 44.49,
+          "concentration": 44.65,
           "sub_index": 44.0
         },
         {
@@ -2446,29 +2458,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 21.39,
+          "concentration": 21.1,
           "sub_index": 26.2
         },
         {
           "pollutant": "so2",
-          "concentration": 7.86,
+          "concentration": 7.9,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 36.33,
-        "pm10": 37.07,
-        "no2": 18.75,
-        "so2": 9.13,
-        "o3": 157.62,
+        "pm25": 37.71,
+        "pm10": 38.5,
+        "no2": 18.18,
+        "so2": 9.78,
+        "o3": 158.5,
         "co": 0.71
       },
       "weather": {
-        "rh_24h_mean_pct": 82.1,
-        "wind_24h_mean_ms": 1.5,
-        "rain_24h_mm": 2.3,
-        "blh_24h_mean_m": 265.0,
-        "ventilation_m2s": 397.0
+        "rh_24h_mean_pct": 82.4,
+        "wind_24h_mean_ms": 1.59,
+        "rain_24h_mm": 10.4,
+        "blh_24h_mean_m": 283.0,
+        "ventilation_m2s": 449.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2490,25 +2502,25 @@
       "lat": 20.2937,
       "lon": 85.8265,
       "label": "Estimated (model)",
-      "aqi": 92,
-      "aqi_unrounded": 91.6,
+      "aqi": 97,
+      "aqi_unrounded": 96.6,
       "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 55.12,
-          "sub_index": 91.6
+          "concentration": 58.38,
+          "sub_index": 96.6
         },
         {
           "pollutant": "pm10",
-          "concentration": 87.99,
-          "sub_index": 87.0
+          "concentration": 92.4,
+          "sub_index": 92.0
         },
         {
           "pollutant": "o3",
-          "concentration": 43.65,
+          "concentration": 43.51,
           "sub_index": 43.0
         },
         {
@@ -2518,7 +2530,7 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 17.67,
+          "concentration": 17.37,
           "sub_index": 21.2
         },
         {
@@ -2528,19 +2540,19 @@
         }
       ],
       "raw_concentrations": {
-        "pm25": 48.21,
-        "pm10": 49.03,
-        "no2": 11.22,
-        "so2": 19.62,
-        "o3": 153.0,
+        "pm25": 52.28,
+        "pm10": 53.05,
+        "no2": 10.62,
+        "so2": 19.7,
+        "o3": 152.25,
         "co": 0.79
       },
       "weather": {
-        "rh_24h_mean_pct": 74.9,
-        "wind_24h_mean_ms": 2.56,
+        "rh_24h_mean_pct": 74.3,
+        "wind_24h_mean_ms": 2.74,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 366.0,
-        "ventilation_m2s": 936.0
+        "blh_24h_mean_m": 388.0,
+        "ventilation_m2s": 1065.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2549,14 +2561,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Bhubaneswar",
-      "nearest_bulletin_aqi": 91,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 91,
+      "nearest_bulletin_aqi": 76,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 76,
       "measured_category": "Satisfactory",
-      "measured_pollutant": "PM10",
-      "measured_date": "2026-11-30",
+      "measured_pollutant": "O3",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Bhubaneswar on 2026-11-30 (1/2 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Bhubaneswar on 2026-12-01 (2/2 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -2568,26 +2580,26 @@
       "lat": 22.6597,
       "lon": 75.7907,
       "label": "Estimated (model)",
-      "aqi": 95,
-      "aqi_unrounded": 94.9,
+      "aqi": 92,
+      "aqi_unrounded": 91.6,
       "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 57.28,
-          "sub_index": 94.9
+          "concentration": 55.76,
+          "sub_index": 91.6
         },
         {
           "pollutant": "pm10",
-          "concentration": 91.04,
-          "sub_index": 91.0
+          "concentration": 88.84,
+          "sub_index": 88.0
         },
         {
           "pollutant": "o3",
-          "concentration": 43.08,
-          "sub_index": 43.0
+          "concentration": 42.65,
+          "sub_index": 42.0
         },
         {
           "pollutant": "co",
@@ -2596,29 +2608,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 19.07,
-          "sub_index": 23.8
+          "concentration": 18.87,
+          "sub_index": 22.5
         },
         {
           "pollutant": "so2",
-          "concentration": 8.29,
+          "concentration": 8.31,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 50.91,
-        "pm10": 51.81,
-        "no2": 14.07,
-        "so2": 15.64,
-        "o3": 149.88,
+        "pm25": 49.01,
+        "pm10": 49.81,
+        "no2": 13.65,
+        "so2": 16.04,
+        "o3": 147.5,
         "co": 0.56
       },
       "weather": {
-        "rh_24h_mean_pct": 49.2,
-        "wind_24h_mean_ms": 1.69,
+        "rh_24h_mean_pct": 50.3,
+        "wind_24h_mean_ms": 1.87,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 409.0,
-        "ventilation_m2s": 692.0
+        "blh_24h_mean_m": 399.0,
+        "ventilation_m2s": 744.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2627,14 +2639,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Indore",
-      "nearest_bulletin_aqi": 108,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 108,
-      "measured_category": "Moderate",
-      "measured_pollutant": "PM2.5, O3",
-      "measured_date": "2026-11-30",
+      "nearest_bulletin_aqi": 94,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 94,
+      "measured_category": "Satisfactory",
+      "measured_pollutant": "O3, PM2.5",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Indore on 2026-11-30 (5/6 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Indore on 2026-12-01 (4/6 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -2646,26 +2658,26 @@
       "lat": 21.1407,
       "lon": 79.0645,
       "label": "Estimated (model)",
-      "aqi": 92,
-      "aqi_unrounded": 91.6,
+      "aqi": 86,
+      "aqi_unrounded": 86.5,
       "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 55.04,
-          "sub_index": 91.6
+          "concentration": 52.09,
+          "sub_index": 86.5
         },
         {
           "pollutant": "pm10",
-          "concentration": 87.65,
-          "sub_index": 87.0
+          "concentration": 83.62,
+          "sub_index": 83.0
         },
         {
           "pollutant": "o3",
-          "concentration": 40.64,
-          "sub_index": 40.0
+          "concentration": 39.98,
+          "sub_index": 39.0
         },
         {
           "pollutant": "co",
@@ -2674,29 +2686,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 21.34,
-          "sub_index": 26.2
+          "concentration": 20.98,
+          "sub_index": 25.0
         },
         {
           "pollutant": "so2",
-          "concentration": 9.28,
+          "concentration": 9.18,
           "sub_index": 11.2
         }
       ],
       "raw_concentrations": {
-        "pm25": 48.12,
-        "pm10": 48.73,
-        "no2": 18.67,
-        "so2": 30.85,
-        "o3": 136.5,
+        "pm25": 44.43,
+        "pm10": 45.06,
+        "no2": 17.94,
+        "so2": 29.33,
+        "o3": 132.88,
         "co": 0.49
       },
       "weather": {
-        "rh_24h_mean_pct": 56.5,
-        "wind_24h_mean_ms": 1.18,
+        "rh_24h_mean_pct": 56.8,
+        "wind_24h_mean_ms": 1.49,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 489.0,
-        "ventilation_m2s": 577.0
+        "blh_24h_mean_m": 532.0,
+        "ventilation_m2s": 792.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2705,14 +2717,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Nagpur",
-      "nearest_bulletin_aqi": 260,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 260,
+      "nearest_bulletin_aqi": 224,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 224,
       "measured_category": "Poor",
       "measured_pollutant": "PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Nagpur on 2026-11-30 (4/4 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Nagpur on 2026-12-01 (4/4 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -2724,26 +2736,26 @@
       "lat": 25.3096,
       "lon": 82.9744,
       "label": "Estimated (model)",
-      "aqi": 306,
-      "aqi_unrounded": 306.4,
+      "aqi": 307,
+      "aqi_unrounded": 307.1,
       "category": "Very Poor",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 128.89,
-          "sub_index": 306.4
+          "concentration": 129.5,
+          "sub_index": 307.1
         },
         {
           "pollutant": "pm10",
-          "concentration": 190.84,
-          "sub_index": 160.1
+          "concentration": 191.71,
+          "sub_index": 160.8
         },
         {
           "pollutant": "o3",
-          "concentration": 47.6,
-          "sub_index": 47.0
+          "concentration": 48.61,
+          "sub_index": 48.0
         },
         {
           "pollutant": "co",
@@ -2752,29 +2764,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 23.04,
-          "sub_index": 28.8
+          "concentration": 22.37,
+          "sub_index": 27.5
         },
         {
           "pollutant": "so2",
-          "concentration": 9.33,
+          "concentration": 9.36,
           "sub_index": 11.2
         }
       ],
       "raw_concentrations": {
-        "pm25": 140.25,
-        "pm10": 142.69,
-        "no2": 22.1,
-        "so2": 31.61,
-        "o3": 174.75,
+        "pm25": 141.0,
+        "pm10": 143.48,
+        "no2": 20.76,
+        "so2": 31.96,
+        "o3": 180.25,
         "co": 1.53
       },
       "weather": {
-        "rh_24h_mean_pct": 73.4,
-        "wind_24h_mean_ms": 1.06,
+        "rh_24h_mean_pct": 74.0,
+        "wind_24h_mean_ms": 1.03,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 238.0,
-        "ventilation_m2s": 253.0
+        "blh_24h_mean_m": 228.0,
+        "ventilation_m2s": 234.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2783,14 +2795,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Varanasi",
-      "nearest_bulletin_aqi": 227,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 227,
-      "measured_category": "Poor",
+      "nearest_bulletin_aqi": 156,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 156,
+      "measured_category": "Moderate",
       "measured_pollutant": "PM10, PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Varanasi on 2026-11-30 (4/4 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Varanasi on 2026-12-01 (4/4 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -2802,26 +2814,26 @@
       "lat": 31.62,
       "lon": 74.8765,
       "label": "Estimated (model)",
-      "aqi": 356,
-      "aqi_unrounded": 356.3,
+      "aqi": 364,
+      "aqi_unrounded": 363.9,
       "category": "Very Poor",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 193.05,
-          "sub_index": 356.3
+          "concentration": 203.71,
+          "sub_index": 363.9
         },
         {
           "pollutant": "pm10",
-          "concentration": 277.44,
-          "sub_index": 227.0
+          "concentration": 292.44,
+          "sub_index": 242.0
         },
         {
           "pollutant": "no2",
-          "concentration": 46.88,
-          "sub_index": 57.3
+          "concentration": 49.22,
+          "sub_index": 61.1
         },
         {
           "pollutant": "co",
@@ -2830,29 +2842,29 @@
         },
         {
           "pollutant": "o3",
-          "concentration": 41.42,
-          "sub_index": 41.0
+          "concentration": 40.73,
+          "sub_index": 40.0
         },
         {
           "pollutant": "so2",
-          "concentration": 10.17,
+          "concentration": 10.54,
           "sub_index": 12.5
         }
       ],
       "raw_concentrations": {
-        "pm25": 220.28,
-        "pm10": 221.55,
-        "no2": 70.4,
-        "so2": 44.35,
-        "o3": 140.75,
+        "pm25": 233.59,
+        "pm10": 235.2,
+        "no2": 75.13,
+        "so2": 50.01,
+        "o3": 137.0,
         "co": 1.98
       },
       "weather": {
-        "rh_24h_mean_pct": 74.0,
-        "wind_24h_mean_ms": 0.67,
+        "rh_24h_mean_pct": 77.3,
+        "wind_24h_mean_ms": 0.49,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 170.0,
-        "ventilation_m2s": 114.0
+        "blh_24h_mean_m": 159.0,
+        "ventilation_m2s": 79.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2861,14 +2873,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Amritsar",
-      "nearest_bulletin_aqi": 155,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 155,
+      "nearest_bulletin_aqi": 156,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 156,
       "measured_category": "Moderate",
       "measured_pollutant": "PM10",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Amritsar on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Amritsar on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -2880,31 +2892,31 @@
       "lat": 26.4801,
       "lon": 80.2837,
       "label": "Estimated (model)",
-      "aqi": 329,
-      "aqi_unrounded": 329.4,
+      "aqi": 327,
+      "aqi_unrounded": 327.1,
       "category": "Very Poor",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 158.55,
-          "sub_index": 329.4
+          "concentration": 155.54,
+          "sub_index": 327.1
         },
         {
           "pollutant": "pm10",
-          "concentration": 233.99,
-          "sub_index": 188.7
+          "concentration": 229.82,
+          "sub_index": 186.0
         },
         {
           "pollutant": "o3",
-          "concentration": 47.58,
+          "concentration": 47.33,
           "sub_index": 47.0
         },
         {
           "pollutant": "no2",
-          "concentration": 34.75,
-          "sub_index": 42.5
+          "concentration": 32.98,
+          "sub_index": 40.0
         },
         {
           "pollutant": "co",
@@ -2913,24 +2925,24 @@
         },
         {
           "pollutant": "so2",
-          "concentration": 9.9,
+          "concentration": 9.54,
           "sub_index": 11.2
         }
       ],
       "raw_concentrations": {
-        "pm25": 177.25,
-        "pm10": 181.98,
-        "no2": 45.82,
-        "so2": 40.3,
-        "o3": 174.62,
+        "pm25": 173.49,
+        "pm10": 178.18,
+        "no2": 42.25,
+        "so2": 34.71,
+        "o3": 173.25,
         "co": 0.86
       },
       "weather": {
-        "rh_24h_mean_pct": 66.3,
-        "wind_24h_mean_ms": 0.68,
+        "rh_24h_mean_pct": 65.4,
+        "wind_24h_mean_ms": 0.53,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 286.0,
-        "ventilation_m2s": 196.0
+        "blh_24h_mean_m": 296.0,
+        "ventilation_m2s": 157.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2939,14 +2951,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Kanpur",
-      "nearest_bulletin_aqi": 181,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 181,
+      "nearest_bulletin_aqi": 188,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 188,
       "measured_category": "Moderate",
       "measured_pollutant": "PM2.5, PM10",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Kanpur on 2026-11-30 (3/4 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Kanpur on 2026-12-01 (3/4 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -2966,23 +2978,23 @@
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 58.77,
+          "concentration": 58.18,
           "sub_index": 96.6
         },
         {
           "pollutant": "pm10",
-          "concentration": 92.9,
+          "concentration": 92.02,
           "sub_index": 92.0
         },
         {
           "pollutant": "o3",
-          "concentration": 38.69,
+          "concentration": 38.78,
           "sub_index": 38.0
         },
         {
           "pollutant": "no2",
-          "concentration": 30.02,
-          "sub_index": 37.5
+          "concentration": 29.55,
+          "sub_index": 36.2
         },
         {
           "pollutant": "co",
@@ -2991,24 +3003,24 @@
         },
         {
           "pollutant": "so2",
-          "concentration": 11.55,
+          "concentration": 11.57,
           "sub_index": 13.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 52.77,
-        "pm10": 53.5,
-        "no2": 36.24,
-        "so2": 65.34,
-        "o3": 125.75,
+        "pm25": 52.03,
+        "pm10": 52.7,
+        "no2": 35.3,
+        "so2": 65.73,
+        "o3": 126.25,
         "co": 0.44
       },
       "weather": {
-        "rh_24h_mean_pct": 39.2,
-        "wind_24h_mean_ms": 2.3,
+        "rh_24h_mean_pct": 40.0,
+        "wind_24h_mean_ms": 2.22,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 462.0,
-        "ventilation_m2s": 1065.0
+        "blh_24h_mean_m": 430.0,
+        "ventilation_m2s": 955.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3017,14 +3029,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Surat",
-      "nearest_bulletin_aqi": 98,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 98,
-      "measured_category": "Satisfactory",
-      "measured_pollutant": "PM10, CO",
-      "measured_date": "2026-11-30",
+      "nearest_bulletin_aqi": 114,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 114,
+      "measured_category": "Moderate",
+      "measured_pollutant": "PM10",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Surat on 2026-11-30 (2/2 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Surat on 2026-12-01 (2/2 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -3036,25 +3048,25 @@
       "lat": 10.9877,
       "lon": 77.0069,
       "label": "Estimated (model)",
-      "aqi": 47,
-      "aqi_unrounded": 47.0,
+      "aqi": 49,
+      "aqi_unrounded": 49.0,
       "category": "Good",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 47.45,
-          "sub_index": 47.0
+          "concentration": 49.3,
+          "sub_index": 49.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 25.3,
-          "sub_index": 41.7
+          "concentration": 26.28,
+          "sub_index": 43.3
         },
         {
           "pollutant": "o3",
-          "concentration": 35.05,
+          "concentration": 35.32,
           "sub_index": 35.0
         },
         {
@@ -3069,24 +3081,24 @@
         },
         {
           "pollutant": "so2",
-          "concentration": 7.76,
+          "concentration": 7.77,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 11.01,
-        "pm10": 12.12,
+        "pm25": 12.24,
+        "pm10": 13.8,
         "no2": 8.35,
-        "so2": 7.6,
-        "o3": 105.75,
+        "so2": 7.74,
+        "o3": 107.25,
         "co": 0.38
       },
       "weather": {
-        "rh_24h_mean_pct": 80.2,
-        "wind_24h_mean_ms": 3.02,
-        "rain_24h_mm": 4.8,
-        "blh_24h_mean_m": 517.0,
-        "ventilation_m2s": 1559.0
+        "rh_24h_mean_pct": 82.2,
+        "wind_24h_mean_ms": 2.92,
+        "rain_24h_mm": 9.7,
+        "blh_24h_mean_m": 498.0,
+        "ventilation_m2s": 1453.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3108,26 +3120,26 @@
       "lat": 8.5393,
       "lon": 76.9151,
       "label": "Estimated (model)",
-      "aqi": 70,
-      "aqi_unrounded": 70.0,
+      "aqi": 68,
+      "aqi_unrounded": 68.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 70.36,
-          "sub_index": 70.0
+          "concentration": 68.59,
+          "sub_index": 68.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 39.86,
-          "sub_index": 64.5
+          "concentration": 38.56,
+          "sub_index": 62.8
         },
         {
           "pollutant": "o3",
-          "concentration": 45.35,
-          "sub_index": 45.0
+          "concentration": 44.53,
+          "sub_index": 44.0
         },
         {
           "pollutant": "co",
@@ -3136,29 +3148,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 14.35,
+          "concentration": 14.51,
           "sub_index": 17.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.71,
+          "concentration": 7.72,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 29.18,
-        "pm10": 32.98,
-        "no2": 4.5,
-        "so2": 6.85,
-        "o3": 162.38,
+        "pm25": 27.56,
+        "pm10": 31.37,
+        "no2": 4.82,
+        "so2": 6.96,
+        "o3": 157.88,
         "co": 0.55
       },
       "weather": {
-        "rh_24h_mean_pct": 81.5,
-        "wind_24h_mean_ms": 1.5,
-        "rain_24h_mm": 4.2,
-        "blh_24h_mean_m": 385.0,
-        "ventilation_m2s": 577.0
+        "rh_24h_mean_pct": 84.0,
+        "wind_24h_mean_ms": 1.34,
+        "rain_24h_mm": 10.2,
+        "blh_24h_mean_m": 283.0,
+        "ventilation_m2s": 380.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3167,14 +3179,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Thiruvananthapuram",
-      "nearest_bulletin_aqi": 69,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 69,
+      "nearest_bulletin_aqi": 93,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 93,
       "measured_category": "Satisfactory",
       "measured_pollutant": "PM10",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Thiruvananthapuram on 2026-11-30 (2/2 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Thiruvananthapuram on 2026-12-01 (2/2 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -3186,26 +3198,26 @@
       "lat": 21.272,
       "lon": 81.6448,
       "label": "Estimated (model)",
-      "aqi": 104,
-      "aqi_unrounded": 104.4,
-      "category": "Moderate",
+      "aqi": 100,
+      "aqi_unrounded": 100.0,
+      "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 62.04,
-          "sub_index": 104.4
+          "concentration": 60.55,
+          "sub_index": 100.0
         },
         {
           "pollutant": "pm10",
-          "concentration": 97.21,
-          "sub_index": 97.0
+          "concentration": 95.13,
+          "sub_index": 95.0
         },
         {
           "pollutant": "o3",
-          "concentration": 37.89,
-          "sub_index": 37.0
+          "concentration": 38.05,
+          "sub_index": 38.0
         },
         {
           "pollutant": "co",
@@ -3214,29 +3226,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 22.63,
+          "concentration": 22.36,
           "sub_index": 27.5
         },
         {
           "pollutant": "so2",
-          "concentration": 10.21,
+          "concentration": 10.29,
           "sub_index": 12.5
         }
       ],
       "raw_concentrations": {
-        "pm25": 56.84,
-        "pm10": 57.43,
-        "no2": 21.28,
-        "so2": 44.93,
-        "o3": 121.38,
+        "pm25": 54.99,
+        "pm10": 55.53,
+        "no2": 20.72,
+        "so2": 46.27,
+        "o3": 122.25,
         "co": 0.61
       },
       "weather": {
-        "rh_24h_mean_pct": 73.9,
-        "wind_24h_mean_ms": 1.49,
+        "rh_24h_mean_pct": 73.6,
+        "wind_24h_mean_ms": 1.5,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 430.0,
-        "ventilation_m2s": 642.0
+        "blh_24h_mean_m": 469.0,
+        "ventilation_m2s": 701.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3245,14 +3257,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Raipur",
-      "nearest_bulletin_aqi": 90,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 90,
+      "nearest_bulletin_aqi": 92,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 92,
       "measured_category": "Satisfactory",
       "measured_pollutant": "PM10",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Raipur on 2026-11-30 (4/4 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Raipur on 2026-12-01 (4/4 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -3264,25 +3276,25 @@
       "lat": 30.2694,
       "lon": 78.0442,
       "label": "Estimated (model)",
-      "aqi": 145,
-      "aqi_unrounded": 145.4,
+      "aqi": 142,
+      "aqi_unrounded": 142.0,
       "category": "Moderate",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 74.11,
-          "sub_index": 145.4
+          "concentration": 73.9,
+          "sub_index": 142.0
         },
         {
           "pollutant": "pm10",
-          "concentration": 113.43,
+          "concentration": 113.1,
           "sub_index": 109.0
         },
         {
           "pollutant": "o3",
-          "concentration": 45.99,
+          "concentration": 45.22,
           "sub_index": 45.0
         },
         {
@@ -3292,29 +3304,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 25.43,
+          "concentration": 25.01,
           "sub_index": 31.2
         },
         {
           "pollutant": "so2",
-          "concentration": 8.85,
+          "concentration": 8.88,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 71.9,
-        "pm10": 72.2,
-        "no2": 26.95,
-        "so2": 24.3,
-        "o3": 165.88,
+        "pm25": 71.64,
+        "pm10": 71.9,
+        "no2": 26.09,
+        "so2": 24.77,
+        "o3": 161.62,
         "co": 1.03
       },
       "weather": {
-        "rh_24h_mean_pct": 71.5,
-        "wind_24h_mean_ms": 0.28,
+        "rh_24h_mean_pct": 69.8,
+        "wind_24h_mean_ms": 0.32,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 123.0,
-        "ventilation_m2s": 35.0
+        "blh_24h_mean_m": 143.0,
+        "ventilation_m2s": 46.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3324,13 +3336,13 @@
       "hours_pm25": 24,
       "nearest_city": "Dehradun",
       "nearest_bulletin_aqi": 60,
-      "nearest_bulletin_date": "2026-11-30",
+      "nearest_bulletin_date": "2026-12-01",
       "measured_aqi": 60,
       "measured_category": "Satisfactory",
       "measured_pollutant": "PM10",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Dehradun on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Dehradun on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -3342,21 +3354,21 @@
       "lat": 34.0662,
       "lon": 74.8198,
       "label": "Estimated (model)",
-      "aqi": 118,
-      "aqi_unrounded": 118.1,
+      "aqi": 121,
+      "aqi_unrounded": 121.5,
       "category": "Moderate",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 66.76,
-          "sub_index": 118.1
+          "concentration": 67.41,
+          "sub_index": 121.5
         },
         {
           "pollutant": "pm10",
-          "concentration": 105.27,
-          "sub_index": 103.7
+          "concentration": 106.08,
+          "sub_index": 104.3
         },
         {
           "pollutant": "co",
@@ -3365,34 +3377,34 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 29.91,
-          "sub_index": 36.2
+          "concentration": 30.49,
+          "sub_index": 37.5
         },
         {
           "pollutant": "o3",
-          "concentration": 34.02,
-          "sub_index": 34.0
+          "concentration": 33.8,
+          "sub_index": 33.0
         },
         {
           "pollutant": "so2",
-          "concentration": 8.35,
+          "concentration": 8.36,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 62.74,
-        "pm10": 64.77,
-        "no2": 36.02,
-        "so2": 16.68,
-        "o3": 100.12,
+        "pm25": 63.55,
+        "pm10": 65.5,
+        "no2": 37.19,
+        "so2": 16.83,
+        "o3": 98.88,
         "co": 2.53
       },
       "weather": {
-        "rh_24h_mean_pct": 54.0,
-        "wind_24h_mean_ms": 0.44,
+        "rh_24h_mean_pct": 53.9,
+        "wind_24h_mean_ms": 0.42,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 61.0,
-        "ventilation_m2s": 27.0
+        "blh_24h_mean_m": 66.0,
+        "ventilation_m2s": 28.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3401,14 +3413,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Srinagar",
-      "nearest_bulletin_aqi": 200,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 200,
-      "measured_category": "Moderate",
+      "nearest_bulletin_aqi": 216,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 216,
+      "measured_category": "Poor",
       "measured_pollutant": "PM2.5, PM10",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Srinagar on 2026-11-30 (2/2 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Srinagar on 2026-12-01 (2/2 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -3420,30 +3432,30 @@
       "lat": 23.8402,
       "lon": 91.2807,
       "label": "Estimated (model)",
-      "aqi": 135,
-      "aqi_unrounded": 135.1,
+      "aqi": 121,
+      "aqi_unrounded": 121.5,
       "category": "Moderate",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 71.55,
-          "sub_index": 135.1
+          "concentration": 67.79,
+          "sub_index": 121.5
         },
         {
           "pollutant": "pm10",
-          "concentration": 110.74,
-          "sub_index": 107.0
+          "concentration": 105.99,
+          "sub_index": 103.7
         },
         {
           "pollutant": "o3",
-          "concentration": 42.49,
+          "concentration": 42.21,
           "sub_index": 42.0
         },
         {
           "pollutant": "no2",
-          "concentration": 26.97,
+          "concentration": 26.51,
           "sub_index": 32.5
         },
         {
@@ -3453,24 +3465,24 @@
         },
         {
           "pollutant": "so2",
-          "concentration": 7.65,
+          "concentration": 7.72,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 68.71,
-        "pm10": 69.75,
-        "no2": 30.07,
-        "so2": 5.92,
-        "o3": 146.62,
+        "pm25": 64.02,
+        "pm10": 65.42,
+        "no2": 29.13,
+        "so2": 6.98,
+        "o3": 145.12,
         "co": 0.69
       },
       "weather": {
-        "rh_24h_mean_pct": 80.1,
-        "wind_24h_mean_ms": 1.18,
+        "rh_24h_mean_pct": 78.0,
+        "wind_24h_mean_ms": 1.37,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 280.0,
-        "ventilation_m2s": 330.0
+        "blh_24h_mean_m": 296.0,
+        "ventilation_m2s": 406.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3479,14 +3491,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Agartala",
-      "nearest_bulletin_aqi": 92,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 92,
-      "measured_category": "Satisfactory",
+      "nearest_bulletin_aqi": 103,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 103,
+      "measured_category": "Moderate",
       "measured_pollutant": "PM10",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Agartala on 2026-11-30 (1/2 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Agartala on 2026-12-01 (1/2 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -3498,21 +3510,21 @@
       "lat": 24.7865,
       "lon": 93.9355,
       "label": "Estimated (model)",
-      "aqi": 66,
-      "aqi_unrounded": 66.0,
+      "aqi": 68,
+      "aqi_unrounded": 68.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 66.53,
-          "sub_index": 66.0
+          "concentration": 68.14,
+          "sub_index": 68.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 39.33,
-          "sub_index": 64.5
+          "concentration": 40.56,
+          "sub_index": 66.2
         },
         {
           "pollutant": "co",
@@ -3521,34 +3533,34 @@
         },
         {
           "pollutant": "o3",
-          "concentration": 34.21,
+          "concentration": 34.14,
           "sub_index": 34.0
         },
         {
           "pollutant": "no2",
-          "concentration": 23.65,
+          "concentration": 23.64,
           "sub_index": 28.8
         },
         {
           "pollutant": "so2",
-          "concentration": 7.63,
+          "concentration": 7.64,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 28.52,
-        "pm10": 29.5,
-        "no2": 23.35,
-        "so2": 5.67,
-        "o3": 101.12,
+        "pm25": 30.05,
+        "pm10": 30.96,
+        "no2": 23.33,
+        "so2": 5.86,
+        "o3": 100.75,
         "co": 0.9
       },
       "weather": {
-        "rh_24h_mean_pct": 74.3,
-        "wind_24h_mean_ms": 1.23,
+        "rh_24h_mean_pct": 76.4,
+        "wind_24h_mean_ms": 1.29,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 187.0,
-        "ventilation_m2s": 229.0
+        "blh_24h_mean_m": 215.0,
+        "ventilation_m2s": 277.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3570,26 +3582,26 @@
       "lat": 25.5694,
       "lon": 91.8964,
       "label": "Estimated (model)",
-      "aqi": 48,
-      "aqi_unrounded": 48.0,
+      "aqi": 49,
+      "aqi_unrounded": 49.0,
       "category": "Good",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 48.93,
-          "sub_index": 48.0
+          "concentration": 49.91,
+          "sub_index": 49.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 27.13,
+          "concentration": 27.8,
           "sub_index": 45.0
         },
         {
           "pollutant": "o3",
-          "concentration": 36.8,
-          "sub_index": 36.0
+          "concentration": 37.21,
+          "sub_index": 37.0
         },
         {
           "pollutant": "co",
@@ -3598,29 +3610,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 16.59,
+          "concentration": 16.39,
           "sub_index": 20.0
         },
         {
           "pollutant": "so2",
-          "concentration": 7.46,
+          "concentration": 7.47,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 13.3,
-        "pm10": 13.46,
-        "no2": 9.05,
-        "so2": 3.08,
-        "o3": 115.38,
+        "pm25": 14.13,
+        "pm10": 14.36,
+        "no2": 8.64,
+        "so2": 3.19,
+        "o3": 117.62,
         "co": 0.49
       },
       "weather": {
-        "rh_24h_mean_pct": 75.6,
-        "wind_24h_mean_ms": 0.99,
+        "rh_24h_mean_pct": 80.7,
+        "wind_24h_mean_ms": 1.11,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 358.0,
-        "ventilation_m2s": 354.0
+        "blh_24h_mean_m": 351.0,
+        "ventilation_m2s": 389.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3629,14 +3641,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Shillong",
-      "nearest_bulletin_aqi": 40,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 40,
-      "measured_category": "Good",
+      "nearest_bulletin_aqi": 55,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 55,
+      "measured_category": "Satisfactory",
       "measured_pollutant": "O3",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Shillong on 2026-11-30 (1/2 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Shillong on 2026-12-01 (2/2 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -3648,21 +3660,21 @@
       "lat": 23.7176,
       "lon": 92.7193,
       "label": "Estimated (model)",
-      "aqi": 51,
-      "aqi_unrounded": 51.0,
+      "aqi": 54,
+      "aqi_unrounded": 54.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 51.54,
-          "sub_index": 51.0
+          "concentration": 54.26,
+          "sub_index": 54.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 28.85,
-          "sub_index": 46.7
+          "concentration": 30.69,
+          "sub_index": 50.0
         },
         {
           "pollutant": "o3",
@@ -3676,29 +3688,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 19.01,
+          "concentration": 19.24,
           "sub_index": 23.8
         },
         {
           "pollutant": "so2",
-          "concentration": 7.44,
+          "concentration": 7.45,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 15.44,
-        "pm10": 15.85,
-        "no2": 13.93,
-        "so2": 2.73,
+        "pm25": 17.74,
+        "pm10": 18.32,
+        "no2": 14.4,
+        "so2": 2.85,
         "o3": 95.0,
         "co": 0.34
       },
       "weather": {
-        "rh_24h_mean_pct": 78.0,
-        "wind_24h_mean_ms": 0.46,
+        "rh_24h_mean_pct": 73.9,
+        "wind_24h_mean_ms": 0.48,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 311.0,
-        "ventilation_m2s": 144.0
+        "blh_24h_mean_m": 270.0,
+        "ventilation_m2s": 129.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3707,14 +3719,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Aizawl",
-      "nearest_bulletin_aqi": 16,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 16,
+      "nearest_bulletin_aqi": 20,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 20,
       "measured_category": "Good",
       "measured_pollutant": "PM10",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Aizawl on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Aizawl on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -3726,25 +3738,25 @@
       "lat": 25.6635,
       "lon": 94.099,
       "label": "Estimated (model)",
-      "aqi": 55,
-      "aqi_unrounded": 55.0,
+      "aqi": 57,
+      "aqi_unrounded": 57.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 55.46,
-          "sub_index": 55.0
+          "concentration": 57.04,
+          "sub_index": 57.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 31.69,
-          "sub_index": 51.0
+          "concentration": 32.76,
+          "sub_index": 52.7
         },
         {
           "pollutant": "o3",
-          "concentration": 35.05,
+          "concentration": 35.09,
           "sub_index": 35.0
         },
         {
@@ -3754,29 +3766,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 17.62,
+          "concentration": 17.6,
           "sub_index": 21.2
         },
         {
           "pollutant": "so2",
-          "concentration": 7.49,
+          "concentration": 7.5,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 18.98,
-        "pm10": 19.42,
-        "no2": 11.13,
-        "so2": 3.47,
-        "o3": 105.75,
+        "pm25": 20.32,
+        "pm10": 20.85,
+        "no2": 11.08,
+        "so2": 3.68,
+        "o3": 106.0,
         "co": 0.42
       },
       "weather": {
-        "rh_24h_mean_pct": 83.2,
-        "wind_24h_mean_ms": 1.45,
+        "rh_24h_mean_pct": 77.7,
+        "wind_24h_mean_ms": 1.4,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 234.0,
-        "ventilation_m2s": 339.0
+        "blh_24h_mean_m": 253.0,
+        "ventilation_m2s": 355.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3785,14 +3797,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Kohima",
-      "nearest_bulletin_aqi": 65,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 65,
+      "nearest_bulletin_aqi": 68,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 68,
       "measured_category": "Satisfactory",
       "measured_pollutant": "SO2",
-      "measured_date": "2026-11-30",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Kohima on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Kohima on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -3804,25 +3816,25 @@
       "lat": 27.3385,
       "lon": 88.6141,
       "label": "Estimated (model)",
-      "aqi": 56,
-      "aqi_unrounded": 56.0,
+      "aqi": 57,
+      "aqi_unrounded": 57.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 56.21,
-          "sub_index": 56.0
+          "concentration": 57.29,
+          "sub_index": 57.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 32.1,
+          "concentration": 32.77,
           "sub_index": 52.7
         },
         {
           "pollutant": "o3",
-          "concentration": 36.37,
+          "concentration": 36.41,
           "sub_index": 36.0
         },
         {
@@ -3832,7 +3844,7 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 18.57,
+          "concentration": 18.6,
           "sub_index": 22.5
         },
         {
@@ -3842,19 +3854,19 @@
         }
       ],
       "raw_concentrations": {
-        "pm25": 19.5,
-        "pm10": 20.1,
-        "no2": 13.06,
-        "so2": 2.55,
-        "o3": 113.0,
+        "pm25": 20.33,
+        "pm10": 21.08,
+        "no2": 13.1,
+        "so2": 2.57,
+        "o3": 113.25,
         "co": 0.45
       },
       "weather": {
-        "rh_24h_mean_pct": 61.3,
-        "wind_24h_mean_ms": 0.76,
+        "rh_24h_mean_pct": 59.0,
+        "wind_24h_mean_ms": 0.75,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 251.0,
-        "ventilation_m2s": 190.0
+        "blh_24h_mean_m": 232.0,
+        "ventilation_m2s": 175.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3863,14 +3875,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Gangtok",
-      "nearest_bulletin_aqi": 17,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 17,
+      "nearest_bulletin_aqi": 20,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 20,
       "measured_category": "Good",
-      "measured_pollutant": "PM10",
-      "measured_date": "2026-11-30",
+      "measured_pollutant": "PM2.5",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Gangtok on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Gangtok on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -3882,25 +3894,25 @@
       "lat": 11.9309,
       "lon": 79.8027,
       "label": "Estimated (model)",
-      "aqi": 49,
-      "aqi_unrounded": 49.0,
+      "aqi": 47,
+      "aqi_unrounded": 47.0,
       "category": "Good",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 49.08,
-          "sub_index": 49.0
+          "concentration": 47.93,
+          "sub_index": 47.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 23.71,
+          "concentration": 23.12,
           "sub_index": 38.3
         },
         {
           "pollutant": "o3",
-          "concentration": 31.16,
+          "concentration": 31.77,
           "sub_index": 31.0
         },
         {
@@ -3910,29 +3922,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 13.79,
+          "concentration": 13.63,
           "sub_index": 16.2
         },
         {
           "pollutant": "so2",
-          "concentration": 7.42,
+          "concentration": 7.43,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 9.03,
-        "pm10": 13.6,
-        "no2": 3.36,
-        "so2": 2.51,
-        "o3": 84.38,
+        "pm25": 8.3,
+        "pm10": 12.56,
+        "no2": 3.05,
+        "so2": 2.62,
+        "o3": 87.75,
         "co": 0.31
       },
       "weather": {
-        "rh_24h_mean_pct": 83.0,
-        "wind_24h_mean_ms": 4.8,
-        "rain_24h_mm": 5.1,
-        "blh_24h_mean_m": 656.0,
-        "ventilation_m2s": 3152.0
+        "rh_24h_mean_pct": 81.3,
+        "wind_24h_mean_ms": 5.05,
+        "rain_24h_mm": 3.5,
+        "blh_24h_mean_m": 701.0,
+        "ventilation_m2s": 3541.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3941,14 +3953,14 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Puducherry",
-      "nearest_bulletin_aqi": 78,
-      "nearest_bulletin_date": "2026-11-30",
-      "measured_aqi": 78,
+      "nearest_bulletin_aqi": 63,
+      "nearest_bulletin_date": "2026-12-01",
+      "measured_aqi": 63,
       "measured_category": "Satisfactory",
-      "measured_pollutant": "PM2.5",
-      "measured_date": "2026-11-30",
+      "measured_pollutant": "PM10",
+      "measured_date": "2026-12-01",
       "measured_label": "Measured (monitor)",
-      "measured_detail": "CPCB city bulletin for Puducherry on 2026-11-30 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
+      "measured_detail": "CPCB city bulletin for Puducherry on 2026-12-01 (1/1 stations). This is the city value, not a reading taken at the map coordinate.",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -3960,26 +3972,26 @@
       "lat": 18.5303,
       "lon": 79.3925,
       "label": "Estimated (model)",
-      "aqi": 95,
-      "aqi_unrounded": 94.9,
+      "aqi": 93,
+      "aqi_unrounded": 93.2,
       "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 57.89,
-          "sub_index": 94.9
+          "concentration": 56.24,
+          "sub_index": 93.2
         },
         {
           "pollutant": "pm10",
-          "concentration": 91.68,
-          "sub_index": 91.0
+          "concentration": 89.4,
+          "sub_index": 89.0
         },
         {
           "pollutant": "o3",
-          "concentration": 42.55,
-          "sub_index": 42.0
+          "concentration": 41.99,
+          "sub_index": 41.0
         },
         {
           "pollutant": "co",
@@ -3988,29 +4000,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 18.83,
+          "concentration": 18.76,
           "sub_index": 22.5
         },
         {
           "pollutant": "so2",
-          "concentration": 8.61,
+          "concentration": 8.53,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 51.67,
-        "pm10": 52.39,
-        "no2": 13.57,
-        "so2": 20.64,
-        "o3": 147.0,
+        "pm25": 49.61,
+        "pm10": 50.32,
+        "no2": 13.44,
+        "so2": 19.43,
+        "o3": 143.88,
         "co": 0.44
       },
       "weather": {
-        "rh_24h_mean_pct": 64.2,
-        "wind_24h_mean_ms": 1.86,
+        "rh_24h_mean_pct": 65.2,
+        "wind_24h_mean_ms": 1.87,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 389.0,
-        "ventilation_m2s": 725.0
+        "blh_24h_mean_m": 375.0,
+        "ventilation_m2s": 700.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -4019,8 +4031,8 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Hyderabad",
-      "nearest_bulletin_aqi": 80,
-      "nearest_bulletin_date": "2026-11-30",
+      "nearest_bulletin_aqi": 73,
+      "nearest_bulletin_date": "2026-12-01",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -4032,25 +4044,25 @@
       "lat": 17.6832,
       "lon": 80.813,
       "label": "Estimated (model)",
-      "aqi": 58,
-      "aqi_unrounded": 58.0,
+      "aqi": 57,
+      "aqi_unrounded": 57.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 58.6,
-          "sub_index": 58.0
+          "concentration": 57.13,
+          "sub_index": 57.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 33.61,
-          "sub_index": 54.4
+          "concentration": 32.51,
+          "sub_index": 52.7
         },
         {
           "pollutant": "o3",
-          "concentration": 35.25,
+          "concentration": 35.55,
           "sub_index": 35.0
         },
         {
@@ -4060,29 +4072,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 14.52,
+          "concentration": 14.38,
           "sub_index": 17.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.75,
+          "concentration": 7.79,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 21.38,
-        "pm10": 22.27,
-        "no2": 4.84,
-        "so2": 7.49,
-        "o3": 106.88,
+        "pm25": 20.01,
+        "pm10": 20.93,
+        "no2": 4.56,
+        "so2": 8.08,
+        "o3": 108.5,
         "co": 0.38
       },
       "weather": {
-        "rh_24h_mean_pct": 72.2,
-        "wind_24h_mean_ms": 1.41,
+        "rh_24h_mean_pct": 71.0,
+        "wind_24h_mean_ms": 1.22,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 363.0,
-        "ventilation_m2s": 513.0
+        "blh_24h_mean_m": 303.0,
+        "ventilation_m2s": 370.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -4091,8 +4103,8 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Rajamahendravaram",
-      "nearest_bulletin_aqi": 101,
-      "nearest_bulletin_date": "2026-11-30",
+      "nearest_bulletin_aqi": 81,
+      "nearest_bulletin_date": "2026-12-01",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -4104,26 +4116,26 @@
       "lat": 17.921,
       "lon": 79.5714,
       "label": "Estimated (model)",
-      "aqi": 80,
-      "aqi_unrounded": 79.7,
+      "aqi": 81,
+      "aqi_unrounded": 81.4,
       "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 48.48,
-          "sub_index": 79.7
+          "concentration": 49.71,
+          "sub_index": 81.4
         },
         {
           "pollutant": "pm10",
-          "concentration": 78.75,
-          "sub_index": 78.0
+          "concentration": 80.44,
+          "sub_index": 80.0
         },
         {
           "pollutant": "o3",
-          "concentration": 40.05,
-          "sub_index": 40.0
+          "concentration": 38.89,
+          "sub_index": 38.0
         },
         {
           "pollutant": "co",
@@ -4132,29 +4144,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 16.77,
-          "sub_index": 20.0
+          "concentration": 17.56,
+          "sub_index": 21.2
         },
         {
           "pollutant": "so2",
-          "concentration": 8.17,
+          "concentration": 8.13,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 39.94,
-        "pm10": 40.62,
-        "no2": 9.41,
-        "so2": 13.95,
-        "o3": 133.25,
+        "pm25": 41.47,
+        "pm10": 42.16,
+        "no2": 11.01,
+        "so2": 13.34,
+        "o3": 126.88,
         "co": 0.46
       },
       "weather": {
-        "rh_24h_mean_pct": 64.6,
-        "wind_24h_mean_ms": 1.77,
+        "rh_24h_mean_pct": 65.8,
+        "wind_24h_mean_ms": 1.79,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 419.0,
-        "ventilation_m2s": 741.0
+        "blh_24h_mean_m": 399.0,
+        "ventilation_m2s": 715.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -4163,8 +4175,8 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Hyderabad",
-      "nearest_bulletin_aqi": 80,
-      "nearest_bulletin_date": "2026-11-30",
+      "nearest_bulletin_aqi": 73,
+      "nearest_bulletin_date": "2026-12-01",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -4189,12 +4201,12 @@
         },
         {
           "pollutant": "pm10",
-          "concentration": 71.67,
+          "concentration": 71.65,
           "sub_index": 71.0
         },
         {
           "pollutant": "o3",
-          "concentration": 39.57,
+          "concentration": 39.3,
           "sub_index": 39.0
         },
         {
@@ -4204,29 +4216,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 16.75,
+          "concentration": 16.88,
           "sub_index": 20.0
         },
         {
           "pollutant": "so2",
-          "concentration": 7.9,
+          "concentration": 7.93,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 33.36,
-        "pm10": 34.17,
-        "no2": 9.38,
-        "so2": 9.81,
-        "o3": 130.62,
+        "pm25": 33.35,
+        "pm10": 34.15,
+        "no2": 9.62,
+        "so2": 10.17,
+        "o3": 129.12,
         "co": 0.41
       },
       "weather": {
-        "rh_24h_mean_pct": 65.8,
-        "wind_24h_mean_ms": 1.8,
+        "rh_24h_mean_pct": 62.5,
+        "wind_24h_mean_ms": 2.12,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 521.0,
-        "ventilation_m2s": 938.0
+        "blh_24h_mean_m": 498.0,
+        "ventilation_m2s": 1057.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -4235,8 +4247,8 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Hyderabad",
-      "nearest_bulletin_aqi": 80,
-      "nearest_bulletin_date": "2026-11-30",
+      "nearest_bulletin_aqi": 73,
+      "nearest_bulletin_date": "2026-12-01",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -4248,25 +4260,25 @@
       "lat": 18.5357,
       "lon": 78.1205,
       "label": "Estimated (model)",
-      "aqi": 81,
-      "aqi_unrounded": 81.4,
+      "aqi": 80,
+      "aqi_unrounded": 79.7,
       "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 49.31,
-          "sub_index": 81.4
+          "concentration": 48.46,
+          "sub_index": 79.7
         },
         {
           "pollutant": "pm10",
-          "concentration": 80.03,
-          "sub_index": 80.0
+          "concentration": 78.81,
+          "sub_index": 78.0
         },
         {
           "pollutant": "o3",
-          "concentration": 37.8,
+          "concentration": 37.44,
           "sub_index": 37.0
         },
         {
@@ -4276,29 +4288,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 17.71,
+          "concentration": 17.82,
           "sub_index": 21.2
         },
         {
           "pollutant": "so2",
-          "concentration": 8.06,
+          "concentration": 8.03,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 40.96,
-        "pm10": 41.78,
-        "no2": 11.31,
-        "so2": 12.22,
-        "o3": 120.88,
+        "pm25": 39.9,
+        "pm10": 40.68,
+        "no2": 11.54,
+        "so2": 11.81,
+        "o3": 118.88,
         "co": 0.38
       },
       "weather": {
         "rh_24h_mean_pct": 63.4,
         "wind_24h_mean_ms": 1.58,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 433.0,
-        "ventilation_m2s": 685.0
+        "blh_24h_mean_m": 448.0,
+        "ventilation_m2s": 710.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -4320,25 +4332,25 @@
       "lat": 18.4799,
       "lon": 83.3107,
       "label": "Estimated (model)",
-      "aqi": 63,
-      "aqi_unrounded": 63.0,
+      "aqi": 61,
+      "aqi_unrounded": 61.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 63.17,
-          "sub_index": 63.0
+          "concentration": 61.71,
+          "sub_index": 61.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 36.82,
-          "sub_index": 59.4
+          "concentration": 35.42,
+          "sub_index": 57.8
         },
         {
           "pollutant": "o3",
-          "concentration": 36.75,
+          "concentration": 36.46,
           "sub_index": 36.0
         },
         {
@@ -4348,29 +4360,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 16.32,
+          "concentration": 16.02,
           "sub_index": 20.0
         },
         {
           "pollutant": "so2",
-          "concentration": 7.57,
+          "concentration": 7.54,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 25.39,
-        "pm10": 26.44,
-        "no2": 8.5,
-        "so2": 4.77,
-        "o3": 115.12,
+        "pm25": 23.64,
+        "pm10": 25.1,
+        "no2": 7.9,
+        "so2": 4.3,
+        "o3": 113.5,
         "co": 0.52
       },
       "weather": {
-        "rh_24h_mean_pct": 80.2,
-        "wind_24h_mean_ms": 1.29,
-        "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 354.0,
-        "ventilation_m2s": 458.0
+        "rh_24h_mean_pct": 79.7,
+        "wind_24h_mean_ms": 1.48,
+        "rain_24h_mm": 0.1,
+        "blh_24h_mean_m": 345.0,
+        "ventilation_m2s": 510.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -4379,8 +4391,8 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Visakhapatnam",
-      "nearest_bulletin_aqi": 68,
-      "nearest_bulletin_date": "2026-11-30",
+      "nearest_bulletin_aqi": 46,
+      "nearest_bulletin_date": "2026-12-01",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     },
@@ -4392,26 +4404,26 @@
       "lat": 16.5368,
       "lon": 78.0252,
       "label": "Estimated (model)",
-      "aqi": 58,
-      "aqi_unrounded": 58.0,
+      "aqi": 55,
+      "aqi_unrounded": 55.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 58.47,
-          "sub_index": 58.0
+          "concentration": 55.28,
+          "sub_index": 55.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 33.5,
-          "sub_index": 54.4
+          "concentration": 31.18,
+          "sub_index": 51.0
         },
         {
           "pollutant": "o3",
-          "concentration": 36.32,
-          "sub_index": 36.0
+          "concentration": 35.09,
+          "sub_index": 35.0
         },
         {
           "pollutant": "co",
@@ -4420,29 +4432,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 13.8,
+          "concentration": 13.65,
           "sub_index": 16.2
         },
         {
           "pollutant": "so2",
-          "concentration": 7.74,
+          "concentration": 7.72,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 21.25,
-        "pm10": 22.15,
-        "no2": 3.38,
-        "so2": 7.33,
-        "o3": 112.75,
+        "pm25": 18.35,
+        "pm10": 19.25,
+        "no2": 3.1,
+        "so2": 6.95,
+        "o3": 106.0,
         "co": 0.32
       },
       "weather": {
-        "rh_24h_mean_pct": 58.5,
-        "wind_24h_mean_ms": 3.64,
+        "rh_24h_mean_pct": 58.2,
+        "wind_24h_mean_ms": 3.74,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 733.0,
-        "ventilation_m2s": 2672.0
+        "blh_24h_mean_m": 672.0,
+        "ventilation_m2s": 2513.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -4464,26 +4476,26 @@
       "lat": 19.2855,
       "lon": 79.0728,
       "label": "Estimated (model)",
-      "aqi": 80,
-      "aqi_unrounded": 79.7,
+      "aqi": 75,
+      "aqi_unrounded": 74.7,
       "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 48.63,
-          "sub_index": 79.7
+          "concentration": 45.52,
+          "sub_index": 74.7
         },
         {
           "pollutant": "pm10",
-          "concentration": 78.94,
-          "sub_index": 78.0
+          "concentration": 74.58,
+          "sub_index": 74.0
         },
         {
           "pollutant": "o3",
-          "concentration": 38.55,
-          "sub_index": 38.0
+          "concentration": 37.57,
+          "sub_index": 37.0
         },
         {
           "pollutant": "co",
@@ -4492,29 +4504,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 16.55,
+          "concentration": 16.6,
           "sub_index": 20.0
         },
         {
           "pollutant": "so2",
-          "concentration": 8.41,
+          "concentration": 8.31,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 40.12,
-        "pm10": 40.8,
-        "no2": 8.96,
-        "so2": 17.6,
-        "o3": 125.0,
+        "pm25": 36.24,
+        "pm10": 36.82,
+        "no2": 9.07,
+        "so2": 16.01,
+        "o3": 119.62,
         "co": 0.37
       },
       "weather": {
-        "rh_24h_mean_pct": 62.0,
-        "wind_24h_mean_ms": 1.06,
+        "rh_24h_mean_pct": 60.8,
+        "wind_24h_mean_ms": 1.15,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 406.0,
-        "ventilation_m2s": 429.0
+        "blh_24h_mean_m": 407.0,
+        "ventilation_m2s": 466.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -4523,8 +4535,8 @@
       "method": "Open-Meteo CAMS hourly fields; CPCB sub-index (worst pollutant); linear bias correction fitted on 2022–2024 station days",
       "hours_pm25": 24,
       "nearest_city": "Chandrapur",
-      "nearest_bulletin_aqi": 132,
-      "nearest_bulletin_date": "2026-11-30",
+      "nearest_bulletin_aqi": 119,
+      "nearest_bulletin_date": "2026-12-01",
       "uncertainty_rmse": 39.19,
       "uncertainty_note": "The ± band shown on an estimate is this 2025 holdout RMSE in AQI points. It is an error size from Hyderabad and Andhra Pradesh city-days, not a calibrated prediction interval for every Indian location."
     }
