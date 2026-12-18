@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:56:14Z",
+  "generated_at": "2026-12-18T18:57:55Z",
   "source": "Open-Meteo Air Quality API (CAMS) and Open-Meteo weather, bias-corrected with the stored calibration when enabled.",
   "label": "Estimated (model)",
   "open_meteo_errors": [],
@@ -35,7 +35,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.66,
+          "concentration": 0.65,
           "sub_index": 30.0
         },
         {
@@ -55,7 +55,7 @@
         "no2": 11.49,
         "so2": 14.36,
         "o3": 144.62,
-        "co": 0.56
+        "co": 0.53
       },
       "weather": {
         "rh_24h_mean_pct": 59.0,
@@ -113,7 +113,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.62,
+          "concentration": 0.63,
           "sub_index": 30.0
         },
         {
@@ -133,7 +133,7 @@
         "no2": 9.53,
         "so2": 10.33,
         "o3": 129.75,
-        "co": 0.36
+        "co": 0.39
       },
       "weather": {
         "rh_24h_mean_pct": 74.2,
@@ -211,7 +211,7 @@
         "no2": 5.51,
         "so2": 9.1,
         "o3": 136.88,
-        "co": 0.27
+        "co": 0.32
       },
       "weather": {
         "rh_24h_mean_pct": 56.7,
@@ -289,7 +289,7 @@
         "no2": 7.95,
         "so2": 7.71,
         "o3": 122.25,
-        "co": 0.32
+        "co": 0.3
       },
       "weather": {
         "rh_24h_mean_pct": 75.6,
@@ -347,7 +347,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.63,
+          "concentration": 0.64,
           "sub_index": 30.0
         },
         {
@@ -367,7 +367,7 @@
         "no2": 7.28,
         "so2": 11.27,
         "o3": 132.62,
-        "co": 0.43
+        "co": 0.47
       },
       "weather": {
         "rh_24h_mean_pct": 78.4,
@@ -425,7 +425,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.62,
+          "concentration": 0.63,
           "sub_index": 30.0
         },
         {
@@ -445,7 +445,7 @@
         "no2": 9.53,
         "so2": 10.33,
         "o3": 129.75,
-        "co": 0.38
+        "co": 0.4
       },
       "weather": {
         "rh_24h_mean_pct": 75.9,
@@ -523,7 +523,7 @@
         "no2": 4.8,
         "so2": 8.17,
         "o3": 129.0,
-        "co": 0.25
+        "co": 0.26
       },
       "weather": {
         "rh_24h_mean_pct": 67.1,
@@ -581,7 +581,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.64,
+          "concentration": 0.62,
           "sub_index": 30.0
         },
         {
@@ -601,7 +601,7 @@
         "no2": 3.29,
         "so2": 12.81,
         "o3": 143.62,
-        "co": 0.47
+        "co": 0.37
       },
       "weather": {
         "rh_24h_mean_pct": 81.0,
@@ -679,7 +679,7 @@
         "no2": 3.6,
         "so2": 6.83,
         "o3": 131.25,
-        "co": 0.27
+        "co": 0.28
       },
       "weather": {
         "rh_24h_mean_pct": 50.0,
@@ -737,7 +737,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.62,
+          "concentration": 0.61,
           "sub_index": 30.0
         },
         {
@@ -757,7 +757,7 @@
         "no2": 1.6,
         "so2": 8.27,
         "o3": 129.0,
-        "co": 0.33
+        "co": 0.31
       },
       "weather": {
         "rh_24h_mean_pct": 79.1,
@@ -815,7 +815,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.62,
+          "concentration": 0.61,
           "sub_index": 30.0
         },
         {
@@ -835,7 +835,7 @@
         "no2": 3.2,
         "so2": 6.26,
         "o3": 121.62,
-        "co": 0.33
+        "co": 0.3
       },
       "weather": {
         "rh_24h_mean_pct": 82.0,
@@ -913,7 +913,7 @@
         "no2": 4.14,
         "so2": 6.96,
         "o3": 129.88,
-        "co": 0.28
+        "co": 0.27
       },
       "weather": {
         "rh_24h_mean_pct": 78.5,
@@ -971,7 +971,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.63,
+          "concentration": 0.64,
           "sub_index": 30.0
         },
         {
@@ -991,7 +991,7 @@
         "no2": 8.66,
         "so2": 14.67,
         "o3": 143.38,
-        "co": 0.42
+        "co": 0.47
       },
       "weather": {
         "rh_24h_mean_pct": 80.8,
@@ -1049,7 +1049,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.65,
+          "concentration": 0.66,
           "sub_index": 30.0
         },
         {
@@ -1069,7 +1069,7 @@
         "no2": 5.1,
         "so2": 14.87,
         "o3": 157.88,
-        "co": 0.51
+        "co": 0.55
       },
       "weather": {
         "rh_24h_mean_pct": 81.2,
@@ -1225,7 +1225,7 @@
         "no2": 9.25,
         "so2": 5.0,
         "o3": 116.75,
-        "co": 0.36
+        "co": 0.37
       },
       "weather": {
         "rh_24h_mean_pct": 75.4,
@@ -1303,7 +1303,7 @@
         "no2": 7.45,
         "so2": 10.64,
         "o3": 128.12,
-        "co": 0.36
+        "co": 0.38
       },
       "weather": {
         "rh_24h_mean_pct": 71.9,
@@ -1361,8 +1361,8 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.83,
-          "sub_index": 40.0
+          "concentration": 0.76,
+          "sub_index": 35.0
         },
         {
           "pollutant": "no2",
@@ -1381,7 +1381,7 @@
         "no2": 31.07,
         "so2": 56.83,
         "o3": 134.12,
-        "co": 1.5
+        "co": 1.12
       },
       "weather": {
         "rh_24h_mean_pct": 82.5,
@@ -1434,7 +1434,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.99,
+          "concentration": 0.94,
           "sub_index": 45.0
         },
         {
@@ -1459,7 +1459,7 @@
         "no2": 41.67,
         "so2": 36.89,
         "o3": 125.25,
-        "co": 2.37
+        "co": 2.12
       },
       "weather": {
         "rh_24h_mean_pct": 74.0,
@@ -1522,7 +1522,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.72,
+          "concentration": 0.71,
           "sub_index": 35.0
         },
         {
@@ -1537,7 +1537,7 @@
         "no2": 40.39,
         "so2": 28.17,
         "o3": 216.0,
-        "co": 0.91
+        "co": 0.85
       },
       "weather": {
         "rh_24h_mean_pct": 46.0,
@@ -1594,13 +1594,13 @@
           "sub_index": 46.0
         },
         {
-          "pollutant": "co",
-          "concentration": 0.83,
-          "sub_index": 40.0
-        },
-        {
           "pollutant": "no2",
           "concentration": 28.84,
+          "sub_index": 35.0
+        },
+        {
+          "pollutant": "co",
+          "concentration": 0.76,
           "sub_index": 35.0
         },
         {
@@ -1615,7 +1615,7 @@
         "no2": 33.86,
         "so2": 42.68,
         "o3": 169.88,
-        "co": 1.52
+        "co": 1.1
       },
       "weather": {
         "rh_24h_mean_pct": 65.3,
@@ -1673,7 +1673,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.61,
+          "concentration": 0.62,
           "sub_index": 30.0
         },
         {
@@ -1693,7 +1693,7 @@
         "no2": 5.19,
         "so2": 7.35,
         "o3": 114.88,
-        "co": 0.32
+        "co": 0.33
       },
       "weather": {
         "rh_24h_mean_pct": 70.9,
@@ -1771,7 +1771,7 @@
         "no2": 12.35,
         "so2": 11.26,
         "o3": 124.75,
-        "co": 0.45
+        "co": 0.46
       },
       "weather": {
         "rh_24h_mean_pct": 60.2,
@@ -1829,7 +1829,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.64,
+          "concentration": 0.63,
           "sub_index": 30.0
         },
         {
@@ -1849,7 +1849,7 @@
         "no2": 21.25,
         "so2": 11.04,
         "o3": 106.12,
-        "co": 0.48
+        "co": 0.41
       },
       "weather": {
         "rh_24h_mean_pct": 33.7,
@@ -1984,14 +1984,14 @@
           "sub_index": 38.0
         },
         {
-          "pollutant": "co",
-          "concentration": 0.75,
-          "sub_index": 35.0
-        },
-        {
           "pollutant": "no2",
           "concentration": 26.82,
           "sub_index": 32.5
+        },
+        {
+          "pollutant": "co",
+          "concentration": 0.69,
+          "sub_index": 30.0
         },
         {
           "pollutant": "so2",
@@ -2005,7 +2005,7 @@
         "no2": 29.75,
         "so2": 23.83,
         "o3": 124.0,
-        "co": 1.05
+        "co": 0.76
       },
       "weather": {
         "rh_24h_mean_pct": 52.7,
@@ -2063,8 +2063,8 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.7,
-          "sub_index": 30.0
+          "concentration": 0.71,
+          "sub_index": 35.0
         },
         {
           "pollutant": "no2",
@@ -2083,7 +2083,7 @@
         "no2": 15.66,
         "so2": 22.99,
         "o3": 134.75,
-        "co": 0.78
+        "co": 0.85
       },
       "weather": {
         "rh_24h_mean_pct": 68.0,
@@ -2141,7 +2141,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.75,
+          "concentration": 0.71,
           "sub_index": 35.0
         },
         {
@@ -2161,7 +2161,7 @@
         "no2": 23.57,
         "so2": 26.09,
         "o3": 150.88,
-        "co": 1.06
+        "co": 0.87
       },
       "weather": {
         "rh_24h_mean_pct": 73.1,
@@ -2219,7 +2219,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.66,
+          "concentration": 0.64,
           "sub_index": 30.0
         },
         {
@@ -2239,7 +2239,7 @@
         "no2": 6.66,
         "so2": 6.48,
         "o3": 109.75,
-        "co": 0.59
+        "co": 0.49
       },
       "weather": {
         "rh_24h_mean_pct": 46.5,
@@ -2297,7 +2297,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.77,
+          "concentration": 0.79,
           "sub_index": 35.0
         },
         {
@@ -2317,7 +2317,7 @@
         "no2": 29.13,
         "so2": 21.66,
         "o3": 132.62,
-        "co": 1.2
+        "co": 1.29
       },
       "weather": {
         "rh_24h_mean_pct": 75.6,
@@ -2375,7 +2375,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.69,
+          "concentration": 0.67,
           "sub_index": 30.0
         },
         {
@@ -2395,7 +2395,7 @@
         "no2": 12.5,
         "so2": 4.64,
         "o3": 107.25,
-        "co": 0.74
+        "co": 0.66
       },
       "weather": {
         "rh_24h_mean_pct": 77.5,
@@ -2453,7 +2453,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.68,
+          "concentration": 0.67,
           "sub_index": 30.0
         },
         {
@@ -2473,7 +2473,7 @@
         "no2": 17.03,
         "so2": 10.87,
         "o3": 179.88,
-        "co": 0.66
+        "co": 0.61
       },
       "weather": {
         "rh_24h_mean_pct": 70.0,
@@ -2525,7 +2525,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.75,
+          "concentration": 0.74,
           "sub_index": 35.0
         },
         {
@@ -2545,7 +2545,7 @@
         "no2": 11.83,
         "so2": 31.61,
         "o3": 148.0,
-        "co": 1.09
+        "co": 1.01
       },
       "weather": {
         "rh_24h_mean_pct": 61.7,
@@ -2603,7 +2603,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.65,
+          "concentration": 0.66,
           "sub_index": 30.0
         },
         {
@@ -2623,7 +2623,7 @@
         "no2": 8.8,
         "so2": 5.99,
         "o3": 111.25,
-        "co": 0.53
+        "co": 0.56
       },
       "weather": {
         "rh_24h_mean_pct": 39.8,
@@ -2701,7 +2701,7 @@
         "no2": 17.61,
         "so2": 29.98,
         "o3": 99.25,
-        "co": 0.43
+        "co": 0.39
       },
       "weather": {
         "rh_24h_mean_pct": 37.6,
@@ -2759,7 +2759,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.74,
+          "concentration": 0.72,
           "sub_index": 35.0
         },
         {
@@ -2779,7 +2779,7 @@
         "no2": 13.1,
         "so2": 20.75,
         "o3": 143.75,
-        "co": 1.04
+        "co": 0.88
       },
       "weather": {
         "rh_24h_mean_pct": 71.6,
@@ -2832,7 +2832,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 1.11,
+          "concentration": 1.16,
           "sub_index": 51.0
         },
         {
@@ -2857,7 +2857,7 @@
         "no2": 51.21,
         "so2": 30.8,
         "o3": 119.12,
-        "co": 3.07
+        "co": 3.34
       },
       "weather": {
         "rh_24h_mean_pct": 77.0,
@@ -2915,8 +2915,8 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.71,
-          "sub_index": 35.0
+          "concentration": 0.69,
+          "sub_index": 30.0
         },
         {
           "pollutant": "no2",
@@ -2935,7 +2935,7 @@
         "no2": 14.55,
         "so2": 19.5,
         "o3": 131.88,
-        "co": 0.86
+        "co": 0.76
       },
       "weather": {
         "rh_24h_mean_pct": 62.1,
@@ -3013,7 +3013,7 @@
         "no2": 30.6,
         "so2": 55.99,
         "o3": 118.0,
-        "co": 0.39
+        "co": 0.4
       },
       "weather": {
         "rh_24h_mean_pct": 41.7,
@@ -3071,7 +3071,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.63,
+          "concentration": 0.64,
           "sub_index": 30.0
         },
         {
@@ -3091,7 +3091,7 @@
         "no2": 9.9,
         "so2": 11.97,
         "o3": 145.0,
-        "co": 0.43
+        "co": 0.47
       },
       "weather": {
         "rh_24h_mean_pct": 61.2,
@@ -3143,7 +3143,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.64,
+          "concentration": 0.65,
           "sub_index": 30.0
         },
         {
@@ -3163,7 +3163,7 @@
         "no2": 3.95,
         "so2": 8.88,
         "o3": 158.88,
-        "co": 0.49
+        "co": 0.54
       },
       "weather": {
         "rh_24h_mean_pct": 65.8,
@@ -3226,7 +3226,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.67,
+          "concentration": 0.66,
           "sub_index": 30.0
         },
         {
@@ -3241,7 +3241,7 @@
         "no2": 28.39,
         "so2": 48.48,
         "o3": 79.0,
-        "co": 0.62
+        "co": 0.58
       },
       "weather": {
         "rh_24h_mean_pct": 55.2,
@@ -3299,7 +3299,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.74,
+          "concentration": 0.71,
           "sub_index": 35.0
         },
         {
@@ -3319,7 +3319,7 @@
         "no2": 22.24,
         "so2": 22.23,
         "o3": 139.88,
-        "co": 1.0
+        "co": 0.87
       },
       "weather": {
         "rh_24h_mean_pct": 75.4,
@@ -3377,7 +3377,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.82,
+          "concentration": 0.84,
           "sub_index": 40.0
         },
         {
@@ -3397,7 +3397,7 @@
         "no2": 36.51,
         "so2": 12.38,
         "o3": 177.5,
-        "co": 1.46
+        "co": 1.56
       },
       "weather": {
         "rh_24h_mean_pct": 60.3,
@@ -3455,7 +3455,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.67,
+          "concentration": 0.7,
           "sub_index": 30.0
         },
         {
@@ -3475,7 +3475,7 @@
         "no2": 22.59,
         "so2": 7.8,
         "o3": 134.75,
-        "co": 0.65
+        "co": 0.77
       },
       "weather": {
         "rh_24h_mean_pct": 75.4,
@@ -3528,7 +3528,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.71,
+          "concentration": 0.7,
           "sub_index": 35.0
         },
         {
@@ -3553,7 +3553,7 @@
         "no2": 20.69,
         "so2": 5.38,
         "o3": 91.12,
-        "co": 0.88
+        "co": 0.81
       },
       "weather": {
         "rh_24h_mean_pct": 71.3,
@@ -3605,7 +3605,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.64,
+          "concentration": 0.63,
           "sub_index": 30.0
         },
         {
@@ -3625,7 +3625,7 @@
         "no2": 7.17,
         "so2": 3.32,
         "o3": 108.62,
-        "co": 0.44
+        "co": 0.39
       },
       "weather": {
         "rh_24h_mean_pct": 71.5,
@@ -3703,7 +3703,7 @@
         "no2": 13.33,
         "so2": 3.26,
         "o3": 99.88,
-        "co": 0.4
+        "co": 0.39
       },
       "weather": {
         "rh_24h_mean_pct": 74.4,
@@ -3781,7 +3781,7 @@
         "no2": 11.67,
         "so2": 4.23,
         "o3": 105.12,
-        "co": 0.45
+        "co": 0.46
       },
       "weather": {
         "rh_24h_mean_pct": 74.8,
@@ -3859,7 +3859,7 @@
         "no2": 12.58,
         "so2": 4.87,
         "o3": 124.5,
-        "co": 0.87
+        "co": 0.84
       },
       "weather": {
         "rh_24h_mean_pct": 52.7,
@@ -3937,7 +3937,7 @@
         "no2": 2.07,
         "so2": 4.22,
         "o3": 128.0,
-        "co": 0.29
+        "co": 0.27
       },
       "weather": {
         "rh_24h_mean_pct": 73.8,
@@ -4015,7 +4015,7 @@
         "no2": 10.34,
         "so2": 24.43,
         "o3": 162.0,
-        "co": 0.47
+        "co": 0.44
       },
       "weather": {
         "rh_24h_mean_pct": 61.6,
@@ -4067,7 +4067,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.63,
+          "concentration": 0.65,
           "sub_index": 30.0
         },
         {
@@ -4087,7 +4087,7 @@
         "no2": 6.9,
         "so2": 7.65,
         "o3": 123.0,
-        "co": 0.41
+        "co": 0.5
       },
       "weather": {
         "rh_24h_mean_pct": 77.6,
@@ -4139,7 +4139,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.63,
+          "concentration": 0.64,
           "sub_index": 30.0
         },
         {
@@ -4159,7 +4159,7 @@
         "no2": 9.34,
         "so2": 14.9,
         "o3": 141.0,
-        "co": 0.4
+        "co": 0.46
       },
       "weather": {
         "rh_24h_mean_pct": 68.0,
@@ -4211,7 +4211,7 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.64,
+          "concentration": 0.65,
           "sub_index": 30.0
         },
         {
@@ -4231,7 +4231,7 @@
         "no2": 11.62,
         "so2": 14.46,
         "o3": 138.5,
-        "co": 0.45
+        "co": 0.52
       },
       "weather": {
         "rh_24h_mean_pct": 70.0,
@@ -4303,7 +4303,7 @@
         "no2": 5.78,
         "so2": 22.82,
         "o3": 143.88,
-        "co": 0.37
+        "co": 0.34
       },
       "weather": {
         "rh_24h_mean_pct": 61.1,
@@ -4375,7 +4375,7 @@
         "no2": 10.4,
         "so2": 16.95,
         "o3": 128.75,
-        "co": 0.55
+        "co": 0.54
       },
       "weather": {
         "rh_24h_mean_pct": 84.3,
@@ -4519,7 +4519,7 @@
         "no2": 8.4,
         "so2": 27.68,
         "o3": 141.75,
-        "co": 0.34
+        "co": 0.33
       },
       "weather": {
         "rh_24h_mean_pct": 64.8,
