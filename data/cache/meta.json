@@ -1,11 +1,11 @@
 {
-  "refresh_started": "2026-12-20T01:00:17Z",
+  "refresh_started": "2026-12-20T06:23:54Z",
   "bulletin_date": "2026-12-01",
   "bulletin_cities": 290,
   "bulletin_stations_coloured": 506,
   "bulletin_error": "20261216: not a pdf (432339 bytes)",
   "rss_status": "unavailable: <urlopen error timed out>",
-  "estimates_updated": "2026-12-20T01:00:48Z",
+  "estimates_updated": "2026-12-20T06:24:24Z",
   "estimates_ok": 59,
   "estimates_requested": 59,
   "open_meteo_errors": [],
