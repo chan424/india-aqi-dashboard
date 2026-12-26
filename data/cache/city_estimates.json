@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:28:32Z",
+  "generated_at": "2026-12-26T20:56:51Z",
   "source": "Open-Meteo Air Quality API (CAMS) and Open-Meteo weather, bias-corrected with the stored calibration when enabled.",
   "label": "Estimated (model)",
   "open_meteo_errors": [],
@@ -12,26 +12,26 @@
       "lat": 17.42,
       "lon": 78.45,
       "label": "Estimated (model)",
-      "aqi": 88,
-      "aqi_unrounded": 88.2,
+      "aqi": 66,
+      "aqi_unrounded": 66.0,
       "category": "Satisfactory",
-      "dominant": "pm25",
+      "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
-          "pollutant": "pm25",
-          "concentration": 53.46,
-          "sub_index": 88.2
+          "pollutant": "pm10",
+          "concentration": 66.98,
+          "sub_index": 66.0
         },
         {
-          "pollutant": "pm10",
-          "concentration": 88.62,
-          "sub_index": 88.0
+          "pollutant": "pm25",
+          "concentration": 37.11,
+          "sub_index": 61.1
         },
         {
           "pollutant": "o3",
-          "concentration": 38.37,
-          "sub_index": 38.0
+          "concentration": 37.96,
+          "sub_index": 37.0
         },
         {
           "pollutant": "co",
@@ -40,29 +40,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 15.33,
+          "concentration": 15.97,
           "sub_index": 18.8
         },
         {
           "pollutant": "so2",
-          "concentration": 8.1,
-          "sub_index": 10.0
+          "concentration": 7.9,
+          "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 46.15,
-        "pm10": 49.6,
-        "no2": 6.48,
-        "so2": 12.82,
-        "o3": 124.0,
-        "co": 0.47
+        "pm25": 25.74,
+        "pm10": 29.9,
+        "no2": 7.78,
+        "so2": 9.7,
+        "o3": 121.75,
+        "co": 0.48
       },
       "weather": {
-        "rh_24h_mean_pct": 65.7,
-        "wind_24h_mean_ms": 2.31,
-        "rain_24h_mm": 0.7,
-        "blh_24h_mean_m": 579.0,
-        "ventilation_m2s": 1336.0
+        "rh_24h_mean_pct": 61.8,
+        "wind_24h_mean_ms": 2.11,
+        "rain_24h_mm": 0.0,
+        "blh_24h_mean_m": 599.0,
+        "ventilation_m2s": 1265.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -90,57 +90,57 @@
       "lat": 16.5151,
       "lon": 80.5182,
       "label": "Estimated (model)",
-      "aqi": 94,
-      "aqi_unrounded": 94.0,
+      "aqi": 63,
+      "aqi_unrounded": 63.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 94.31,
-          "sub_index": 94.0
+          "concentration": 63.82,
+          "sub_index": 63.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 55.37,
-          "sub_index": 91.6
+          "concentration": 34.33,
+          "sub_index": 56.1
         },
         {
           "pollutant": "o3",
-          "concentration": 36.89,
-          "sub_index": 36.0
+          "concentration": 32.2,
+          "sub_index": 32.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.63,
+          "concentration": 0.61,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 14.54,
-          "sub_index": 17.5
+          "concentration": 15.0,
+          "sub_index": 18.8
         },
         {
           "pollutant": "so2",
-          "concentration": 7.87,
+          "concentration": 7.72,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 48.52,
-        "pm10": 54.79,
-        "no2": 4.9,
-        "so2": 9.25,
-        "o3": 115.88,
-        "co": 0.43
+        "pm25": 22.28,
+        "pm10": 27.03,
+        "no2": 5.82,
+        "so2": 6.97,
+        "o3": 90.12,
+        "co": 0.31
       },
       "weather": {
-        "rh_24h_mean_pct": 68.4,
-        "wind_24h_mean_ms": 2.69,
+        "rh_24h_mean_pct": 69.3,
+        "wind_24h_mean_ms": 1.87,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 664.0,
-        "ventilation_m2s": 1789.0
+        "blh_24h_mean_m": 587.0,
+        "ventilation_m2s": 1096.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -168,26 +168,26 @@
       "lat": 14.6759,
       "lon": 77.593,
       "label": "Estimated (model)",
-      "aqi": 65,
-      "aqi_unrounded": 65.0,
+      "aqi": 53,
+      "aqi_unrounded": 53.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 65.55,
-          "sub_index": 65.0
+          "concentration": 53.49,
+          "sub_index": 53.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 35.03,
-          "sub_index": 57.8
+          "concentration": 27.23,
+          "sub_index": 45.0
         },
         {
           "pollutant": "o3",
-          "concentration": 37.55,
-          "sub_index": 37.0
+          "concentration": 35.48,
+          "sub_index": 35.0
         },
         {
           "pollutant": "co",
@@ -196,29 +196,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 13.93,
-          "sub_index": 16.2
+          "concentration": 14.5,
+          "sub_index": 17.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.74,
+          "concentration": 7.69,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 23.15,
-        "pm10": 28.6,
-        "no2": 3.65,
-        "so2": 7.25,
-        "o3": 119.5,
-        "co": 0.24
+        "pm25": 13.42,
+        "pm10": 17.62,
+        "no2": 4.81,
+        "so2": 6.48,
+        "o3": 108.12,
+        "co": 0.23
       },
       "weather": {
-        "rh_24h_mean_pct": 60.6,
-        "wind_24h_mean_ms": 3.62,
-        "rain_24h_mm": 0.5,
-        "blh_24h_mean_m": 722.0,
-        "ventilation_m2s": 2618.0
+        "rh_24h_mean_pct": 60.0,
+        "wind_24h_mean_ms": 2.83,
+        "rain_24h_mm": 0.0,
+        "blh_24h_mean_m": 638.0,
+        "ventilation_m2s": 1804.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -246,26 +246,26 @@
       "lat": 13.2049,
       "lon": 79.0979,
       "label": "Estimated (model)",
-      "aqi": 62,
-      "aqi_unrounded": 62.0,
+      "aqi": 53,
+      "aqi_unrounded": 53.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 62.37,
-          "sub_index": 62.0
+          "concentration": 53.84,
+          "sub_index": 53.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 32.77,
-          "sub_index": 52.7
+          "concentration": 27.81,
+          "sub_index": 45.0
         },
         {
           "pollutant": "o3",
-          "concentration": 33.34,
-          "sub_index": 33.0
+          "concentration": 30.79,
+          "sub_index": 30.0
         },
         {
           "pollutant": "co",
@@ -274,29 +274,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 15.09,
+          "concentration": 15.69,
           "sub_index": 18.8
         },
         {
           "pollutant": "so2",
-          "concentration": 7.54,
+          "concentration": 7.61,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 20.34,
-        "pm10": 25.71,
-        "no2": 6.0,
-        "so2": 4.33,
-        "o3": 96.38,
-        "co": 0.27
+        "pm25": 14.15,
+        "pm10": 17.94,
+        "no2": 7.23,
+        "so2": 5.28,
+        "o3": 82.38,
+        "co": 0.28
       },
       "weather": {
-        "rh_24h_mean_pct": 72.2,
-        "wind_24h_mean_ms": 2.25,
-        "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 588.0,
-        "ventilation_m2s": 1321.0
+        "rh_24h_mean_pct": 80.8,
+        "wind_24h_mean_ms": 1.77,
+        "rain_24h_mm": 0.4,
+        "blh_24h_mean_m": 461.0,
+        "ventilation_m2s": 814.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -324,57 +324,57 @@
       "lat": 16.7104,
       "lon": 81.1154,
       "label": "Estimated (model)",
-      "aqi": 97,
-      "aqi_unrounded": 96.6,
+      "aqi": 63,
+      "aqi_unrounded": 63.0,
       "category": "Satisfactory",
-      "dominant": "pm25",
+      "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
-          "pollutant": "pm25",
-          "concentration": 58.25,
-          "sub_index": 96.6
+          "pollutant": "pm10",
+          "concentration": 63.12,
+          "sub_index": 63.0
         },
         {
-          "pollutant": "pm10",
-          "concentration": 96.91,
-          "sub_index": 96.0
+          "pollutant": "pm25",
+          "concentration": 34.15,
+          "sub_index": 56.1
         },
         {
           "pollutant": "o3",
-          "concentration": 39.3,
-          "sub_index": 39.0
+          "concentration": 32.23,
+          "sub_index": 32.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.65,
+          "concentration": 0.62,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 14.42,
+          "concentration": 14.92,
           "sub_index": 17.5
         },
         {
           "pollutant": "so2",
-          "concentration": 8.13,
-          "sub_index": 10.0
+          "concentration": 7.8,
+          "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 52.12,
-        "pm10": 57.16,
-        "no2": 4.64,
-        "so2": 13.2,
-        "o3": 129.12,
-        "co": 0.51
+        "pm25": 22.05,
+        "pm10": 26.39,
+        "no2": 5.67,
+        "so2": 8.17,
+        "o3": 90.25,
+        "co": 0.34
       },
       "weather": {
-        "rh_24h_mean_pct": 72.5,
-        "wind_24h_mean_ms": 2.63,
+        "rh_24h_mean_pct": 73.8,
+        "wind_24h_mean_ms": 1.99,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 572.0,
-        "ventilation_m2s": 1505.0
+        "blh_24h_mean_m": 530.0,
+        "ventilation_m2s": 1055.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -402,57 +402,57 @@
       "lat": 16.2915,
       "lon": 80.4542,
       "label": "Estimated (model)",
-      "aqi": 94,
-      "aqi_unrounded": 94.0,
+      "aqi": 63,
+      "aqi_unrounded": 63.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 94.31,
-          "sub_index": 94.0
+          "concentration": 63.82,
+          "sub_index": 63.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 55.37,
-          "sub_index": 91.6
+          "concentration": 34.33,
+          "sub_index": 56.1
         },
         {
           "pollutant": "o3",
-          "concentration": 36.89,
-          "sub_index": 36.0
+          "concentration": 32.2,
+          "sub_index": 32.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.64,
+          "concentration": 0.61,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 14.54,
-          "sub_index": 17.5
+          "concentration": 15.0,
+          "sub_index": 18.8
         },
         {
           "pollutant": "so2",
-          "concentration": 7.87,
+          "concentration": 7.72,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 48.52,
-        "pm10": 54.79,
-        "no2": 4.9,
-        "so2": 9.25,
-        "o3": 115.88,
-        "co": 0.44
+        "pm25": 22.28,
+        "pm10": 27.03,
+        "no2": 5.82,
+        "so2": 6.97,
+        "o3": 90.12,
+        "co": 0.32
       },
       "weather": {
-        "rh_24h_mean_pct": 66.4,
-        "wind_24h_mean_ms": 2.6,
+        "rh_24h_mean_pct": 68.9,
+        "wind_24h_mean_ms": 1.8,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 661.0,
-        "ventilation_m2s": 1715.0
+        "blh_24h_mean_m": 600.0,
+        "ventilation_m2s": 1079.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -480,57 +480,57 @@
       "lat": 14.4654,
       "lon": 78.8245,
       "label": "Estimated (model)",
-      "aqi": 63,
-      "aqi_unrounded": 63.0,
-      "category": "Satisfactory",
+      "aqi": 50,
+      "aqi_unrounded": 50.0,
+      "category": "Good",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 63.36,
-          "sub_index": 63.0
+          "concentration": 50.34,
+          "sub_index": 50.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 33.0,
-          "sub_index": 54.4
+          "concentration": 25.07,
+          "sub_index": 41.7
         },
         {
           "pollutant": "o3",
-          "concentration": 34.89,
-          "sub_index": 34.0
+          "concentration": 32.0,
+          "sub_index": 31.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.6,
-          "sub_index": 30.0
+          "concentration": 0.59,
+          "sub_index": 25.0
         },
         {
           "pollutant": "no2",
-          "concentration": 13.76,
-          "sub_index": 16.2
+          "concentration": 14.12,
+          "sub_index": 17.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.57,
+          "concentration": 7.59,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 20.62,
-        "pm10": 26.61,
-        "no2": 3.3,
-        "so2": 4.79,
-        "o3": 104.88,
-        "co": 0.27
+        "pm25": 10.72,
+        "pm10": 14.75,
+        "no2": 4.04,
+        "so2": 5.04,
+        "o3": 89.0,
+        "co": 0.19
       },
       "weather": {
         "rh_24h_mean_pct": 64.1,
-        "wind_24h_mean_ms": 2.93,
+        "wind_24h_mean_ms": 3.19,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 800.0,
-        "ventilation_m2s": 2342.0
+        "blh_24h_mean_m": 847.0,
+        "ventilation_m2s": 2699.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -558,57 +558,57 @@
       "lat": 16.9437,
       "lon": 82.2351,
       "label": "Estimated (model)",
-      "aqi": 90,
-      "aqi_unrounded": 90.0,
+      "aqi": 62,
+      "aqi_unrounded": 62.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 90.15,
-          "sub_index": 90.0
+          "concentration": 62.96,
+          "sub_index": 62.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 50.44,
-          "sub_index": 83.1
+          "concentration": 32.37,
+          "sub_index": 52.7
         },
         {
           "pollutant": "o3",
-          "concentration": 40.67,
-          "sub_index": 40.0
+          "concentration": 33.34,
+          "sub_index": 33.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.64,
+          "concentration": 0.62,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 13.2,
-          "sub_index": 16.2
+          "concentration": 14.33,
+          "sub_index": 17.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.84,
+          "concentration": 7.9,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 42.38,
-        "pm10": 51.0,
-        "no2": 2.17,
-        "so2": 8.84,
-        "o3": 136.62,
-        "co": 0.47
+        "pm25": 19.84,
+        "pm10": 26.24,
+        "no2": 4.47,
+        "so2": 9.69,
+        "o3": 96.38,
+        "co": 0.38
       },
       "weather": {
-        "rh_24h_mean_pct": 71.2,
-        "wind_24h_mean_ms": 3.5,
+        "rh_24h_mean_pct": 71.0,
+        "wind_24h_mean_ms": 2.9,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 669.0,
-        "ventilation_m2s": 2341.0
+        "blh_24h_mean_m": 419.0,
+        "ventilation_m2s": 1213.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -636,26 +636,26 @@
       "lat": 15.8309,
       "lon": 78.0425,
       "label": "Estimated (model)",
-      "aqi": 74,
-      "aqi_unrounded": 74.0,
+      "aqi": 52,
+      "aqi_unrounded": 52.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 74.96,
-          "sub_index": 74.0
+          "concentration": 52.84,
+          "sub_index": 52.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 41.96,
-          "sub_index": 67.9
+          "concentration": 27.09,
+          "sub_index": 45.0
         },
         {
           "pollutant": "o3",
-          "concentration": 35.43,
-          "sub_index": 35.0
+          "concentration": 32.07,
+          "sub_index": 32.0
         },
         {
           "pollutant": "co",
@@ -664,29 +664,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 13.1,
+          "concentration": 13.37,
           "sub_index": 16.2
         },
         {
           "pollutant": "so2",
-          "concentration": 7.53,
+          "concentration": 7.38,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 31.8,
-        "pm10": 37.17,
-        "no2": 1.97,
-        "so2": 4.18,
-        "o3": 107.88,
-        "co": 0.28
+        "pm25": 13.25,
+        "pm10": 17.03,
+        "no2": 2.52,
+        "so2": 1.87,
+        "o3": 89.38,
+        "co": 0.3
       },
       "weather": {
-        "rh_24h_mean_pct": 56.8,
-        "wind_24h_mean_ms": 3.17,
-        "rain_24h_mm": 0.3,
-        "blh_24h_mean_m": 800.0,
-        "ventilation_m2s": 2532.0
+        "rh_24h_mean_pct": 57.5,
+        "wind_24h_mean_ms": 2.15,
+        "rain_24h_mm": 0.0,
+        "blh_24h_mean_m": 598.0,
+        "ventilation_m2s": 1287.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -714,57 +714,57 @@
       "lat": 16.1817,
       "lon": 81.1348,
       "label": "Estimated (model)",
-      "aqi": 74,
-      "aqi_unrounded": 74.0,
+      "aqi": 57,
+      "aqi_unrounded": 57.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 74.97,
-          "sub_index": 74.0
+          "concentration": 57.16,
+          "sub_index": 57.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 40.35,
-          "sub_index": 66.2
+          "concentration": 28.91,
+          "sub_index": 46.7
         },
         {
           "pollutant": "o3",
-          "concentration": 33.91,
-          "sub_index": 33.0
+          "concentration": 35.02,
+          "sub_index": 35.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.63,
+          "concentration": 0.61,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 12.66,
-          "sub_index": 15.0
+          "concentration": 13.02,
+          "sub_index": 16.2
         },
         {
           "pollutant": "so2",
-          "concentration": 7.43,
+          "concentration": 7.54,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 29.79,
-        "pm10": 37.18,
-        "no2": 1.07,
-        "so2": 2.59,
-        "o3": 99.5,
-        "co": 0.39
+        "pm25": 15.52,
+        "pm10": 20.96,
+        "no2": 1.82,
+        "so2": 4.3,
+        "o3": 105.62,
+        "co": 0.31
       },
       "weather": {
-        "rh_24h_mean_pct": 70.4,
-        "wind_24h_mean_ms": 3.31,
+        "rh_24h_mean_pct": 74.5,
+        "wind_24h_mean_ms": 2.87,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 664.0,
-        "ventilation_m2s": 2194.0
+        "blh_24h_mean_m": 476.0,
+        "ventilation_m2s": 1363.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -792,57 +792,57 @@
       "lat": 14.4494,
       "lon": 79.9874,
       "label": "Estimated (model)",
-      "aqi": 61,
-      "aqi_unrounded": 61.0,
+      "aqi": 54,
+      "aqi_unrounded": 54.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 61.87,
-          "sub_index": 61.0
+          "concentration": 54.26,
+          "sub_index": 54.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 31.61,
-          "sub_index": 51.0
+          "concentration": 26.59,
+          "sub_index": 43.3
         },
         {
           "pollutant": "o3",
-          "concentration": 31.82,
-          "sub_index": 31.0
+          "concentration": 29.27,
+          "sub_index": 29.0
         },
         {
           "pollutant": "co",
           "concentration": 0.6,
-          "sub_index": 30.0
+          "sub_index": 25.0
         },
         {
           "pollutant": "no2",
-          "concentration": 13.36,
+          "concentration": 13.37,
           "sub_index": 16.2
         },
         {
           "pollutant": "so2",
-          "concentration": 7.4,
+          "concentration": 7.41,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 18.88,
-        "pm10": 25.25,
+        "pm25": 12.62,
+        "pm10": 18.32,
         "no2": 2.51,
-        "so2": 2.18,
-        "o3": 88.0,
-        "co": 0.26
+        "so2": 2.29,
+        "o3": 74.0,
+        "co": 0.23
       },
       "weather": {
-        "rh_24h_mean_pct": 71.3,
-        "wind_24h_mean_ms": 2.29,
-        "rain_24h_mm": 0.1,
-        "blh_24h_mean_m": 572.0,
-        "ventilation_m2s": 1313.0
+        "rh_24h_mean_pct": 77.9,
+        "wind_24h_mean_ms": 1.95,
+        "rain_24h_mm": 0.2,
+        "blh_24h_mean_m": 496.0,
+        "ventilation_m2s": 969.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -870,57 +870,57 @@
       "lat": 15.5059,
       "lon": 80.0499,
       "label": "Estimated (model)",
-      "aqi": 77,
-      "aqi_unrounded": 77.0,
+      "aqi": 55,
+      "aqi_unrounded": 55.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 77.57,
-          "sub_index": 77.0
+          "concentration": 55.13,
+          "sub_index": 55.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 42.8,
-          "sub_index": 69.6
+          "concentration": 28.16,
+          "sub_index": 46.7
         },
         {
           "pollutant": "o3",
-          "concentration": 33.02,
-          "sub_index": 33.0
-        },
-        {
-          "pollutant": "co",
-          "concentration": 0.61,
+          "concentration": 30.47,
           "sub_index": 30.0
         },
         {
+          "pollutant": "co",
+          "concentration": 0.59,
+          "sub_index": 25.0
+        },
+        {
           "pollutant": "no2",
-          "concentration": 13.48,
+          "concentration": 13.77,
           "sub_index": 16.2
         },
         {
           "pollutant": "so2",
-          "concentration": 7.5,
+          "concentration": 7.46,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 32.84,
-        "pm10": 39.55,
-        "no2": 2.74,
-        "so2": 3.62,
-        "o3": 94.62,
-        "co": 0.3
+        "pm25": 14.59,
+        "pm10": 19.12,
+        "no2": 3.33,
+        "so2": 3.1,
+        "o3": 80.62,
+        "co": 0.21
       },
       "weather": {
-        "rh_24h_mean_pct": 68.2,
-        "wind_24h_mean_ms": 2.9,
+        "rh_24h_mean_pct": 73.2,
+        "wind_24h_mean_ms": 2.35,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 683.0,
-        "ventilation_m2s": 1982.0
+        "blh_24h_mean_m": 531.0,
+        "ventilation_m2s": 1248.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -948,57 +948,57 @@
       "lat": 17.0084,
       "lon": 81.7714,
       "label": "Estimated (model)",
-      "aqi": 97,
-      "aqi_unrounded": 96.6,
+      "aqi": 63,
+      "aqi_unrounded": 63.0,
       "category": "Satisfactory",
-      "dominant": "pm25",
+      "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
-          "pollutant": "pm25",
-          "concentration": 58.46,
-          "sub_index": 96.6
+          "pollutant": "pm10",
+          "concentration": 63.22,
+          "sub_index": 63.0
         },
         {
-          "pollutant": "pm10",
-          "concentration": 96.59,
-          "sub_index": 96.0
+          "pollutant": "pm25",
+          "concentration": 34.15,
+          "sub_index": 56.1
         },
         {
           "pollutant": "o3",
-          "concentration": 41.8,
-          "sub_index": 41.0
+          "concentration": 32.59,
+          "sub_index": 32.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.66,
+          "concentration": 0.62,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 14.43,
-          "sub_index": 17.5
+          "concentration": 15.04,
+          "sub_index": 18.8
         },
         {
           "pollutant": "so2",
-          "concentration": 8.48,
+          "concentration": 8.0,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 52.38,
-        "pm10": 56.87,
-        "no2": 4.66,
-        "so2": 18.64,
-        "o3": 142.88,
-        "co": 0.56
+        "pm25": 22.05,
+        "pm10": 26.48,
+        "no2": 5.89,
+        "so2": 11.35,
+        "o3": 92.25,
+        "co": 0.35
       },
       "weather": {
-        "rh_24h_mean_pct": 74.4,
-        "wind_24h_mean_ms": 2.95,
+        "rh_24h_mean_pct": 73.8,
+        "wind_24h_mean_ms": 2.38,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 657.0,
-        "ventilation_m2s": 1937.0
+        "blh_24h_mean_m": 564.0,
+        "ventilation_m2s": 1342.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1026,57 +1026,57 @@
       "lat": 18.2949,
       "lon": 83.8939,
       "label": "Estimated (model)",
-      "aqi": 125,
-      "aqi_unrounded": 124.9,
-      "category": "Moderate",
-      "dominant": "pm25",
+      "aqi": 72,
+      "aqi_unrounded": 72.0,
+      "category": "Satisfactory",
+      "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
-          "pollutant": "pm25",
-          "concentration": 68.21,
-          "sub_index": 124.9
+          "pollutant": "pm10",
+          "concentration": 72.44,
+          "sub_index": 72.0
         },
         {
-          "pollutant": "pm10",
-          "concentration": 111.29,
-          "sub_index": 107.6
+          "pollutant": "pm25",
+          "concentration": 40.69,
+          "sub_index": 66.2
         },
         {
           "pollutant": "o3",
-          "concentration": 39.37,
-          "sub_index": 39.0
+          "concentration": 32.68,
+          "sub_index": 32.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.68,
+          "concentration": 0.63,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 14.9,
+          "concentration": 14.88,
           "sub_index": 17.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.88,
+          "concentration": 7.44,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 64.54,
-        "pm10": 70.25,
-        "no2": 5.62,
-        "so2": 9.48,
-        "o3": 129.5,
-        "co": 0.66
+        "pm25": 30.22,
+        "pm10": 34.88,
+        "no2": 5.57,
+        "so2": 2.8,
+        "o3": 92.75,
+        "co": 0.42
       },
       "weather": {
-        "rh_24h_mean_pct": 78.0,
-        "wind_24h_mean_ms": 2.3,
+        "rh_24h_mean_pct": 81.6,
+        "wind_24h_mean_ms": 1.95,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 417.0,
-        "ventilation_m2s": 961.0
+        "blh_24h_mean_m": 319.0,
+        "ventilation_m2s": 621.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1104,26 +1104,26 @@
       "lat": 13.675,
       "lon": 79.3509,
       "label": "Estimated (model)",
-      "aqi": 60,
-      "aqi_unrounded": 60.0,
-      "category": "Satisfactory",
+      "aqi": 50,
+      "aqi_unrounded": 50.0,
+      "category": "Good",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 60.49,
-          "sub_index": 60.0
+          "concentration": 50.73,
+          "sub_index": 50.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 31.51,
-          "sub_index": 51.0
+          "concentration": 25.81,
+          "sub_index": 41.7
         },
         {
           "pollutant": "o3",
-          "concentration": 32.5,
-          "sub_index": 32.0
+          "concentration": 29.95,
+          "sub_index": 29.0
         },
         {
           "pollutant": "co",
@@ -1137,24 +1137,24 @@
         },
         {
           "pollutant": "so2",
-          "concentration": 7.39,
+          "concentration": 7.37,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 18.76,
-        "pm10": 23.99,
-        "no2": 5.83,
-        "so2": 2.04,
-        "o3": 91.75,
+        "pm25": 11.65,
+        "pm10": 15.11,
+        "no2": 5.82,
+        "so2": 1.7,
+        "o3": 77.75,
         "co": 0.22
       },
       "weather": {
-        "rh_24h_mean_pct": 76.0,
-        "wind_24h_mean_ms": 1.89,
-        "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 513.0,
-        "ventilation_m2s": 971.0
+        "rh_24h_mean_pct": 83.3,
+        "wind_24h_mean_ms": 1.65,
+        "rain_24h_mm": 0.5,
+        "blh_24h_mean_m": 421.0,
+        "ventilation_m2s": 694.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1182,35 +1182,35 @@
       "lat": 13.6154,
       "lon": 79.4092,
       "label": "Estimated (model)",
-      "aqi": 60,
-      "aqi_unrounded": 60.0,
+      "aqi": 53,
+      "aqi_unrounded": 53.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 60.85,
-          "sub_index": 60.0
+          "concentration": 53.95,
+          "sub_index": 53.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 31.84,
-          "sub_index": 51.0
+          "concentration": 27.67,
+          "sub_index": 45.0
         },
         {
           "pollutant": "o3",
-          "concentration": 31.0,
-          "sub_index": 30.0
+          "concentration": 29.15,
+          "sub_index": 29.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.61,
-          "sub_index": 30.0
+          "concentration": 0.6,
+          "sub_index": 25.0
         },
         {
           "pollutant": "no2",
-          "concentration": 15.63,
+          "concentration": 15.58,
           "sub_index": 18.8
         },
         {
@@ -1220,19 +1220,19 @@
         }
       ],
       "raw_concentrations": {
-        "pm25": 19.17,
-        "pm10": 24.32,
-        "no2": 7.1,
-        "so2": 2.04,
-        "o3": 83.5,
-        "co": 0.28
+        "pm25": 13.97,
+        "pm10": 18.04,
+        "no2": 6.99,
+        "so2": 2.02,
+        "o3": 73.38,
+        "co": 0.24
       },
       "weather": {
-        "rh_24h_mean_pct": 72.2,
-        "wind_24h_mean_ms": 2.01,
-        "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 582.0,
-        "ventilation_m2s": 1171.0
+        "rh_24h_mean_pct": 78.0,
+        "wind_24h_mean_ms": 1.98,
+        "rain_24h_mm": 1.3,
+        "blh_24h_mean_m": 489.0,
+        "ventilation_m2s": 966.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1260,57 +1260,57 @@
       "lat": 16.5215,
       "lon": 80.6376,
       "label": "Estimated (model)",
-      "aqi": 93,
-      "aqi_unrounded": 93.0,
+      "aqi": 62,
+      "aqi_unrounded": 62.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 93.11,
-          "sub_index": 93.0
+          "concentration": 62.5,
+          "sub_index": 62.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 54.97,
-          "sub_index": 89.9
+          "concentration": 33.59,
+          "sub_index": 54.4
         },
         {
           "pollutant": "o3",
-          "concentration": 36.59,
-          "sub_index": 36.0
+          "concentration": 32.2,
+          "sub_index": 32.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.64,
+          "concentration": 0.61,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 14.47,
+          "concentration": 14.98,
           "sub_index": 17.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.86,
+          "concentration": 7.76,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 48.03,
-        "pm10": 53.7,
-        "no2": 4.75,
-        "so2": 9.19,
-        "o3": 114.25,
-        "co": 0.45
+        "pm25": 21.35,
+        "pm10": 25.82,
+        "no2": 5.77,
+        "so2": 7.69,
+        "o3": 90.12,
+        "co": 0.32
       },
       "weather": {
-        "rh_24h_mean_pct": 66.5,
-        "wind_24h_mean_ms": 2.82,
+        "rh_24h_mean_pct": 67.2,
+        "wind_24h_mean_ms": 1.95,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 680.0,
-        "ventilation_m2s": 1920.0
+        "blh_24h_mean_m": 636.0,
+        "ventilation_m2s": 1240.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1338,26 +1338,26 @@
       "lat": 17.7224,
       "lon": 83.3082,
       "label": "Estimated (model)",
-      "aqi": 108,
-      "aqi_unrounded": 107.8,
-      "category": "Moderate",
-      "dominant": "pm25",
+      "aqi": 77,
+      "aqi_unrounded": 77.0,
+      "category": "Satisfactory",
+      "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
-          "pollutant": "pm25",
-          "concentration": 63.34,
-          "sub_index": 107.8
-        },
-        {
           "pollutant": "pm10",
-          "concentration": 104.97,
-          "sub_index": 103.0
+          "concentration": 77.31,
+          "sub_index": 77.0
         },
         {
-          "pollutant": "o3",
-          "concentration": 39.73,
-          "sub_index": 39.0
+          "pollutant": "pm25",
+          "concentration": 43.97,
+          "sub_index": 71.3
+        },
+        {
+          "pollutant": "no2",
+          "concentration": 29.36,
+          "sub_index": 36.2
         },
         {
           "pollutant": "co",
@@ -1365,30 +1365,30 @@
           "sub_index": 35.0
         },
         {
-          "pollutant": "no2",
-          "concentration": 23.19,
-          "sub_index": 28.8
+          "pollutant": "o3",
+          "concentration": 28.2,
+          "sub_index": 28.0
         },
         {
           "pollutant": "so2",
-          "concentration": 10.11,
-          "sub_index": 12.5
+          "concentration": 11.04,
+          "sub_index": 13.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 58.47,
-        "pm10": 64.49,
-        "no2": 22.4,
-        "so2": 43.48,
-        "o3": 131.5,
-        "co": 1.19
+        "pm25": 34.3,
+        "pm10": 39.31,
+        "no2": 34.92,
+        "so2": 57.65,
+        "o3": 68.12,
+        "co": 1.18
       },
       "weather": {
-        "rh_24h_mean_pct": 74.5,
-        "wind_24h_mean_ms": 2.53,
+        "rh_24h_mean_pct": 75.2,
+        "wind_24h_mean_ms": 2.31,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 477.0,
-        "ventilation_m2s": 1207.0
+        "blh_24h_mean_m": 339.0,
+        "ventilation_m2s": 782.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1416,21 +1416,21 @@
       "lat": 28.6385,
       "lon": 77.1817,
       "label": "Estimated (model)",
-      "aqi": 201,
-      "aqi_unrounded": 201.0,
-      "category": "Poor",
+      "aqi": 92,
+      "aqi_unrounded": 91.6,
+      "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 91.43,
-          "sub_index": 201.0
+          "concentration": 55.19,
+          "sub_index": 91.6
         },
         {
           "pollutant": "pm10",
-          "concentration": 139.08,
-          "sub_index": 126.2
+          "concentration": 88.22,
+          "sub_index": 88.0
         },
         {
           "pollutant": "co",
@@ -1439,34 +1439,34 @@
         },
         {
           "pollutant": "o3",
-          "concentration": 34.46,
-          "sub_index": 34.0
+          "concentration": 32.29,
+          "sub_index": 32.0
         },
         {
           "pollutant": "no2",
-          "concentration": 27.33,
-          "sub_index": 33.8
+          "concentration": 24.41,
+          "sub_index": 30.0
         },
         {
           "pollutant": "so2",
-          "concentration": 10.19,
-          "sub_index": 12.5
+          "concentration": 9.41,
+          "sub_index": 11.2
         }
       ],
       "raw_concentrations": {
-        "pm25": 93.51,
-        "pm10": 95.55,
-        "no2": 30.8,
-        "so2": 44.65,
-        "o3": 102.5,
-        "co": 0.95
+        "pm25": 48.3,
+        "pm10": 49.25,
+        "no2": 24.87,
+        "so2": 32.76,
+        "o3": 90.62,
+        "co": 0.98
       },
       "weather": {
-        "rh_24h_mean_pct": 90.3,
-        "wind_24h_mean_ms": 1.61,
-        "rain_24h_mm": 9.6,
-        "blh_24h_mean_m": 308.0,
-        "ventilation_m2s": 496.0
+        "rh_24h_mean_pct": 88.8,
+        "wind_24h_mean_ms": 1.29,
+        "rain_24h_mm": 4.3,
+        "blh_24h_mean_m": 294.0,
+        "ventilation_m2s": 380.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1494,57 +1494,57 @@
       "lat": 19.0926,
       "lon": 72.8634,
       "label": "Estimated (model)",
-      "aqi": 76,
-      "aqi_unrounded": 76.0,
+      "aqi": 72,
+      "aqi_unrounded": 72.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 76.6,
-          "sub_index": 76.0
+          "concentration": 72.59,
+          "sub_index": 72.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 44.69,
-          "sub_index": 73.0
+          "concentration": 42.08,
+          "sub_index": 69.6
         },
         {
           "pollutant": "o3",
-          "concentration": 38.07,
+          "concentration": 38.69,
           "sub_index": 38.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.65,
+          "concentration": 0.67,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 19.28,
-          "sub_index": 23.8
+          "concentration": 20.64,
+          "sub_index": 25.0
         },
         {
           "pollutant": "so2",
-          "concentration": 8.95,
+          "concentration": 8.86,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 35.21,
-        "pm10": 38.67,
-        "no2": 14.49,
-        "so2": 25.74,
-        "o3": 122.38,
-        "co": 0.5
+        "pm25": 31.94,
+        "pm10": 35.01,
+        "no2": 17.25,
+        "so2": 24.38,
+        "o3": 125.75,
+        "co": 0.61
       },
       "weather": {
         "rh_24h_mean_pct": 40.9,
-        "wind_24h_mean_ms": 3.65,
+        "wind_24h_mean_ms": 3.38,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 373.0,
-        "ventilation_m2s": 1360.0
+        "blh_24h_mean_m": 292.0,
+        "ventilation_m2s": 984.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1572,57 +1572,57 @@
       "lat": 22.5526,
       "lon": 88.3652,
       "label": "Estimated (model)",
-      "aqi": 313,
-      "aqi_unrounded": 313.3,
+      "aqi": 344,
+      "aqi_unrounded": 344.0,
       "category": "Very Poor",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 137.97,
-          "sub_index": 313.3
+          "concentration": 177.01,
+          "sub_index": 344.0
         },
         {
           "pollutant": "pm10",
-          "concentration": 202.64,
-          "sub_index": 168.1
+          "concentration": 256.22,
+          "sub_index": 206.0
         },
         {
           "pollutant": "o3",
-          "concentration": 56.23,
-          "sub_index": 56.0
+          "concentration": 57.11,
+          "sub_index": 57.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.83,
-          "sub_index": 40.0
+          "concentration": 1.06,
+          "sub_index": 50.0
         },
         {
           "pollutant": "no2",
-          "concentration": 23.92,
-          "sub_index": 28.8
+          "concentration": 26.74,
+          "sub_index": 32.5
         },
         {
           "pollutant": "so2",
-          "concentration": 9.87,
-          "sub_index": 11.2
+          "concentration": 10.82,
+          "sub_index": 12.5
         }
       ],
       "raw_concentrations": {
-        "pm25": 151.57,
-        "pm10": 153.43,
-        "no2": 23.88,
-        "so2": 39.82,
-        "o3": 222.12,
-        "co": 1.51
+        "pm25": 200.28,
+        "pm10": 202.22,
+        "no2": 29.59,
+        "so2": 54.27,
+        "o3": 227.0,
+        "co": 2.8
       },
       "weather": {
-        "rh_24h_mean_pct": 77.0,
-        "wind_24h_mean_ms": 0.79,
+        "rh_24h_mean_pct": 80.8,
+        "wind_24h_mean_ms": 0.41,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 205.0,
-        "ventilation_m2s": 162.0
+        "blh_24h_mean_m": 194.0,
+        "ventilation_m2s": 80.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1650,21 +1650,21 @@
       "lat": 13.065,
       "lon": 80.2388,
       "label": "Estimated (model)",
-      "aqi": 57,
-      "aqi_unrounded": 57.0,
+      "aqi": 54,
+      "aqi_unrounded": 54.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 57.88,
-          "sub_index": 57.0
+          "concentration": 54.17,
+          "sub_index": 54.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 28.9,
-          "sub_index": 46.7
+          "concentration": 26.47,
+          "sub_index": 43.3
         },
         {
           "pollutant": "co",
@@ -1673,34 +1673,34 @@
         },
         {
           "pollutant": "o3",
-          "concentration": 29.77,
-          "sub_index": 29.0
+          "concentration": 28.49,
+          "sub_index": 28.0
         },
         {
           "pollutant": "no2",
-          "concentration": 14.19,
+          "concentration": 14.03,
           "sub_index": 17.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.5,
+          "concentration": 7.48,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 15.5,
-        "pm10": 21.62,
-        "no2": 4.19,
-        "so2": 3.64,
-        "o3": 76.75,
-        "co": 0.27
+        "pm25": 12.48,
+        "pm10": 18.24,
+        "no2": 3.85,
+        "so2": 3.42,
+        "o3": 69.75,
+        "co": 0.28
       },
       "weather": {
-        "rh_24h_mean_pct": 59.7,
-        "wind_24h_mean_ms": 2.94,
-        "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 949.0,
-        "ventilation_m2s": 2791.0
+        "rh_24h_mean_pct": 74.5,
+        "wind_24h_mean_ms": 3.51,
+        "rain_24h_mm": 1.9,
+        "blh_24h_mean_m": 660.0,
+        "ventilation_m2s": 2314.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1728,57 +1728,57 @@
       "lat": 12.9522,
       "lon": 77.5791,
       "label": "Estimated (model)",
-      "aqi": 59,
-      "aqi_unrounded": 59.0,
+      "aqi": 55,
+      "aqi_unrounded": 55.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 59.15,
-          "sub_index": 59.0
+          "concentration": 55.42,
+          "sub_index": 55.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 31.48,
-          "sub_index": 51.0
+          "concentration": 29.26,
+          "sub_index": 48.3
         },
         {
           "pollutant": "o3",
-          "concentration": 35.07,
+          "concentration": 35.12,
           "sub_index": 35.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.62,
+          "concentration": 0.63,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 16.43,
-          "sub_index": 20.0
+          "concentration": 17.93,
+          "sub_index": 21.2
         },
         {
           "pollutant": "so2",
-          "concentration": 7.76,
+          "concentration": 7.94,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 18.72,
-        "pm10": 22.78,
-        "no2": 8.72,
-        "so2": 7.62,
-        "o3": 105.88,
-        "co": 0.34
+        "pm25": 15.95,
+        "pm10": 19.38,
+        "no2": 11.76,
+        "so2": 10.37,
+        "o3": 106.12,
+        "co": 0.42
       },
       "weather": {
-        "rh_24h_mean_pct": 62.8,
-        "wind_24h_mean_ms": 2.96,
+        "rh_24h_mean_pct": 66.3,
+        "wind_24h_mean_ms": 2.73,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 652.0,
-        "ventilation_m2s": 1931.0
+        "blh_24h_mean_m": 693.0,
+        "ventilation_m2s": 1888.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1806,26 +1806,26 @@
       "lat": 23.0344,
       "lon": 72.5653,
       "label": "Estimated (model)",
-      "aqi": 71,
-      "aqi_unrounded": 71.0,
+      "aqi": 62,
+      "aqi_unrounded": 62.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 71.69,
-          "sub_index": 71.0
+          "concentration": 62.9,
+          "sub_index": 62.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 39.25,
-          "sub_index": 64.5
+          "concentration": 35.51,
+          "sub_index": 57.8
         },
         {
           "pollutant": "o3",
-          "concentration": 35.73,
-          "sub_index": 35.0
+          "concentration": 36.91,
+          "sub_index": 36.0
         },
         {
           "pollutant": "co",
@@ -1834,29 +1834,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 19.15,
-          "sub_index": 23.8
+          "concentration": 18.17,
+          "sub_index": 22.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.8,
+          "concentration": 7.86,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 28.42,
-        "pm10": 34.19,
-        "no2": 14.22,
-        "so2": 8.28,
-        "o3": 109.5,
-        "co": 0.52
+        "pm25": 23.75,
+        "pm10": 26.18,
+        "no2": 12.25,
+        "so2": 9.22,
+        "o3": 116.0,
+        "co": 0.5
       },
       "weather": {
-        "rh_24h_mean_pct": 37.1,
-        "wind_24h_mean_ms": 2.45,
+        "rh_24h_mean_pct": 33.4,
+        "wind_24h_mean_ms": 2.5,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 430.0,
-        "ventilation_m2s": 1054.0
+        "blh_24h_mean_m": 409.0,
+        "ventilation_m2s": 1021.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1884,57 +1884,57 @@
       "lat": 18.555,
       "lon": 73.8425,
       "label": "Estimated (model)",
-      "aqi": 104,
-      "aqi_unrounded": 104.4,
-      "category": "Moderate",
+      "aqi": 92,
+      "aqi_unrounded": 91.6,
+      "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 62.68,
-          "sub_index": 104.4
+          "concentration": 55.05,
+          "sub_index": 91.6
         },
         {
           "pollutant": "pm10",
-          "concentration": 99.67,
-          "sub_index": 99.0
+          "concentration": 88.95,
+          "sub_index": 88.0
         },
         {
           "pollutant": "o3",
-          "concentration": 42.96,
+          "concentration": 42.67,
           "sub_index": 42.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.71,
-          "sub_index": 35.0
+          "concentration": 0.68,
+          "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 22.38,
-          "sub_index": 27.5
+          "concentration": 20.57,
+          "sub_index": 25.0
         },
         {
           "pollutant": "so2",
-          "concentration": 9.05,
-          "sub_index": 11.2
+          "concentration": 8.66,
+          "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 57.65,
-        "pm10": 59.67,
-        "no2": 20.78,
-        "so2": 27.36,
-        "o3": 149.25,
-        "co": 0.83
+        "pm25": 48.12,
+        "pm10": 49.91,
+        "no2": 17.1,
+        "so2": 21.27,
+        "o3": 147.62,
+        "co": 0.68
       },
       "weather": {
-        "rh_24h_mean_pct": 55.2,
-        "wind_24h_mean_ms": 1.44,
+        "rh_24h_mean_pct": 55.0,
+        "wind_24h_mean_ms": 1.07,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 571.0,
-        "ventilation_m2s": 822.0
+        "blh_24h_mean_m": 535.0,
+        "ventilation_m2s": 574.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -1962,57 +1962,57 @@
       "lat": 26.8934,
       "lon": 75.789,
       "label": "Estimated (model)",
-      "aqi": 162,
-      "aqi_unrounded": 162.4,
-      "category": "Moderate",
+      "aqi": 93,
+      "aqi_unrounded": 93.2,
+      "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 79.59,
-          "sub_index": 162.4
+          "concentration": 56.17,
+          "sub_index": 93.2
         },
         {
           "pollutant": "pm10",
-          "concentration": 123.52,
-          "sub_index": 115.6
+          "concentration": 90.87,
+          "sub_index": 90.0
         },
         {
           "pollutant": "o3",
-          "concentration": 39.32,
-          "sub_index": 39.0
+          "concentration": 38.25,
+          "sub_index": 38.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.67,
+          "concentration": 0.66,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 21.67,
-          "sub_index": 26.2
+          "concentration": 16.08,
+          "sub_index": 20.0
         },
         {
           "pollutant": "so2",
-          "concentration": 8.57,
+          "concentration": 8.28,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 78.74,
-        "pm10": 81.38,
-        "no2": 19.34,
-        "so2": 19.99,
-        "o3": 129.25,
-        "co": 0.65
+        "pm25": 49.53,
+        "pm10": 51.65,
+        "no2": 8.02,
+        "so2": 15.6,
+        "o3": 123.38,
+        "co": 0.55
       },
       "weather": {
-        "rh_24h_mean_pct": 78.7,
-        "wind_24h_mean_ms": 1.76,
-        "rain_24h_mm": 1.2,
-        "blh_24h_mean_m": 364.0,
-        "ventilation_m2s": 640.0
+        "rh_24h_mean_pct": 56.8,
+        "wind_24h_mean_ms": 2.97,
+        "rain_24h_mm": 0.0,
+        "blh_24h_mean_m": 533.0,
+        "ventilation_m2s": 1585.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2040,26 +2040,21 @@
       "lat": 26.8506,
       "lon": 80.9461,
       "label": "Estimated (model)",
-      "aqi": 252,
-      "aqi_unrounded": 252.2,
-      "category": "Poor",
+      "aqi": 101,
+      "aqi_unrounded": 101.0,
+      "category": "Moderate",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 106.2,
-          "sub_index": 252.2
+          "concentration": 61.52,
+          "sub_index": 101.0
         },
         {
           "pollutant": "pm10",
-          "concentration": 161.29,
-          "sub_index": 140.9
-        },
-        {
-          "pollutant": "o3",
-          "concentration": 35.25,
-          "sub_index": 35.0
+          "concentration": 96.88,
+          "sub_index": 96.0
         },
         {
           "pollutant": "co",
@@ -2067,30 +2062,35 @@
           "sub_index": 35.0
         },
         {
+          "pollutant": "o3",
+          "concentration": 31.36,
+          "sub_index": 31.0
+        },
+        {
           "pollutant": "no2",
-          "concentration": 18.33,
-          "sub_index": 22.5
+          "concentration": 19.55,
+          "sub_index": 23.8
         },
         {
           "pollutant": "so2",
-          "concentration": 8.72,
+          "concentration": 8.16,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 111.94,
-        "pm10": 115.78,
-        "no2": 12.57,
-        "so2": 22.29,
-        "o3": 106.88,
+        "pm25": 56.2,
+        "pm10": 57.12,
+        "no2": 15.05,
+        "so2": 13.68,
+        "o3": 85.5,
         "co": 0.81
       },
       "weather": {
-        "rh_24h_mean_pct": 85.8,
-        "wind_24h_mean_ms": 1.97,
-        "rain_24h_mm": 0.9,
-        "blh_24h_mean_m": 174.0,
-        "ventilation_m2s": 344.0
+        "rh_24h_mean_pct": 79.8,
+        "wind_24h_mean_ms": 1.0,
+        "rain_24h_mm": 1.3,
+        "blh_24h_mean_m": 132.0,
+        "ventilation_m2s": 132.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2118,57 +2118,57 @@
       "lat": 25.5982,
       "lon": 85.1258,
       "label": "Estimated (model)",
-      "aqi": 290,
-      "aqi_unrounded": 289.8,
+      "aqi": 280,
+      "aqi_unrounded": 279.5,
       "category": "Poor",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 117.2,
-          "sub_index": 289.8
+          "concentration": 114.85,
+          "sub_index": 279.5
         },
         {
           "pollutant": "pm10",
-          "concentration": 174.4,
-          "sub_index": 149.5
+          "concentration": 170.55,
+          "sub_index": 146.8
         },
         {
           "pollutant": "o3",
-          "concentration": 36.8,
-          "sub_index": 36.0
-        },
-        {
-          "pollutant": "co",
-          "concentration": 0.75,
-          "sub_index": 35.0
+          "concentration": 44.22,
+          "sub_index": 44.0
         },
         {
           "pollutant": "no2",
-          "concentration": 23.92,
-          "sub_index": 28.8
+          "concentration": 29.25,
+          "sub_index": 36.2
+        },
+        {
+          "pollutant": "co",
+          "concentration": 0.77,
+          "sub_index": 35.0
         },
         {
           "pollutant": "so2",
-          "concentration": 9.48,
+          "concentration": 9.63,
           "sub_index": 11.2
         }
       ],
       "raw_concentrations": {
-        "pm25": 125.65,
-        "pm10": 127.72,
-        "no2": 23.89,
-        "so2": 33.91,
-        "o3": 115.38,
-        "co": 1.06
+        "pm25": 122.73,
+        "pm10": 124.21,
+        "no2": 34.67,
+        "so2": 36.08,
+        "o3": 156.12,
+        "co": 1.17
       },
       "weather": {
-        "rh_24h_mean_pct": 84.1,
-        "wind_24h_mean_ms": 1.17,
-        "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 107.0,
-        "ventilation_m2s": 126.0
+        "rh_24h_mean_pct": 84.8,
+        "wind_24h_mean_ms": 0.87,
+        "rain_24h_mm": 1.7,
+        "blh_24h_mean_m": 108.0,
+        "ventilation_m2s": 94.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2196,57 +2196,57 @@
       "lat": 23.2363,
       "lon": 77.4025,
       "label": "Estimated (model)",
-      "aqi": 88,
-      "aqi_unrounded": 88.2,
+      "aqi": 90,
+      "aqi_unrounded": 89.9,
       "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 53.89,
-          "sub_index": 88.2
+          "concentration": 54.15,
+          "sub_index": 89.9
         },
         {
           "pollutant": "pm10",
-          "concentration": 87.51,
+          "concentration": 87.27,
           "sub_index": 87.0
         },
         {
           "pollutant": "o3",
-          "concentration": 39.39,
-          "sub_index": 39.0
+          "concentration": 40.05,
+          "sub_index": 40.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.72,
-          "sub_index": 35.0
+          "concentration": 0.66,
+          "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 15.04,
+          "concentration": 15.69,
           "sub_index": 18.8
         },
         {
           "pollutant": "so2",
-          "concentration": 8.6,
+          "concentration": 8.53,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 46.68,
-        "pm10": 48.6,
-        "no2": 5.9,
-        "so2": 20.41,
-        "o3": 129.62,
-        "co": 0.91
+        "pm25": 47.01,
+        "pm10": 48.38,
+        "no2": 7.21,
+        "so2": 19.32,
+        "o3": 133.25,
+        "co": 0.56
       },
       "weather": {
-        "rh_24h_mean_pct": 58.3,
-        "wind_24h_mean_ms": 1.98,
-        "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 400.0,
-        "ventilation_m2s": 793.0
+        "rh_24h_mean_pct": 70.3,
+        "wind_24h_mean_ms": 1.76,
+        "rain_24h_mm": 1.5,
+        "blh_24h_mean_m": 445.0,
+        "ventilation_m2s": 782.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2275,56 +2275,56 @@
       "lon": 76.7591,
       "label": "Estimated (model)",
       "aqi": 80,
-      "aqi_unrounded": 80.0,
+      "aqi_unrounded": 79.7,
       "category": "Satisfactory",
-      "dominant": "pm10",
+      "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
-          "pollutant": "pm10",
-          "concentration": 80.42,
-          "sub_index": 80.0
-        },
-        {
           "pollutant": "pm25",
-          "concentration": 48.28,
+          "concentration": 48.51,
           "sub_index": 79.7
         },
         {
+          "pollutant": "pm10",
+          "concentration": 79.13,
+          "sub_index": 79.0
+        },
+        {
           "pollutant": "o3",
-          "concentration": 34.23,
-          "sub_index": 34.0
+          "concentration": 31.75,
+          "sub_index": 31.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.64,
+          "concentration": 0.67,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 17.49,
-          "sub_index": 21.2
+          "concentration": 21.49,
+          "sub_index": 26.2
         },
         {
           "pollutant": "so2",
-          "concentration": 8.45,
+          "concentration": 8.14,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 39.68,
-        "pm10": 42.14,
-        "no2": 10.87,
-        "so2": 18.1,
-        "o3": 101.25,
-        "co": 0.44
+        "pm25": 39.97,
+        "pm10": 40.96,
+        "no2": 18.97,
+        "so2": 13.49,
+        "o3": 87.62,
+        "co": 0.65
       },
       "weather": {
-        "rh_24h_mean_pct": 87.2,
-        "wind_24h_mean_ms": 3.77,
-        "rain_24h_mm": 14.9,
-        "blh_24h_mean_m": 393.0,
-        "ventilation_m2s": 1483.0
+        "rh_24h_mean_pct": 87.5,
+        "wind_24h_mean_ms": 2.2,
+        "rain_24h_mm": 21.6,
+        "blh_24h_mean_m": 347.0,
+        "ventilation_m2s": 765.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2352,57 +2352,57 @@
       "lat": 26.1594,
       "lon": 91.7048,
       "label": "Estimated (model)",
-      "aqi": 88,
-      "aqi_unrounded": 88.2,
+      "aqi": 83,
+      "aqi_unrounded": 83.1,
       "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 53.29,
-          "sub_index": 88.2
+          "concentration": 50.11,
+          "sub_index": 83.1
         },
         {
           "pollutant": "pm10",
-          "concentration": 85.94,
-          "sub_index": 85.0
+          "concentration": 81.48,
+          "sub_index": 81.0
         },
         {
           "pollutant": "o3",
-          "concentration": 36.59,
-          "sub_index": 36.0
+          "concentration": 38.94,
+          "sub_index": 38.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.71,
+          "concentration": 0.72,
           "sub_index": 35.0
         },
         {
           "pollutant": "no2",
-          "concentration": 20.08,
-          "sub_index": 25.0
+          "concentration": 17.61,
+          "sub_index": 21.2
         },
         {
           "pollutant": "so2",
-          "concentration": 7.71,
+          "concentration": 7.7,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 45.93,
-        "pm10": 47.17,
-        "no2": 16.12,
-        "so2": 6.8,
-        "o3": 114.25,
-        "co": 0.82
+        "pm25": 41.97,
+        "pm10": 43.11,
+        "no2": 11.1,
+        "so2": 6.73,
+        "o3": 127.12,
+        "co": 0.9
       },
       "weather": {
-        "rh_24h_mean_pct": 80.5,
-        "wind_24h_mean_ms": 0.78,
+        "rh_24h_mean_pct": 81.5,
+        "wind_24h_mean_ms": 0.76,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 188.0,
-        "ventilation_m2s": 146.0
+        "blh_24h_mean_m": 141.0,
+        "ventilation_m2s": 107.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2430,57 +2430,57 @@
       "lat": 9.9694,
       "lon": 76.3212,
       "label": "Estimated (model)",
-      "aqi": 74,
-      "aqi_unrounded": 74.0,
+      "aqi": 80,
+      "aqi_unrounded": 80.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 74.47,
-          "sub_index": 74.0
+          "concentration": 80.74,
+          "sub_index": 80.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 44.38,
-          "sub_index": 73.0
+          "concentration": 48.43,
+          "sub_index": 79.7
         },
         {
           "pollutant": "o3",
-          "concentration": 46.51,
-          "sub_index": 46.0
+          "concentration": 49.38,
+          "sub_index": 49.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.63,
+          "concentration": 0.64,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 18.53,
-          "sub_index": 22.5
+          "concentration": 20.49,
+          "sub_index": 25.0
         },
         {
           "pollutant": "so2",
-          "concentration": 7.85,
+          "concentration": 7.92,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 34.81,
-        "pm10": 36.72,
-        "no2": 12.97,
-        "so2": 8.94,
-        "o3": 168.75,
-        "co": 0.43
+        "pm25": 39.87,
+        "pm10": 42.43,
+        "no2": 16.93,
+        "so2": 10.04,
+        "o3": 184.5,
+        "co": 0.46
       },
       "weather": {
-        "rh_24h_mean_pct": 73.5,
-        "wind_24h_mean_ms": 2.32,
-        "rain_24h_mm": 0.3,
-        "blh_24h_mean_m": 446.0,
-        "ventilation_m2s": 1034.0
+        "rh_24h_mean_pct": 71.0,
+        "wind_24h_mean_ms": 1.98,
+        "rain_24h_mm": 0.0,
+        "blh_24h_mean_m": 392.0,
+        "ventilation_m2s": 775.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2502,57 +2502,57 @@
       "lat": 20.2937,
       "lon": 85.8265,
       "label": "Estimated (model)",
-      "aqi": 242,
-      "aqi_unrounded": 242.0,
-      "category": "Poor",
+      "aqi": 149,
+      "aqi_unrounded": 148.8,
+      "category": "Moderate",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 103.24,
-          "sub_index": 242.0
+          "concentration": 75.79,
+          "sub_index": 148.8
         },
         {
           "pollutant": "pm10",
-          "concentration": 157.52,
-          "sub_index": 138.2
+          "concentration": 118.25,
+          "sub_index": 112.3
         },
         {
           "pollutant": "o3",
-          "concentration": 45.38,
-          "sub_index": 45.0
+          "concentration": 40.71,
+          "sub_index": 40.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.71,
-          "sub_index": 35.0
+          "concentration": 0.68,
+          "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 18.83,
-          "sub_index": 22.5
+          "concentration": 17.82,
+          "sub_index": 21.2
         },
         {
           "pollutant": "so2",
-          "concentration": 8.43,
-          "sub_index": 10.0
+          "concentration": 7.93,
+          "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 108.25,
-        "pm10": 112.35,
-        "no2": 13.58,
-        "so2": 17.86,
-        "o3": 162.5,
-        "co": 0.87
+        "pm25": 74.0,
+        "pm10": 76.59,
+        "no2": 11.53,
+        "so2": 10.21,
+        "o3": 136.88,
+        "co": 0.67
       },
       "weather": {
-        "rh_24h_mean_pct": 82.0,
-        "wind_24h_mean_ms": 1.04,
+        "rh_24h_mean_pct": 81.3,
+        "wind_24h_mean_ms": 0.94,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 269.0,
-        "ventilation_m2s": 279.0
+        "blh_24h_mean_m": 241.0,
+        "ventilation_m2s": 226.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2580,57 +2580,57 @@
       "lat": 22.6597,
       "lon": 75.7907,
       "label": "Estimated (model)",
-      "aqi": 101,
-      "aqi_unrounded": 101.0,
-      "category": "Moderate",
+      "aqi": 100,
+      "aqi_unrounded": 100.0,
+      "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 61.09,
-          "sub_index": 101.0
+          "concentration": 60.41,
+          "sub_index": 100.0
         },
         {
           "pollutant": "pm10",
-          "concentration": 97.9,
-          "sub_index": 97.0
+          "concentration": 96.53,
+          "sub_index": 96.0
         },
         {
           "pollutant": "o3",
-          "concentration": 40.98,
-          "sub_index": 40.0
+          "concentration": 41.19,
+          "sub_index": 41.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.69,
+          "concentration": 0.68,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 17.57,
+          "concentration": 17.62,
           "sub_index": 21.2
         },
         {
           "pollutant": "so2",
-          "concentration": 8.06,
+          "concentration": 8.09,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 55.67,
-        "pm10": 58.06,
-        "no2": 11.03,
-        "so2": 12.14,
-        "o3": 138.38,
-        "co": 0.74
+        "pm25": 54.81,
+        "pm10": 56.81,
+        "no2": 11.14,
+        "so2": 12.72,
+        "o3": 139.5,
+        "co": 0.68
       },
       "weather": {
-        "rh_24h_mean_pct": 63.5,
-        "wind_24h_mean_ms": 1.59,
-        "rain_24h_mm": 0.2,
-        "blh_24h_mean_m": 452.0,
-        "ventilation_m2s": 716.0
+        "rh_24h_mean_pct": 71.4,
+        "wind_24h_mean_ms": 1.16,
+        "rain_24h_mm": 0.1,
+        "blh_24h_mean_m": 370.0,
+        "ventilation_m2s": 430.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2658,57 +2658,57 @@
       "lat": 21.1407,
       "lon": 79.0645,
       "label": "Estimated (model)",
-      "aqi": 104,
-      "aqi_unrounded": 104.4,
+      "aqi": 145,
+      "aqi_unrounded": 145.4,
       "category": "Moderate",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 62.79,
-          "sub_index": 104.4
+          "concentration": 74.13,
+          "sub_index": 145.4
         },
         {
           "pollutant": "pm10",
-          "concentration": 99.44,
-          "sub_index": 99.0
+          "concentration": 115.69,
+          "sub_index": 110.3
         },
         {
           "pollutant": "o3",
-          "concentration": 35.3,
-          "sub_index": 35.0
+          "concentration": 41.1,
+          "sub_index": 41.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.67,
+          "concentration": 0.66,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 21.68,
+          "concentration": 21.57,
           "sub_index": 26.2
         },
         {
           "pollutant": "so2",
-          "concentration": 9.67,
+          "concentration": 9.93,
           "sub_index": 11.2
         }
       ],
       "raw_concentrations": {
-        "pm25": 57.78,
-        "pm10": 59.46,
-        "no2": 19.35,
-        "so2": 36.73,
-        "o3": 107.12,
-        "co": 0.62
+        "pm25": 71.93,
+        "pm10": 74.26,
+        "no2": 19.14,
+        "so2": 40.66,
+        "o3": 139.0,
+        "co": 0.55
       },
       "weather": {
-        "rh_24h_mean_pct": 59.1,
-        "wind_24h_mean_ms": 1.46,
+        "rh_24h_mean_pct": 60.2,
+        "wind_24h_mean_ms": 1.41,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 378.0,
-        "ventilation_m2s": 552.0
+        "blh_24h_mean_m": 464.0,
+        "ventilation_m2s": 653.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2736,57 +2736,57 @@
       "lat": 25.3096,
       "lon": 82.9744,
       "label": "Estimated (model)",
-      "aqi": 245,
-      "aqi_unrounded": 245.4,
+      "aqi": 211,
+      "aqi_unrounded": 211.2,
       "category": "Poor",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 104.2,
-          "sub_index": 245.4
+          "concentration": 94.78,
+          "sub_index": 211.2
         },
         {
           "pollutant": "pm10",
-          "concentration": 157.67,
-          "sub_index": 138.2
+          "concentration": 143.66,
+          "sub_index": 128.9
         },
         {
           "pollutant": "o3",
-          "concentration": 35.34,
-          "sub_index": 35.0
+          "concentration": 41.3,
+          "sub_index": 41.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.75,
-          "sub_index": 35.0
+          "concentration": 0.88,
+          "sub_index": 40.0
         },
         {
           "pollutant": "no2",
-          "concentration": 18.35,
-          "sub_index": 22.5
+          "concentration": 20.21,
+          "sub_index": 25.0
         },
         {
           "pollutant": "so2",
-          "concentration": 8.74,
+          "concentration": 8.84,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 109.45,
-        "pm10": 112.48,
-        "no2": 12.6,
-        "so2": 22.63,
-        "o3": 107.38,
-        "co": 1.07
+        "pm25": 97.69,
+        "pm10": 99.73,
+        "no2": 16.38,
+        "so2": 24.05,
+        "o3": 140.12,
+        "co": 1.79
       },
       "weather": {
-        "rh_24h_mean_pct": 85.0,
-        "wind_24h_mean_ms": 1.73,
-        "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 160.0,
-        "ventilation_m2s": 277.0
+        "rh_24h_mean_pct": 83.2,
+        "wind_24h_mean_ms": 1.02,
+        "rain_24h_mm": 1.8,
+        "blh_24h_mean_m": 137.0,
+        "ventilation_m2s": 139.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2814,57 +2814,57 @@
       "lat": 31.62,
       "lon": 74.8765,
       "label": "Estimated (model)",
-      "aqi": 283,
-      "aqi_unrounded": 282.9,
+      "aqi": 204,
+      "aqi_unrounded": 204.4,
       "category": "Poor",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 115.6,
-          "sub_index": 282.9
+          "concentration": 92.54,
+          "sub_index": 204.4
         },
         {
           "pollutant": "pm10",
-          "concentration": 173.6,
-          "sub_index": 148.8
-        },
-        {
-          "pollutant": "no2",
-          "concentration": 28.31,
-          "sub_index": 35.0
+          "concentration": 140.79,
+          "sub_index": 126.9
         },
         {
           "pollutant": "co",
-          "concentration": 0.77,
-          "sub_index": 35.0
+          "concentration": 0.83,
+          "sub_index": 40.0
         },
         {
           "pollutant": "o3",
-          "concentration": 32.04,
-          "sub_index": 32.0
+          "concentration": 35.41,
+          "sub_index": 35.0
+        },
+        {
+          "pollutant": "no2",
+          "concentration": 21.28,
+          "sub_index": 26.2
         },
         {
           "pollutant": "so2",
-          "concentration": 8.48,
+          "concentration": 8.41,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 123.67,
-        "pm10": 126.99,
-        "no2": 32.78,
-        "so2": 18.59,
-        "o3": 89.25,
-        "co": 1.17
+        "pm25": 94.9,
+        "pm10": 97.11,
+        "no2": 18.54,
+        "so2": 17.6,
+        "o3": 107.75,
+        "co": 1.52
       },
       "weather": {
-        "rh_24h_mean_pct": 88.2,
-        "wind_24h_mean_ms": 1.23,
+        "rh_24h_mean_pct": 78.7,
+        "wind_24h_mean_ms": 1.72,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 179.0,
-        "ventilation_m2s": 220.0
+        "blh_24h_mean_m": 220.0,
+        "ventilation_m2s": 379.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2892,57 +2892,57 @@
       "lat": 26.4801,
       "lon": 80.2837,
       "label": "Estimated (model)",
-      "aqi": 200,
-      "aqi_unrounded": 200.0,
-      "category": "Moderate",
+      "aqi": 100,
+      "aqi_unrounded": 100.0,
+      "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 90.79,
-          "sub_index": 200.0
+          "concentration": 60.42,
+          "sub_index": 100.0
         },
         {
           "pollutant": "pm10",
-          "concentration": 140.35,
-          "sub_index": 126.9
-        },
-        {
-          "pollutant": "o3",
-          "concentration": 35.14,
-          "sub_index": 35.0
+          "concentration": 95.68,
+          "sub_index": 95.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.69,
-          "sub_index": 30.0
+          "concentration": 0.7,
+          "sub_index": 35.0
+        },
+        {
+          "pollutant": "o3",
+          "concentration": 32.89,
+          "sub_index": 32.0
         },
         {
           "pollutant": "no2",
-          "concentration": 16.89,
-          "sub_index": 20.0
+          "concentration": 18.55,
+          "sub_index": 22.5
         },
         {
           "pollutant": "so2",
-          "concentration": 8.51,
+          "concentration": 8.09,
           "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 92.71,
-        "pm10": 96.71,
-        "no2": 9.64,
-        "so2": 19.0,
-        "o3": 106.25,
-        "co": 0.75
+        "pm25": 54.83,
+        "pm10": 56.03,
+        "no2": 13.02,
+        "so2": 12.73,
+        "o3": 93.88,
+        "co": 0.8
       },
       "weather": {
-        "rh_24h_mean_pct": 80.9,
-        "wind_24h_mean_ms": 2.22,
-        "rain_24h_mm": 0.3,
-        "blh_24h_mean_m": 231.0,
-        "ventilation_m2s": 513.0
+        "rh_24h_mean_pct": 78.3,
+        "wind_24h_mean_ms": 1.38,
+        "rain_24h_mm": 2.7,
+        "blh_24h_mean_m": 236.0,
+        "ventilation_m2s": 326.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -2970,31 +2970,31 @@
       "lat": 21.17,
       "lon": 72.7954,
       "label": "Estimated (model)",
-      "aqi": 77,
-      "aqi_unrounded": 77.0,
+      "aqi": 74,
+      "aqi_unrounded": 74.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 77.09,
-          "sub_index": 77.0
+          "concentration": 74.65,
+          "sub_index": 74.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 45.38,
-          "sub_index": 74.7
-        },
-        {
-          "pollutant": "o3",
-          "concentration": 35.39,
-          "sub_index": 35.0
+          "concentration": 43.97,
+          "sub_index": 71.3
         },
         {
           "pollutant": "no2",
-          "concentration": 26.97,
-          "sub_index": 32.5
+          "concentration": 28.3,
+          "sub_index": 35.0
+        },
+        {
+          "pollutant": "o3",
+          "concentration": 34.27,
+          "sub_index": 34.0
         },
         {
           "pollutant": "co",
@@ -3003,24 +3003,24 @@
         },
         {
           "pollutant": "so2",
-          "concentration": 11.1,
+          "concentration": 11.62,
           "sub_index": 13.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 36.06,
-        "pm10": 39.11,
-        "no2": 30.07,
-        "so2": 58.61,
-        "o3": 107.62,
-        "co": 0.39
+        "pm25": 34.3,
+        "pm10": 36.88,
+        "no2": 32.77,
+        "so2": 66.53,
+        "o3": 101.5,
+        "co": 0.43
       },
       "weather": {
-        "rh_24h_mean_pct": 39.1,
-        "wind_24h_mean_ms": 2.81,
+        "rh_24h_mean_pct": 36.5,
+        "wind_24h_mean_ms": 3.23,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 390.0,
-        "ventilation_m2s": 1097.0
+        "blh_24h_mean_m": 334.0,
+        "ventilation_m2s": 1078.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3048,57 +3048,57 @@
       "lat": 10.9877,
       "lon": 77.0069,
       "label": "Estimated (model)",
-      "aqi": 62,
-      "aqi_unrounded": 62.0,
+      "aqi": 59,
+      "aqi_unrounded": 59.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 62.09,
-          "sub_index": 62.0
+          "concentration": 59.55,
+          "sub_index": 59.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 33.07,
-          "sub_index": 54.4
+          "concentration": 31.27,
+          "sub_index": 51.0
         },
         {
           "pollutant": "o3",
-          "concentration": 39.57,
-          "sub_index": 39.0
+          "concentration": 37.94,
+          "sub_index": 37.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.62,
+          "concentration": 0.63,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 15.73,
+          "concentration": 15.99,
           "sub_index": 18.8
         },
         {
           "pollutant": "so2",
-          "concentration": 7.98,
-          "sub_index": 8.8
+          "concentration": 8.03,
+          "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 20.7,
-        "pm10": 25.45,
-        "no2": 7.3,
-        "so2": 10.96,
-        "o3": 130.62,
-        "co": 0.33
+        "pm25": 18.47,
+        "pm10": 23.13,
+        "no2": 7.82,
+        "so2": 11.69,
+        "o3": 121.62,
+        "co": 0.4
       },
       "weather": {
-        "rh_24h_mean_pct": 66.9,
-        "wind_24h_mean_ms": 3.15,
+        "rh_24h_mean_pct": 64.4,
+        "wind_24h_mean_ms": 2.65,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 698.0,
-        "ventilation_m2s": 2198.0
+        "blh_24h_mean_m": 611.0,
+        "ventilation_m2s": 1617.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3120,57 +3120,57 @@
       "lat": 8.5393,
       "lon": 76.9151,
       "label": "Estimated (model)",
-      "aqi": 69,
-      "aqi_unrounded": 69.0,
+      "aqi": 65,
+      "aqi_unrounded": 65.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 69.53,
-          "sub_index": 69.0
+          "concentration": 65.24,
+          "sub_index": 65.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 37.57,
-          "sub_index": 61.1
+          "concentration": 33.92,
+          "sub_index": 54.4
         },
         {
           "pollutant": "o3",
-          "concentration": 43.83,
-          "sub_index": 43.0
+          "concentration": 41.6,
+          "sub_index": 41.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.65,
+          "concentration": 0.63,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 14.02,
+          "concentration": 14.25,
           "sub_index": 17.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.73,
+          "concentration": 7.67,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 26.32,
-        "pm10": 32.23,
-        "no2": 3.84,
-        "so2": 7.12,
-        "o3": 154.0,
-        "co": 0.5
+        "pm25": 21.76,
+        "pm10": 28.32,
+        "no2": 4.3,
+        "so2": 6.19,
+        "o3": 141.75,
+        "co": 0.4
       },
       "weather": {
-        "rh_24h_mean_pct": 83.0,
-        "wind_24h_mean_ms": 1.28,
-        "rain_24h_mm": 0.2,
-        "blh_24h_mean_m": 271.0,
-        "ventilation_m2s": 348.0
+        "rh_24h_mean_pct": 79.2,
+        "wind_24h_mean_ms": 1.79,
+        "rain_24h_mm": 0.1,
+        "blh_24h_mean_m": 268.0,
+        "ventilation_m2s": 480.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3198,31 +3198,26 @@
       "lat": 21.272,
       "lon": 81.6448,
       "label": "Estimated (model)",
-      "aqi": 166,
-      "aqi_unrounded": 165.9,
+      "aqi": 152,
+      "aqi_unrounded": 152.2,
       "category": "Moderate",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 80.0,
-          "sub_index": 165.9
+          "concentration": 76.59,
+          "sub_index": 152.2
         },
         {
           "pollutant": "pm10",
-          "concentration": 123.26,
-          "sub_index": 115.6
+          "concentration": 118.72,
+          "sub_index": 112.3
         },
         {
           "pollutant": "o3",
-          "concentration": 33.14,
-          "sub_index": 33.0
-        },
-        {
-          "pollutant": "no2",
-          "concentration": 25.73,
-          "sub_index": 31.2
+          "concentration": 37.62,
+          "sub_index": 37.0
         },
         {
           "pollutant": "co",
@@ -3230,25 +3225,30 @@
           "sub_index": 30.0
         },
         {
+          "pollutant": "no2",
+          "concentration": 23.04,
+          "sub_index": 28.8
+        },
+        {
           "pollutant": "so2",
-          "concentration": 10.96,
+          "concentration": 10.27,
           "sub_index": 12.5
         }
       ],
       "raw_concentrations": {
-        "pm25": 79.26,
-        "pm10": 81.15,
-        "no2": 27.55,
-        "so2": 56.43,
-        "o3": 95.25,
+        "pm25": 75.0,
+        "pm10": 77.02,
+        "no2": 22.1,
+        "so2": 45.82,
+        "o3": 119.88,
         "co": 0.68
       },
       "weather": {
-        "rh_24h_mean_pct": 73.2,
-        "wind_24h_mean_ms": 1.38,
-        "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 200.0,
-        "ventilation_m2s": 277.0
+        "rh_24h_mean_pct": 75.0,
+        "wind_24h_mean_ms": 1.7,
+        "rain_24h_mm": 1.0,
+        "blh_24h_mean_m": 286.0,
+        "ventilation_m2s": 485.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3276,57 +3276,57 @@
       "lat": 30.2694,
       "lon": 78.0442,
       "label": "Estimated (model)",
-      "aqi": 74,
-      "aqi_unrounded": 74.0,
+      "aqi": 59,
+      "aqi_unrounded": 59.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 74.35,
-          "sub_index": 74.0
+          "concentration": 59.66,
+          "sub_index": 59.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 43.23,
-          "sub_index": 71.3
+          "concentration": 34.56,
+          "sub_index": 56.1
         },
         {
           "pollutant": "o3",
-          "concentration": 35.37,
-          "sub_index": 35.0
+          "concentration": 32.66,
+          "sub_index": 32.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.62,
+          "concentration": 0.67,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 20.4,
+          "concentration": 20.5,
           "sub_index": 25.0
         },
         {
           "pollutant": "so2",
-          "concentration": 8.26,
-          "sub_index": 10.0
+          "concentration": 7.89,
+          "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 33.39,
-        "pm10": 36.62,
-        "no2": 16.76,
-        "so2": 15.26,
-        "o3": 107.5,
-        "co": 0.37
+        "pm25": 22.57,
+        "pm10": 23.23,
+        "no2": 16.96,
+        "so2": 9.54,
+        "o3": 92.62,
+        "co": 0.61
       },
       "weather": {
-        "rh_24h_mean_pct": 64.0,
-        "wind_24h_mean_ms": 0.87,
-        "rain_24h_mm": 4.8,
-        "blh_24h_mean_m": 116.0,
-        "ventilation_m2s": 101.0
+        "rh_24h_mean_pct": 78.7,
+        "wind_24h_mean_ms": 0.74,
+        "rain_24h_mm": 4.3,
+        "blh_24h_mean_m": 100.0,
+        "ventilation_m2s": 74.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3354,57 +3354,57 @@
       "lat": 34.0662,
       "lon": 74.8198,
       "label": "Estimated (model)",
-      "aqi": 65,
-      "aqi_unrounded": 65.0,
+      "aqi": 81,
+      "aqi_unrounded": 81.4,
       "category": "Satisfactory",
-      "dominant": "pm10",
+      "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
-          "pollutant": "pm10",
-          "concentration": 65.68,
-          "sub_index": 65.0
-        },
-        {
           "pollutant": "pm25",
-          "concentration": 38.95,
-          "sub_index": 62.8
+          "concentration": 49.33,
+          "sub_index": 81.4
         },
         {
-          "pollutant": "co",
-          "concentration": 0.85,
-          "sub_index": 40.0
+          "pollutant": "pm10",
+          "concentration": 80.82,
+          "sub_index": 80.0
         },
         {
           "pollutant": "o3",
-          "concentration": 36.66,
-          "sub_index": 36.0
+          "concentration": 40.71,
+          "sub_index": 40.0
+        },
+        {
+          "pollutant": "co",
+          "concentration": 0.77,
+          "sub_index": 35.0
         },
         {
           "pollutant": "no2",
-          "concentration": 22.73,
-          "sub_index": 27.5
+          "concentration": 24.95,
+          "sub_index": 30.0
         },
         {
           "pollutant": "so2",
-          "concentration": 7.85,
+          "concentration": 7.86,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 28.04,
-        "pm10": 28.72,
-        "no2": 21.47,
-        "so2": 8.99,
-        "o3": 114.62,
-        "co": 1.6
+        "pm25": 40.99,
+        "pm10": 42.51,
+        "no2": 25.97,
+        "so2": 9.12,
+        "o3": 136.88,
+        "co": 1.19
       },
       "weather": {
-        "rh_24h_mean_pct": 88.8,
-        "wind_24h_mean_ms": 1.01,
-        "rain_24h_mm": 14.1,
-        "blh_24h_mean_m": 66.0,
-        "ventilation_m2s": 66.0
+        "rh_24h_mean_pct": 78.6,
+        "wind_24h_mean_ms": 0.43,
+        "rain_24h_mm": 0.1,
+        "blh_24h_mean_m": 53.0,
+        "ventilation_m2s": 23.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3432,57 +3432,57 @@
       "lat": 23.8402,
       "lon": 91.2807,
       "label": "Estimated (model)",
-      "aqi": 221,
-      "aqi_unrounded": 221.5,
+      "aqi": 259,
+      "aqi_unrounded": 259.0,
       "category": "Poor",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 97.55,
-          "sub_index": 221.5
+          "concentration": 108.77,
+          "sub_index": 259.0
         },
         {
           "pollutant": "pm10",
-          "concentration": 146.45,
-          "sub_index": 130.9
+          "concentration": 161.6,
+          "sub_index": 140.9
         },
         {
           "pollutant": "o3",
-          "concentration": 45.26,
-          "sub_index": 45.0
+          "concentration": 40.62,
+          "sub_index": 40.0
         },
         {
           "pollutant": "no2",
-          "concentration": 27.05,
-          "sub_index": 33.8
+          "concentration": 30.62,
+          "sub_index": 37.5
         },
         {
           "pollutant": "co",
-          "concentration": 0.69,
+          "concentration": 0.68,
           "sub_index": 30.0
         },
         {
           "pollutant": "so2",
-          "concentration": 7.82,
-          "sub_index": 8.8
+          "concentration": 8.53,
+          "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 101.15,
-        "pm10": 102.27,
-        "no2": 30.22,
-        "so2": 8.59,
-        "o3": 161.88,
-        "co": 0.76
+        "pm25": 115.15,
+        "pm10": 116.06,
+        "no2": 37.47,
+        "so2": 19.4,
+        "o3": 136.38,
+        "co": 0.7
       },
       "weather": {
-        "rh_24h_mean_pct": 79.9,
-        "wind_24h_mean_ms": 0.95,
+        "rh_24h_mean_pct": 81.3,
+        "wind_24h_mean_ms": 1.02,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 216.0,
-        "ventilation_m2s": 204.0
+        "blh_24h_mean_m": 222.0,
+        "ventilation_m2s": 227.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3510,57 +3510,57 @@
       "lat": 24.7865,
       "lon": 93.9355,
       "label": "Estimated (model)",
-      "aqi": 77,
-      "aqi_unrounded": 77.0,
+      "aqi": 85,
+      "aqi_unrounded": 84.8,
       "category": "Satisfactory",
-      "dominant": "pm10",
+      "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
-          "pollutant": "pm10",
-          "concentration": 77.27,
-          "sub_index": 77.0
-        },
-        {
           "pollutant": "pm25",
-          "concentration": 46.61,
-          "sub_index": 76.3
+          "concentration": 51.83,
+          "sub_index": 84.8
         },
         {
-          "pollutant": "co",
-          "concentration": 0.71,
-          "sub_index": 35.0
+          "pollutant": "pm10",
+          "concentration": 84.58,
+          "sub_index": 84.0
         },
         {
           "pollutant": "o3",
-          "concentration": 33.82,
-          "sub_index": 33.0
+          "concentration": 35.68,
+          "sub_index": 35.0
+        },
+        {
+          "pollutant": "co",
+          "concentration": 0.76,
+          "sub_index": 35.0
         },
         {
           "pollutant": "no2",
-          "concentration": 22.47,
-          "sub_index": 27.5
+          "concentration": 24.09,
+          "sub_index": 30.0
         },
         {
           "pollutant": "so2",
-          "concentration": 7.66,
+          "concentration": 7.72,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 37.6,
-        "pm10": 39.27,
-        "no2": 20.94,
-        "so2": 6.12,
-        "o3": 99.0,
-        "co": 0.88
+        "pm25": 44.11,
+        "pm10": 45.93,
+        "no2": 24.23,
+        "so2": 7.05,
+        "o3": 109.25,
+        "co": 1.15
       },
       "weather": {
-        "rh_24h_mean_pct": 75.7,
-        "wind_24h_mean_ms": 0.49,
+        "rh_24h_mean_pct": 75.5,
+        "wind_24h_mean_ms": 0.63,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 102.0,
-        "ventilation_m2s": 51.0
+        "blh_24h_mean_m": 97.0,
+        "ventilation_m2s": 61.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3582,26 +3582,26 @@
       "lat": 25.5694,
       "lon": 91.8964,
       "label": "Estimated (model)",
-      "aqi": 57,
-      "aqi_unrounded": 57.0,
+      "aqi": 65,
+      "aqi_unrounded": 65.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 57.71,
-          "sub_index": 57.0
+          "concentration": 65.32,
+          "sub_index": 65.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 33.1,
-          "sub_index": 54.4
+          "concentration": 38.66,
+          "sub_index": 62.8
         },
         {
           "pollutant": "o3",
-          "concentration": 38.64,
-          "sub_index": 38.0
+          "concentration": 40.17,
+          "sub_index": 40.0
         },
         {
           "pollutant": "co",
@@ -3610,29 +3610,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 16.75,
+          "concentration": 16.9,
           "sub_index": 20.0
         },
         {
           "pollutant": "so2",
-          "concentration": 7.61,
+          "concentration": 7.66,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 20.75,
-        "pm10": 21.46,
-        "no2": 9.36,
-        "so2": 5.38,
-        "o3": 125.5,
-        "co": 0.6
+        "pm25": 27.68,
+        "pm10": 28.39,
+        "no2": 9.68,
+        "so2": 6.16,
+        "o3": 133.88,
+        "co": 0.64
       },
       "weather": {
-        "rh_24h_mean_pct": 74.6,
-        "wind_24h_mean_ms": 1.04,
+        "rh_24h_mean_pct": 78.6,
+        "wind_24h_mean_ms": 1.19,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 259.0,
-        "ventilation_m2s": 268.0
+        "blh_24h_mean_m": 189.0,
+        "ventilation_m2s": 225.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3660,20 +3660,20 @@
       "lat": 23.7176,
       "lon": 92.7193,
       "label": "Estimated (model)",
-      "aqi": 56,
-      "aqi_unrounded": 56.0,
+      "aqi": 55,
+      "aqi_unrounded": 55.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 56.97,
-          "sub_index": 56.0
+          "concentration": 55.75,
+          "sub_index": 55.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 31.82,
+          "concentration": 31.19,
           "sub_index": 51.0
         },
         {
@@ -3683,34 +3683,34 @@
         },
         {
           "pollutant": "co",
-          "concentration": 0.61,
+          "concentration": 0.63,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 18.77,
-          "sub_index": 22.5
+          "concentration": 19.49,
+          "sub_index": 23.8
         },
         {
           "pollutant": "so2",
-          "concentration": 7.4,
+          "concentration": 7.44,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 19.15,
-        "pm10": 20.79,
-        "no2": 13.46,
-        "so2": 2.12,
+        "pm25": 18.37,
+        "pm10": 19.68,
+        "no2": 14.92,
+        "so2": 2.77,
         "o3": 92.75,
-        "co": 0.32
+        "co": 0.38
       },
       "weather": {
-        "rh_24h_mean_pct": 79.6,
-        "wind_24h_mean_ms": 0.82,
+        "rh_24h_mean_pct": 81.0,
+        "wind_24h_mean_ms": 0.58,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 171.0,
-        "ventilation_m2s": 139.0
+        "blh_24h_mean_m": 83.0,
+        "ventilation_m2s": 48.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3738,57 +3738,57 @@
       "lat": 25.6635,
       "lon": 94.099,
       "label": "Estimated (model)",
-      "aqi": 65,
-      "aqi_unrounded": 65.0,
+      "aqi": 68,
+      "aqi_unrounded": 68.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 65.53,
-          "sub_index": 65.0
+          "concentration": 68.02,
+          "sub_index": 68.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 38.55,
-          "sub_index": 62.8
+          "concentration": 40.36,
+          "sub_index": 66.2
         },
         {
           "pollutant": "o3",
-          "concentration": 34.91,
+          "concentration": 34.98,
           "sub_index": 34.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.62,
+          "concentration": 0.63,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 17.14,
+          "concentration": 17.43,
           "sub_index": 21.2
         },
         {
           "pollutant": "so2",
-          "concentration": 7.49,
+          "concentration": 7.5,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 27.54,
-        "pm10": 28.58,
-        "no2": 10.16,
-        "so2": 3.57,
-        "o3": 105.0,
-        "co": 0.37
+        "pm25": 29.8,
+        "pm10": 30.85,
+        "no2": 10.75,
+        "so2": 3.7,
+        "o3": 105.38,
+        "co": 0.4
       },
       "weather": {
-        "rh_24h_mean_pct": 65.0,
-        "wind_24h_mean_ms": 1.09,
+        "rh_24h_mean_pct": 67.1,
+        "wind_24h_mean_ms": 1.01,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 193.0,
-        "ventilation_m2s": 210.0
+        "blh_24h_mean_m": 158.0,
+        "ventilation_m2s": 160.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3816,26 +3816,26 @@
       "lat": 27.3385,
       "lon": 88.6141,
       "label": "Estimated (model)",
-      "aqi": 68,
-      "aqi_unrounded": 68.0,
+      "aqi": 76,
+      "aqi_unrounded": 76.3,
       "category": "Satisfactory",
-      "dominant": "pm10",
+      "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
-          "pollutant": "pm10",
-          "concentration": 68.13,
-          "sub_index": 68.0
+          "pollutant": "pm25",
+          "concentration": 46.79,
+          "sub_index": 76.3
         },
         {
-          "pollutant": "pm25",
-          "concentration": 40.52,
-          "sub_index": 66.2
+          "pollutant": "pm10",
+          "concentration": 76.98,
+          "sub_index": 76.0
         },
         {
           "pollutant": "o3",
-          "concentration": 38.85,
-          "sub_index": 38.0
+          "concentration": 40.19,
+          "sub_index": 40.0
         },
         {
           "pollutant": "co",
@@ -3844,29 +3844,29 @@
         },
         {
           "pollutant": "no2",
-          "concentration": 18.31,
+          "concentration": 18.12,
           "sub_index": 22.5
         },
         {
           "pollutant": "so2",
-          "concentration": 7.54,
+          "concentration": 7.61,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 30.0,
-        "pm10": 30.95,
-        "no2": 12.53,
-        "so2": 4.3,
-        "o3": 126.62,
-        "co": 0.8
+        "pm25": 37.82,
+        "pm10": 39.01,
+        "no2": 12.13,
+        "so2": 5.27,
+        "o3": 134.0,
+        "co": 0.82
       },
       "weather": {
-        "rh_24h_mean_pct": 59.5,
-        "wind_24h_mean_ms": 0.74,
-        "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 130.0,
-        "ventilation_m2s": 96.0
+        "rh_24h_mean_pct": 67.0,
+        "wind_24h_mean_ms": 0.68,
+        "rain_24h_mm": 0.8,
+        "blh_24h_mean_m": 171.0,
+        "ventilation_m2s": 116.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3894,57 +3894,57 @@
       "lat": 11.9309,
       "lon": 79.8027,
       "label": "Estimated (model)",
-      "aqi": 58,
-      "aqi_unrounded": 58.0,
+      "aqi": 54,
+      "aqi_unrounded": 54.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 58.44,
-          "sub_index": 58.0
+          "concentration": 54.06,
+          "sub_index": 54.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 28.94,
-          "sub_index": 46.7
+          "concentration": 26.58,
+          "sub_index": 43.3
         },
         {
           "pollutant": "o3",
-          "concentration": 31.77,
-          "sub_index": 31.0
+          "concentration": 30.59,
+          "sub_index": 30.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.61,
+          "concentration": 0.6,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 13.11,
+          "concentration": 13.7,
           "sub_index": 16.2
         },
         {
           "pollutant": "so2",
-          "concentration": 7.38,
+          "concentration": 7.45,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 15.55,
-        "pm10": 22.12,
-        "no2": 2.0,
-        "so2": 1.76,
-        "o3": 87.75,
-        "co": 0.29
+        "pm25": 12.61,
+        "pm10": 18.14,
+        "no2": 3.18,
+        "so2": 2.95,
+        "o3": 81.25,
+        "co": 0.27
       },
       "weather": {
-        "rh_24h_mean_pct": 67.2,
-        "wind_24h_mean_ms": 3.9,
-        "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 705.0,
-        "ventilation_m2s": 2746.0
+        "rh_24h_mean_pct": 80.2,
+        "wind_24h_mean_ms": 4.56,
+        "rain_24h_mm": 1.4,
+        "blh_24h_mean_m": 545.0,
+        "ventilation_m2s": 2485.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -3972,57 +3972,57 @@
       "lat": 18.5303,
       "lon": 79.3925,
       "label": "Estimated (model)",
-      "aqi": 135,
-      "aqi_unrounded": 135.1,
-      "category": "Moderate",
-      "dominant": "pm25",
+      "aqi": 79,
+      "aqi_unrounded": 79.0,
+      "category": "Satisfactory",
+      "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
-          "pollutant": "pm25",
-          "concentration": 71.26,
-          "sub_index": 135.1
+          "pollutant": "pm10",
+          "concentration": 79.28,
+          "sub_index": 79.0
         },
         {
-          "pollutant": "pm10",
-          "concentration": 113.18,
-          "sub_index": 109.0
+          "pollutant": "pm25",
+          "concentration": 46.52,
+          "sub_index": 76.3
         },
         {
           "pollutant": "o3",
-          "concentration": 36.53,
-          "sub_index": 36.0
+          "concentration": 35.62,
+          "sub_index": 35.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.66,
+          "concentration": 0.67,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 17.17,
-          "sub_index": 21.2
+          "concentration": 16.18,
+          "sub_index": 20.0
         },
         {
           "pollutant": "so2",
-          "concentration": 8.2,
-          "sub_index": 10.0
+          "concentration": 7.77,
+          "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 68.35,
-        "pm10": 71.98,
-        "no2": 10.22,
-        "so2": 14.27,
-        "o3": 113.88,
-        "co": 0.57
+        "pm25": 37.49,
+        "pm10": 41.1,
+        "no2": 8.22,
+        "so2": 7.76,
+        "o3": 108.88,
+        "co": 0.63
       },
       "weather": {
-        "rh_24h_mean_pct": 73.7,
-        "wind_24h_mean_ms": 1.54,
+        "rh_24h_mean_pct": 71.7,
+        "wind_24h_mean_ms": 1.32,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 288.0,
-        "ventilation_m2s": 445.0
+        "blh_24h_mean_m": 357.0,
+        "ventilation_m2s": 472.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -4044,57 +4044,57 @@
       "lat": 17.6832,
       "lon": 80.813,
       "label": "Estimated (model)",
-      "aqi": 97,
-      "aqi_unrounded": 96.6,
+      "aqi": 62,
+      "aqi_unrounded": 62.0,
       "category": "Satisfactory",
-      "dominant": "pm25",
+      "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
-          "pollutant": "pm25",
-          "concentration": 58.01,
-          "sub_index": 96.6
+          "pollutant": "pm10",
+          "concentration": 62.41,
+          "sub_index": 62.0
         },
         {
-          "pollutant": "pm10",
-          "concentration": 95.48,
-          "sub_index": 95.0
+          "pollutant": "pm25",
+          "concentration": 33.44,
+          "sub_index": 54.4
         },
         {
           "pollutant": "o3",
-          "concentration": 38.64,
-          "sub_index": 38.0
+          "concentration": 32.02,
+          "sub_index": 32.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.64,
+          "concentration": 0.61,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 13.38,
-          "sub_index": 16.2
+          "concentration": 14.48,
+          "sub_index": 17.5
         },
         {
           "pollutant": "so2",
-          "concentration": 8.33,
-          "sub_index": 10.0
+          "concentration": 7.69,
+          "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 51.82,
-        "pm10": 55.85,
-        "no2": 2.54,
-        "so2": 16.38,
-        "o3": 125.5,
-        "co": 0.49
+        "pm25": 21.18,
+        "pm10": 25.74,
+        "no2": 4.77,
+        "so2": 6.5,
+        "o3": 89.12,
+        "co": 0.32
       },
       "weather": {
-        "rh_24h_mean_pct": 69.4,
-        "wind_24h_mean_ms": 1.55,
+        "rh_24h_mean_pct": 72.9,
+        "wind_24h_mean_ms": 1.04,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 390.0,
-        "ventilation_m2s": 607.0
+        "blh_24h_mean_m": 326.0,
+        "ventilation_m2s": 341.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -4116,57 +4116,57 @@
       "lat": 17.921,
       "lon": 79.5714,
       "label": "Estimated (model)",
-      "aqi": 125,
-      "aqi_unrounded": 124.9,
-      "category": "Moderate",
-      "dominant": "pm25",
+      "aqi": 72,
+      "aqi_unrounded": 72.0,
+      "category": "Satisfactory",
+      "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
-          "pollutant": "pm25",
-          "concentration": 68.95,
-          "sub_index": 124.9
+          "pollutant": "pm10",
+          "concentration": 72.89,
+          "sub_index": 72.0
         },
         {
-          "pollutant": "pm10",
-          "concentration": 110.12,
-          "sub_index": 107.0
+          "pollutant": "pm25",
+          "concentration": 41.14,
+          "sub_index": 67.9
         },
         {
           "pollutant": "o3",
-          "concentration": 40.01,
-          "sub_index": 40.0
+          "concentration": 35.64,
+          "sub_index": 35.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.67,
+          "concentration": 0.63,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 16.49,
-          "sub_index": 20.0
+          "concentration": 15.54,
+          "sub_index": 18.8
         },
         {
           "pollutant": "so2",
-          "concentration": 8.29,
-          "sub_index": 10.0
+          "concentration": 7.84,
+          "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 65.47,
-        "pm10": 69.19,
-        "no2": 8.83,
-        "so2": 15.75,
-        "o3": 133.0,
-        "co": 0.66
+        "pm25": 30.77,
+        "pm10": 35.28,
+        "no2": 6.92,
+        "so2": 8.78,
+        "o3": 109.0,
+        "co": 0.42
       },
       "weather": {
-        "rh_24h_mean_pct": 74.4,
-        "wind_24h_mean_ms": 2.27,
+        "rh_24h_mean_pct": 72.1,
+        "wind_24h_mean_ms": 1.54,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 402.0,
-        "ventilation_m2s": 916.0
+        "blh_24h_mean_m": 390.0,
+        "ventilation_m2s": 601.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -4188,57 +4188,57 @@
       "lat": 17.0927,
       "lon": 79.4081,
       "label": "Estimated (model)",
-      "aqi": 95,
-      "aqi_unrounded": 95.0,
+      "aqi": 71,
+      "aqi_unrounded": 71.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 95.69,
-          "sub_index": 95.0
+          "concentration": 71.56,
+          "sub_index": 71.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 57.72,
-          "sub_index": 94.9
+          "concentration": 39.65,
+          "sub_index": 64.5
         },
         {
           "pollutant": "o3",
-          "concentration": 37.82,
-          "sub_index": 37.0
+          "concentration": 33.14,
+          "sub_index": 33.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.63,
+          "concentration": 0.62,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 14.48,
-          "sub_index": 17.5
+          "concentration": 15.78,
+          "sub_index": 18.8
         },
         {
           "pollutant": "so2",
-          "concentration": 8.0,
-          "sub_index": 10.0
+          "concentration": 7.78,
+          "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 51.45,
-        "pm10": 56.04,
-        "no2": 4.76,
-        "so2": 11.31,
-        "o3": 121.0,
-        "co": 0.4
+        "pm25": 28.92,
+        "pm10": 34.07,
+        "no2": 7.41,
+        "so2": 8.0,
+        "o3": 95.25,
+        "co": 0.34
       },
       "weather": {
-        "rh_24h_mean_pct": 69.5,
-        "wind_24h_mean_ms": 2.06,
-        "rain_24h_mm": 0.8,
-        "blh_24h_mean_m": 470.0,
-        "ventilation_m2s": 970.0
+        "rh_24h_mean_pct": 67.9,
+        "wind_24h_mean_ms": 1.76,
+        "rain_24h_mm": 0.0,
+        "blh_24h_mean_m": 438.0,
+        "ventilation_m2s": 772.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -4260,30 +4260,30 @@
       "lat": 18.5357,
       "lon": 78.1205,
       "label": "Estimated (model)",
-      "aqi": 93,
-      "aqi_unrounded": 93.2,
+      "aqi": 70,
+      "aqi_unrounded": 70.0,
       "category": "Satisfactory",
-      "dominant": "pm25",
+      "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
-          "pollutant": "pm25",
-          "concentration": 56.22,
-          "sub_index": 93.2
+          "pollutant": "pm10",
+          "concentration": 70.13,
+          "sub_index": 70.0
         },
         {
-          "pollutant": "pm10",
-          "concentration": 91.97,
-          "sub_index": 91.0
+          "pollutant": "pm25",
+          "concentration": 40.56,
+          "sub_index": 66.2
         },
         {
           "pollutant": "o3",
-          "concentration": 39.44,
-          "sub_index": 39.0
+          "concentration": 37.53,
+          "sub_index": 37.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.62,
+          "concentration": 0.61,
           "sub_index": 30.0
         },
         {
@@ -4293,24 +4293,24 @@
         },
         {
           "pollutant": "so2",
-          "concentration": 8.04,
-          "sub_index": 10.0
+          "concentration": 7.76,
+          "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 49.59,
-        "pm10": 52.66,
-        "no2": 4.58,
-        "so2": 11.87,
-        "o3": 129.88,
-        "co": 0.34
+        "pm25": 30.05,
+        "pm10": 32.77,
+        "no2": 4.59,
+        "so2": 7.67,
+        "o3": 119.38,
+        "co": 0.28
       },
       "weather": {
-        "rh_24h_mean_pct": 66.2,
-        "wind_24h_mean_ms": 2.84,
+        "rh_24h_mean_pct": 64.3,
+        "wind_24h_mean_ms": 2.69,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 429.0,
-        "ventilation_m2s": 1217.0
+        "blh_24h_mean_m": 512.0,
+        "ventilation_m2s": 1378.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -4332,57 +4332,57 @@
       "lat": 18.4799,
       "lon": 83.3107,
       "label": "Estimated (model)",
-      "aqi": 128,
-      "aqi_unrounded": 128.3,
-      "category": "Moderate",
-      "dominant": "pm25",
+      "aqi": 76,
+      "aqi_unrounded": 76.0,
+      "category": "Satisfactory",
+      "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
-          "pollutant": "pm25",
-          "concentration": 69.84,
-          "sub_index": 128.3
+          "pollutant": "pm10",
+          "concentration": 76.64,
+          "sub_index": 76.0
         },
         {
-          "pollutant": "pm10",
-          "concentration": 112.47,
-          "sub_index": 108.3
+          "pollutant": "pm25",
+          "concentration": 44.18,
+          "sub_index": 73.0
         },
         {
           "pollutant": "o3",
-          "concentration": 39.67,
-          "sub_index": 39.0
+          "concentration": 33.36,
+          "sub_index": 33.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.66,
+          "concentration": 0.64,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 16.46,
-          "sub_index": 20.0
+          "concentration": 17.92,
+          "sub_index": 21.2
         },
         {
           "pollutant": "so2",
-          "concentration": 7.98,
+          "concentration": 7.91,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 66.58,
-        "pm10": 71.32,
-        "no2": 8.78,
-        "so2": 11.03,
-        "o3": 131.12,
-        "co": 0.6
+        "pm25": 34.57,
+        "pm10": 38.7,
+        "no2": 11.74,
+        "so2": 9.87,
+        "o3": 96.5,
+        "co": 0.46
       },
       "weather": {
-        "rh_24h_mean_pct": 76.4,
-        "wind_24h_mean_ms": 1.25,
+        "rh_24h_mean_pct": 75.0,
+        "wind_24h_mean_ms": 1.29,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 349.0,
-        "ventilation_m2s": 436.0
+        "blh_24h_mean_m": 288.0,
+        "ventilation_m2s": 372.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -4404,57 +4404,57 @@
       "lat": 16.5368,
       "lon": 78.0252,
       "label": "Estimated (model)",
-      "aqi": 74,
-      "aqi_unrounded": 74.0,
+      "aqi": 54,
+      "aqi_unrounded": 54.0,
       "category": "Satisfactory",
       "dominant": "pm10",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm10",
-          "concentration": 74.38,
-          "sub_index": 74.0
+          "concentration": 54.54,
+          "sub_index": 54.0
         },
         {
           "pollutant": "pm25",
-          "concentration": 42.44,
-          "sub_index": 69.6
+          "concentration": 28.41,
+          "sub_index": 46.7
         },
         {
           "pollutant": "o3",
-          "concentration": 34.68,
-          "sub_index": 34.0
+          "concentration": 31.52,
+          "sub_index": 31.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.61,
-          "sub_index": 30.0
+          "concentration": 0.6,
+          "sub_index": 25.0
         },
         {
           "pollutant": "no2",
-          "concentration": 13.33,
+          "concentration": 13.81,
           "sub_index": 16.2
         },
         {
           "pollutant": "so2",
-          "concentration": 7.57,
+          "concentration": 7.4,
           "sub_index": 8.8
         }
       ],
       "raw_concentrations": {
-        "pm25": 32.4,
-        "pm10": 36.64,
-        "no2": 2.45,
-        "so2": 4.69,
-        "o3": 103.75,
-        "co": 0.28
+        "pm25": 14.9,
+        "pm10": 18.57,
+        "no2": 3.4,
+        "so2": 2.15,
+        "o3": 86.38,
+        "co": 0.24
       },
       "weather": {
-        "rh_24h_mean_pct": 56.7,
-        "wind_24h_mean_ms": 3.18,
-        "rain_24h_mm": 0.4,
-        "blh_24h_mean_m": 616.0,
-        "ventilation_m2s": 1960.0
+        "rh_24h_mean_pct": 60.1,
+        "wind_24h_mean_ms": 2.55,
+        "rain_24h_mm": 0.0,
+        "blh_24h_mean_m": 559.0,
+        "ventilation_m2s": 1423.0
       },
       "idw_correction": 0,
       "idw_donors": [],
@@ -4476,57 +4476,57 @@
       "lat": 19.2855,
       "lon": 79.0728,
       "label": "Estimated (model)",
-      "aqi": 128,
-      "aqi_unrounded": 128.3,
-      "category": "Moderate",
+      "aqi": 95,
+      "aqi_unrounded": 94.9,
+      "category": "Satisfactory",
       "dominant": "pm25",
       "official_minimum_met": true,
       "sub_indices": [
         {
           "pollutant": "pm25",
-          "concentration": 69.24,
-          "sub_index": 128.3
+          "concentration": 57.52,
+          "sub_index": 94.9
         },
         {
           "pollutant": "pm10",
-          "concentration": 111.13,
-          "sub_index": 107.6
+          "concentration": 94.54,
+          "sub_index": 94.0
         },
         {
           "pollutant": "o3",
-          "concentration": 38.5,
-          "sub_index": 38.0
+          "concentration": 41.33,
+          "sub_index": 41.0
         },
         {
           "pollutant": "co",
-          "concentration": 0.62,
+          "concentration": 0.63,
           "sub_index": 30.0
         },
         {
           "pollutant": "no2",
-          "concentration": 15.72,
+          "concentration": 15.44,
           "sub_index": 18.8
         },
         {
           "pollutant": "so2",
-          "concentration": 9.05,
-          "sub_index": 11.2
+          "concentration": 8.84,
+          "sub_index": 10.0
         }
       ],
       "raw_concentrations": {
-        "pm25": 65.83,
-        "pm10": 70.1,
-        "no2": 7.27,
-        "so2": 27.28,
-        "o3": 124.75,
-        "co": 0.38
+        "pm25": 51.2,
+        "pm10": 55.0,
+        "no2": 6.72,
+        "so2": 24.07,
+        "o3": 140.25,
+        "co": 0.41
       },
       "weather": {
-        "rh_24h_mean_pct": 71.4,
-        "wind_24h_mean_ms": 1.54,
+        "rh_24h_mean_pct": 67.5,
+        "wind_24h_mean_ms": 1.41,
         "rain_24h_mm": 0.0,
-        "blh_24h_mean_m": 298.0,
-        "ventilation_m2s": 460.0
+        "blh_24h_mean_m": 421.0,
+        "ventilation_m2s": 593.0
       },
       "idw_correction": 0,
       "idw_donors": [],
