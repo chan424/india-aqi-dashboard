@@ -1,16 +1,14 @@
 {
-  "refresh_started": "2026-12-31T18:48:51Z",
+  "refresh_started": "2027-01-01T00:40:46Z",
   "bulletin_date": "2026-12-01",
   "bulletin_cities": 290,
   "bulletin_stations_coloured": 506,
-  "bulletin_error": "20261228: not a pdf (436239 bytes)",
+  "bulletin_error": "20261228: not a pdf (436240 bytes)",
   "rss_status": "unavailable: <urlopen error timed out>",
-  "estimates_updated": "2026-12-31T18:50:43Z",
-  "estimates_ok": 39,
+  "estimates_updated": "2027-01-01T00:41:57Z",
+  "estimates_ok": 59,
   "estimates_requested": 59,
-  "open_meteo_errors": [
-    "<urlopen error _ssl.c:994: The handshake operation timed out>"
-  ],
+  "open_meteo_errors": [],
   "use_pollutant_calibration": true,
   "use_idw": false
 }
